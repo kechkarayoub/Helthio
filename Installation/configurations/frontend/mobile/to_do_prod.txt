@@ -1,0 +1,47 @@
+Change variables in .env.
+
+For icons:
+    Add icon.png (usually a big square PNG, at least 1024x1024 px) in "assets/app-icons/"
+        and run "npx react-native set-icon --path ./assets/app-icons/icon.png"
+    Then check these files are generated:
+        Change "Helthio\frontend\mobile\android\app\src\main\res\drawable-hdpi\bootsplash_logo.png(25dpi/432px)".
+        Change "Helthio\frontend\mobile\android\app\src\main\res\drawable-mdpi\bootsplash_logo.png(25dpi/288px)".
+        Change "Helthio\frontend\mobile\android\app\src\main\res\drawable-xdpi\bootsplash_logo.png(25dpi/576px)".
+        Change "Helthio\frontend\mobile\android\app\src\main\res\drawable-xxdpi\bootsplash_logo.png(25dpi/864px)".
+        Change "Helthio\frontend\mobile\android\app\src\main\res\drawable-xxxdpi\bootsplash_logo.png(25dpi/1152px)".
+        Change "Helthio\frontend\mobile\android\app\src\main\res\mipmap-hdpi\ic_launcher.png(72dpi/72px)".
+        Change "Helthio\frontend\mobile\android\app\src\main\res\mipmap-hdpi\ic_launcher_round.png(72dpi/72px)".
+        Change "Helthio\frontend\mobile\android\app\src\main\res\mipmap-mdpi\ic_launcher.png(72dpi/48px)".
+        Change "Helthio\frontend\mobile\android\app\src\main\res\mipmap-mdpi\ic_launcher_round.png(72dpi/48px)".
+        Change "Helthio\frontend\mobile\android\app\src\main\res\mipmap-xhdpi\ic_launcher.png(72dpi/96px)".
+        Change "Helthio\frontend\mobile\android\app\src\main\res\mipmap-xhdpi\ic_launcher_round.png(72dpi/96px)".
+        Change "Helthio\frontend\mobile\android\app\src\main\res\mipmap-xhdpi\ic_launcher.png(72dpi/96px)".
+        Change "Helthio\frontend\mobile\android\app\src\main\res\mipmap-xhdpi\ic_launcher_round.png(72dpi/96px)".
+        Change "Helthio\frontend\mobile\android\app\src\main\res\mipmap-xxxhdpi\ic_launcher.png(72dpi/192px)".
+        Change "Helthio\frontend\mobile\android\app\src\main\res\mipmap-xxxhdpi\ic_launcher_round.png(72dpi/192px)".
+        Change "Helthio\frontend\mobile\assets\bootsplash\logo.png(75dpi/120px)".
+        Change "Helthio\frontend\mobile\assets\bootsplash\logo@1,5x.png(72dpi/180px)".
+        Change "Helthio\frontend\mobile\assets\bootsplash\logo@2x.png(72dpi/240px)".
+        Change "Helthio\frontend\mobile\assets\bootsplash\logo@3x.png(72dpi/360px)".
+        Change "Helthio\frontend\mobile\assets\bootsplash\logo@4x.png(72dpi/480px)".
+        Change "Helthio\frontend\mobile\assets\icons\app-icon.svg".
+        Change "Helthio\frontend\mobile\assets\logo.svg".
+        Change "Helthio\frontend\mobile\ios\helthio\Images.xcassets\AppIcon.appiconset\Icon-20x20.png(72dpi/20px)".
+        Change "Helthio\frontend\mobile\ios\helthio\Images.xcassets\AppIcon.appiconset\Icon-29x29.png(72dpi/29px)".
+        Change "Helthio\frontend\mobile\ios\helthio\Images.xcassets\AppIcon.appiconset\Icon-40x40.png(72dpi/40px)".
+        Change "Helthio\frontend\mobile\ios\helthio\Images.xcassets\AppIcon.appiconset\Icon-58x58.png(72dpi/58px)".
+        Change "Helthio\frontend\mobile\ios\helthio\Images.xcassets\AppIcon.appiconset\Icon-60x60.png(72dpi/60px)".
+        Change "Helthio\frontend\mobile\ios\helthio\Images.xcassets\AppIcon.appiconset\Icon-80x80.png(72dpi/80px)".
+        Change "Helthio\frontend\mobile\ios\helthio\Images.xcassets\AppIcon.appiconset\Icon-87x87.png(72dpi/87px)".
+        Change "Helthio\frontend\mobile\ios\helthio\Images.xcassets\AppIcon.appiconset\Icon-120x120.png(72dpi/120px)".
+        Change "Helthio\frontend\mobile\ios\helthio\Images.xcassets\AppIcon.appiconset\Icon-180x180.png(72dpi/180px)".
+        Change "Helthio\frontend\mobile\ios\helthio\Images.xcassets\AppIcon.appiconset\Icon-1024x1024.png(72dpi/1024px)".
+        Change "Helthio\frontend\mobile\ios\HelthioMobile\Images.xcassets\BootSplashLogo-b443ca.imageset\logo-b443ca.png(72dpi/120px)".
+        Change "Helthio\frontend\mobile\ios\HelthioMobile\Images.xcassets\BootSplashLogo-b443ca.imageset\logo-b443ca@2x.png(72dpi/240px)".
+        Change "Helthio\frontend\mobile\ios\HelthioMobile\Images.xcassets\BootSplashLogo-b443ca.imageset\logo-b443ca@3x.png(72dpi/360px)".
+
+
+For DeepLinkingService:
+    Use https://myapp.com/auth/reset-password?....
+    Configure App Links + Universal Links.
+    Your DeepLinkingService works for both since it just checks the URL path.

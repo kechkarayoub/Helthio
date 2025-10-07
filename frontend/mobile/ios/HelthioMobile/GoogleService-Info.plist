@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>421341710107-cge8au7u54q127cd88ebn54m6ojd7cmu.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.421341710107-cge8au7u54q127cd88ebn54m6ojd7cmu</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>421341710107-2j8jlv1e0ms6e18jaahbhno7h5dpne5v.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyBKV3oMZZE4Jc8E4RtGX2LWoFbRv70PCPo</string>
+	<key>GCM_SENDER_ID</key>
+	<string>421341710107</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.helthio.dev</string>
+	<key>PROJECT_ID</key>
+	<string>helthiodev</string>
+	<key>STORAGE_BUCKET</key>
+	<string>helthiodev.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:421341710107:ios:45206efcd2ad54f92575be</string>
+</dict>
+</plist>

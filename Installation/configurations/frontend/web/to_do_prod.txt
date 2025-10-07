@@ -1,0 +1,11 @@
+Change variables in .env.
+Change "Helthio\frontend\web\src\logo.png".
+Change "Helthio\frontend\web\src\logo.svg".
+Change "Helthio\frontend\web\public\android-chrome-192x192.png".
+Change "Helthio\frontend\web\public\android-chrome-512x512.png".
+Change "Helthio\frontend\web\public\apple-touch-icon.png".
+Change "Helthio\frontend\web\public\favicon.ico".
+Change "Helthio\frontend\web\public\favicon-16x16.png".
+Change "Helthio\frontend\web\public\favicon-32x32.png".
+Change "Helthio\frontend\web\public\logo192.png".
+Change "Helthio\frontend\web\public\logo512.png".

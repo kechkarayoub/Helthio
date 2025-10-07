@@ -1,0 +1,47 @@
+{
+  "preferences": {
+    "description": "Customize your application preferences.",
+    "language": "Language",
+    "notifications": "Notifications",
+    "save": "Save Preferences",
+    "selectLanguage": "Select language",
+    "selectTimezone": "Select timezone",
+    "theme": "Theme",
+    "theme_light": "Light",
+    "theme_dark": "Dark",
+    "theme_default": "Default",
+    "theme_auto": "Auto",
+    "timezone": "Timezone",
+    "title": "Preferences",
+    "updateSuccess": "Settings updated successfully",
+    "updateError": "Failed to update settings",
+    "email_notifications": "Email notifications",
+    "push_notifications": "Push notifications"
+  },
+  "profile": {
+    "bio": "Bio",
+    "description": "Update your profile information and preferences.",
+    "email": "Email",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "phoneNumber": "Phone Number",
+    "profileImage": "Profile Image",
+    "save": "Save Changes",
+    "title": "Profile Information"
+  },
+  "security": {
+    "changePassword": "Change Password",
+    "description": "Manage your account security and privacy.",
+    "privacy": "Privacy Settings",
+    "save": "Save Security Settings",
+    "sessions": "Active Sessions",
+    "title": "Security Settings",
+    "twoFactor": "Two-Factor Authentication"
+  },
+  "tabs": {
+    "preferences": "Preferences",
+    "profile": "Profile",
+    "security": "Security"
+  },
+  "title": "Settings"
+}

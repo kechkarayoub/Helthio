@@ -1,0 +1,85 @@
+Install gettext:
+    Run:
+        apt install gettext
+    If not working, run:
+        sudo apt install gettext
+    If not working, run:
+        apt update && apt install -y gettext
+
+
+In the root directory backend, add file .env that contains:
+    ENABLE_EMAIL_VERIFICATION="false"
+    ENABLE_PHONE_NUMBER_VERIFICATION="false"
+    DB_CONTAINER_EXTERNAL_PORT=5434
+    DB_CONTAINER_INTERNAL_PORT=5432
+    DB_IP=postgres
+    DB_NAME=helthio
+    DB_ROOT_PASSWORD=root_password
+    DB_USER_NM=db_user
+    DB_USER_PW=db_password
+    DJANGO_CONTAINER_EXTERNAL_PORT=8080
+    DJANGO_CONTAINER_INTERNAL_PORT=8000
+    PIPLINE="development"
+    DJANGO_SECRET_KEY="django-SECRET-KEY"
+    EMAIL_HOST="smtp.gmail.com"
+    EMAIL_PORT=587
+    EMAIL_USE_TLS="true"
+    EMAIL_HOST_USER="helthiomail@gmail.com"
+    EMAIL_HOST_PASSWORD="as_default_keyboard"  # Use an App Password
+    DEFAULT_FROM_EMAIL="helthiomail@gmail.com"
+    REDIS_CONTAINER_EXTERNAL_PORT=6379
+    REDIS_CONTAINER_INTERNAL_PORT=6379
+    WHATSAPP_INSTANCE_ID="id_xxxx"
+    WHATSAPP_INSTANCE_TOKEN="xxxx"
+    WHATSAPP_INSTANCE_URL="https://waapi.app/api/v1/instances/id_xxxx/client/action/send-message"
+    WS_EXTERNAL_PORT=9000
+    WS_INTERNAL_PORT=9000
+
+
+Generate .po Files:
+    For each app:
+        Create locale directory.
+        Change working directory to the app
+        Run:
+            django-admin makemessages -l ar
+            django-admin makemessages -l en
+            django-admin makemessages -l fr
+        Or:
+            python ../manage.py makemessages -l ar
+            python ../manage.py makemessages -l en
+            python ../manage.py makemessages -l fr
+Generate .mo files:
+    For each app:
+        After adding translations, run:
+            django-admin compilemessages
+        Or:
+            python ../manage.py compilemessages
+
+
+Firebase firebase-service-account.json:
+    Get firebase-service-account.json from Firebase Console
+        Go to Firebase Console:  https://console.firebase.google.com/
+        Select Your Project.
+        Go to Project Settings:
+            Click the ⚙️ gear icon in the left sidebar.
+            Select Project settings.
+        Service Accounts Tab:
+            Click on the Service accounts tab.
+            Under "Firebase Admin SDK", click Generate new private key. This will download a JSON file (firebase-service-account.json).
+            Move the JSON file to your Django project: /your-django-project/firebase-service-account.json
+        DO NOT commit this file to GitHub or version control for security reasons.
+
+
+In the root directory backend; add supervisor.conf file that contains:
+    [supervisord]
+    nodaemon=true
+
+    [program:django]
+    command=python manage.py runserver host:djangoPort
+    directory=/app
+
+    [program:daphne]
+    command=daphne -b host -p WSPort helthio.asgi:application
+    directory=/app
+
+
