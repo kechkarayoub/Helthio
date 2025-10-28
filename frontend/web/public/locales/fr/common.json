@@ -1,75 +1,42 @@
 {
   "about": {
-    "community": "Communauté",
-    "communityBuilding": "Construction de Communauté",
-    "communityBuildingDesc": "Connectez-vous avec d'autres athlètes, partagez des expériences et construisez des relations durables au sein de la communauté sportive.",
-    "communityDesc": "Construire des connexions qui durent au-delà du jeu",
-    "contactText": "Vous avez des questions ou voulez en savoir plus ? Nous aimerions avoir de vos nouvelles ! Contactez notre équipe pour le support, les partenariats ou les demandes générales.",
-    "eventOrganization": "Organisation d'Événements",
-    "eventOrganizationDesc": "Organisez des tournois, des matchs et des événements sportifs avec des outils de planification et de gestion faciles.",
+    "accessibility": "Accessibilité",
+    "accessibilityDesc": "Rendre les services de santé accessibles à tous, partout",
+    "care": "Soins",
+    "careDesc": "Placer le bien-être des patients au centre de tout ce que nous faisons",
+    "contactText": "Vous avez des questions sur notre plateforme de santé ou voulez en savoir plus ? Nous aimerions avoir de vos nouvelles ! Contactez notre équipe pour le support, les partenariats ou les demandes générales sur les solutions de santé numérique.",
+    "digitalIntegration": "Intégration Numérique",
+    "digitalIntegrationDesc": "Processus de soins de santé sans papier avec identification par code QR, prescriptions numériques et intégration transparente entre cliniques, laboratoires, centres de radiologie et pharmacies.",
     "excellence": "Excellence",
-    "excellenceDesc": "Nous efforcer d'être les meilleurs dans tout ce que nous faisons",
+    "excellenceDesc": "Viser les plus hauts standards dans la prestation de soins de santé",
     "getInTouch": "Entrez en Contact",
-    "inclusivity": "Inclusivité",
-    "inclusivityDesc": "Accueillir les athlètes de tous niveaux et origines",
+    "healthcareWorkflow": "Flux de Travail Médical",
+    "healthcareWorkflowDesc": "Rationalisez les rendez-vous médicaux, les ordonnances de laboratoire, les demandes de radiologie et la gestion des prescriptions entre médecins, patients et prestataires de soins.",
     "innovation": "Innovation",
-    "innovationDesc": "Utiliser la technologie pour améliorer l'expérience sportive",
-    "missionText": "Chez Helthio, nous croyons en l'union des communautés sportives. Notre plateforme connecte les athlètes, les équipes et les passionnés de sport, en fournissant des outils pour organiser, participer et exceller dans diverses activités sportives.",
+    "innovationDesc": "Utiliser la technologie pour améliorer la prestation de soins de santé et l'expérience patient",
+    "missionText": "Chez Helthio, nous croyons en la révolution des soins de santé par l'innovation numérique. Notre plateforme connecte patients, médecins, cliniques, laboratoires et pharmacies, fournissant des outils transparents pour gérer les dossiers médicaux, rationaliser les processus de soins et améliorer les soins aux patients grâce à la technologie.",
     "ourMission": "Notre Mission",
     "ourValues": "Nos Valeurs",
-    "teamManagement": "Gestion d'Équipe",
-    "teamManagementDesc": "Créez et gérez des équipes sportives, suivez les statistiques des joueurs et organisez les activités d'équipe.",
+    "patientManagement": "Gestion des Patients",
+    "patientManagementDesc": "Dossiers de santé numériques complets, planification de rendez-vous et identification transparente des patients grâce aux codes QR et codes patients uniques.",
     "whatWeOffer": "Ce Que Nous Offrons"
   },
   "actions": {
     "close": "Fermer"
   },
   "app": {
-    "add": "Ajouter",
     "allRightsReserved": "Tous droits réservés.",
-    "back": "Retour",
     "cancel": "Annuler",
-    "clear": "Effacer",
-    "close": "Fermer",
-    "confirm": "Confirmer",
-    "create": "Créer",
-    "delete": "Supprimer",
-    "edit": "Modifier",
-    "error": "Une erreur s'est produite",
-    "filter": "Filtrer",
     "loading": "Chargement",
     "name": "Helthio",
-    "next": "Suivant",
-    "no": "Non",
-    "ok": "OK",
-    "open": "Ouvrir",
     "or": "ou",
-    "previous": "Précédent",
-    "refresh": "Actualiser",
     "remember": "Se souvenir de moi",
-    "remove": "Supprimer",
-    "reset": "Réinitialiser",
-    "retry": "Réessayer",
-    "save": "Enregistrer",
-    "search": "Rechercher",
     "sending": "Envoi en cours...",
-    "submit": "Soumettre",
-    "tagline": "Votre plateforme communautaire sportive",
-    "update": "Mettre à jour",
+    "tagline": "Votre plateforme de santé numérique",
     "updating": "Mise à jour en cours...",
-    "user": "Utilisateur",
-    "welcome": "Bienvenue sur Helthio",
-    "yes": "Oui"
+    "welcome": "Bienvenue sur Helthio"
   },
-  "cancel_changes": "Annuler les modifications",
-  "connection": {
-    "connecting": "Connexion...",
-    "failed": "Échec de la connexion",
-    "lost": "Connexion perdue",
-    "offline": "Hors ligne",
-    "online": "Connecté",
-    "reconnecting": "Reconnexion..."
-  },
+  "cancelChanges": "Annuler les modifications",
   "contact": {
     "form": {
       "email": "Adresse Email",
@@ -154,7 +121,7 @@
       "title": "Impact de la Désactivation des Cookies"
     },
     "introduction": {
-      "text": "Cette Politique des Cookies explique comment {{companyName}} utilise les cookies et technologies de suivi similaires lorsque vous visitez notre plateforme communautaire sportive. Nous utilisons les cookies pour améliorer votre expérience, analyser les modèles d'utilisation et fournir du contenu personnalisé.",
+      "text": "Cette Politique des Cookies explique comment {{companyName}} utilise les cookies et technologies de suivi similaires lorsque vous visitez notre plateforme de santé. Nous utilisons les cookies pour améliorer votre expérience, analyser les modèles d'utilisation et fournir du contenu et des services de santé personnalisés.",
       "title": "Que sont les Cookies ?"
     },
     "lastUpdated": "Dernière mise à jour :",
@@ -240,38 +207,33 @@
     }
   },
   "errors": {
-    "generic": "Une erreur s'est produite. Veuillez réessayer.",
-    "network": "Erreur réseau. Veuillez vérifier votre connexion.",
-    "server": "Erreur du serveur. Veuillez réessayer plus tard."
+    "generic": "Une erreur s'est produite. Veuillez réessayer."
   },
   "features": {
     "advancedFeatures": "Fonctionnalités Avancées",
     "analytics": "Analyses de Performance",
-    "analyticsDesc": "Suivez des statistiques détaillées, analysez les tendances de performance et générez des rapports complets pour les joueurs et les équipes.",
+    "analyticsDesc": "Suivez des statistiques détaillées de santé, analysez les tendances de progrès des patients et générez des rapports médicaux complets pour les patients et les professionnels de la santé.",
     "communication": "Communication en Temps Réel",
-    "communicationDesc": "Restez connecté avec la messagerie instantanée, les annonces d'équipe et les discussions de groupe. Ne manquez jamais les mises à jour importantes.",
+    "communicationDesc": "Restez connecté avec la messagerie sécurisée, les notifications aux patients et les discussions de professionnels de santé. Ne manquez jamais les mises à jour médicales importantes.",
     "coreFeatures": "Fonctionnalités Principales",
     "eventOrganization": "Organisation d'Événements",
-    "eventOrganizationDesc": "Planifiez des tournois, des matchs et des séances d'entraînement. Envoyez des rappels automatisés et gérez la logistique des événements sans effort.",
-    "freeTrial": "Essai gratuit de 30 jours",
+    "eventOrganizationDesc": "Planifiez des rendez-vous médicaux, des séances de traitement et des consultations de santé. Envoyez des rappels automatisés et gérez la logistique des soins de santé sans effort.",
     "getStarted": "Prêt à Commencer ?",
-    "getStartedDesc": "Rejoignez des milliers de communautés sportives qui utilisent déjà Helthio pour gérer leurs équipes et événements.",
+    "getStartedDesc": "Rejoignez des milliers d'organisations de santé qui utilisent déjà Helthio pour gérer leurs patients et services médicaux.",
     "integration": "Intégrations Tierces",
-    "integrationDesc": "Connectez-vous avec les trackers de fitness populaires, les systèmes de paiement et les plateformes de médias sociaux.",
-    "liveTracking": "Suivi de Match en Direct",
-    "liveTrackingDesc": "Mises à jour des scores en temps réel, commentaires en direct et statistiques de match instantanées.",
+    "integrationDesc": "Connectez-vous avec des moniteurs de santé populaires, des systèmes de paiement et des plateformes de médias sociaux.",
+    "liveTracking": "Surveillance de Santé en Direct",
+    "liveTrackingDesc": "Mises à jour des métriques de santé en temps réel, surveillance médicale en direct et rapports instantanés sur l'état des patients.",
     "mobileApp": "Application Mobile",
     "mobileAppDesc": "Accédez à toutes les fonctionnalités en déplacement avec nos applications mobiles natives pour iOS et Android.",
-    "noSetupFee": "Aucun frais d'installation",
     "security": "Sécurité Avancée",
     "securityDesc": "Sécurité de niveau entreprise avec chiffrement des données, authentification sécurisée et contrôles de confidentialité.",
-    "subtitle": "Tout ce dont vous avez besoin pour gérer, organiser et développer votre communauté sportive",
-    "support": "Support client 24/7",
-    "teamManagement": "Gestion d'Équipe",
-    "teamManagementDesc": "Créez et gérez des équipes, suivez les listes de joueurs, surveillez les statistiques de performance et organisez les activités d'équipe facilement.",
-    "title": "Fonctionnalités Puissantes pour les Communautés Sportives",
-    "tournaments": "Gestion de Tournois",
-    "tournamentsDesc": "Créez et gérez des tournois avec génération de brackets, suivi des scores et planification automatisée."
+    "subtitle": "Tout ce dont vous avez besoin pour gérer, organiser et développer votre communauté de santé",
+    "teamManagement": "Gestion des Patients",
+    "teamManagementDesc": "Créez et gérez des profils de patients, suivez les dossiers médicaux, surveillez les statistiques de santé et organisez les activités de soins facilement.",
+    "title": "Fonctionnalités Puissantes pour les Communautés de Santé",
+    "tournaments": "Gestion des Traitements",
+    "tournamentsDesc": "Créez et gérez des plans de traitement avec suivi des progrès, surveillance des médicaments et planification automatisée."
   },
   "footer": {
     "about": "À propos de nous",
@@ -286,34 +248,22 @@
     "terms": "Conditions d'utilisation"
   },
   "form": {
-    "change_image": "Changer d'image",
-    "country_code": "Pays",
-    "crop_image": "Recadrer l'image",
-    "drag_drop_hint": "Glissez et déposez votre image ici, ou cliquez pour sélectionner",
+    "changeImage": "Changer d'image",
+    "cropImage": "Recadrer l'image",
     "email": {
-      "invalid": "Veuillez entrer une adresse email valide",
       "label": "Email",
       "placeholder": "Entrez votre email"
     },
     "emailOrUsername": {
-      "invalid": "Veuillez entrer une adresse email ou un nom d'utilisateur valide",
-      "label": "Email ou Nom d'utilisateur",
       "placeholder": "Entrez votre email ou nom d'utilisateur"
     },
-    "file_size_error": "La taille du fichier dépasse {{maxSize}}MB",
-    "file_type_error": "Veuillez sélectionner un fichier image valide (JPEG, PNG, GIF, WebP)",
-    "image_invalid_type": "Type d'image invalide. Veuillez télécharger un fichier JPEG, PNG, GIF ou WebP.",
-    "image_too_large": "La taille de l'image dépasse la limite maximale de {{maxSize}}MB. Veuillez télécharger une image plus petite.",
-    "image_upload_hint": "Cliquez pour télécharger ou faites glisser et déposez un fichier image ici",
-    "image_upload_text": "Téléchargez votre photo de profil",
-    "invalid": "Valeur invalide",
-    "take_photo": "Prendre une photo",
-    "photo_captured": "Photo capturée",
-    "crop_photo": "Recadrer la photo",
-    "retake_photo": "Reprendre la photo",
+    "imageInvalidType": "Type d'image invalide. Veuillez télécharger un fichier JPEG, PNG, GIF ou WebP.",
+    "imageTooLarge": "La taille de l'image dépasse la limite maximale de {{maxSize}}MB. Veuillez télécharger une image plus petite.",
+    "imageUploadHint": "Cliquez pour télécharger ou faites glisser et déposez un fichier image ici",
+    "imageUploadText": "Téléchargez votre photo de profil",
+    "takePhoto": "Prendre une photo",
+    "CropPhoto": "Recadrer la photo",
     "confirm": "Confirmer",
-    "camera_not_available": "Caméra non disponible",
-    "camera_permission_denied": "Permission de caméra refusée",
     "name": {
       "alpha": "Seules les lettres et un espace simple sont autorisés. Pas de chiffres, caractères spéciaux ou espaces consécutifs.",
       "first": "Prénom",
@@ -326,22 +276,14 @@
       "mismatch": "Les mots de passe ne correspondent pas",
       "new": "Nouveau mot de passe",
       "placeholder": "Entrez votre mot de passe",
-      "requirements": "Le mot de passe doit contenir au moins 8 caractères et inclure au moins une lettre majuscule, une lettre minuscule et un chiffre",
-      "weak": "Le mot de passe est trop faible"
-    },
+      "requirements": "Le mot de passe doit contenir au moins 8 caractères et inclure au moins une lettre majuscule, une lettre minuscule et un chiffre"    },
     "phone": {
-      "invalid": "Veuillez entrer un numéro de téléphone valide",
-      "label": "Numéro de téléphone",
-      "placeholder": "Entrez votre numéro de téléphone",
       "searchNotFound": "Aucun résultat trouvé.",
-      "search_placeholder": "Recherchez votre pays"
+      "searchPlaceholder": "Recherchez votre pays"
     },
-    "phone_number": "Numéro de Téléphone",
-    "remove_image": "Supprimer l'image",
-    "required": "Ce champ est requis",
-    "select_country": "Sélectionner le pays",
+    "phoneNumber": "Numéro de Téléphone",
+    "removeImage": "Supprimer l'image",
     "username": {
-      "alphanumeric": "Le nom d'utilisateur doit contenir uniquement des lettres et des chiffres (sans espaces ni caractères spéciaux).",
       "label": "Nom d'utilisateur",
       "min": "Le nom d'utilisateur doit comporter au moins {{min}} caractères.",
       "noSpaces": "Le nom d'utilisateur ne peut pas contenir d'espaces.",
@@ -354,15 +296,12 @@
       "accountSettings": "Paramètres du Compte",
       "billingPayments": "Facturation et Paiements",
       "gettingStarted": "Commencer",
-      "privacySecurity": "Confidentialité et Sécurité",
-      "teamsManagement": "Gestion des Équipes",
+      "patientsManagement": "Gestion des Patients",
       "troubleshooting": "Dépannage"
     },
     "contactSupport": {
       "button": "Contacter le Support",
       "description": "Vous ne trouvez pas ce que vous cherchez ? Notre équipe de support est là pour vous aider avec toutes vos questions ou problèmes.",
-      "email": "support@helthio.com",
-      "responseTime": "Nous répondons généralement dans les 24 heures",
       "title": "Besoin d'Aide Supplémentaire ?"
     },
     "faqs": {
@@ -370,10 +309,6 @@
         "changePassword": {
           "answer": "Allez dans les Paramètres du Compte, cliquez sur 'Sécurité' et sélectionnez 'Changer le Mot de Passe'. Vous devrez entrer votre mot de passe actuel puis en créer un nouveau.",
           "question": "Comment changer mon mot de passe ?"
-        },
-        "notificationSettings": {
-          "answer": "Visitez vos Paramètres du Compte et cliquez sur 'Notifications'. Ici vous pouvez choisir quels types de notifications vous souhaitez recevoir par email, notifications push ou SMS.",
-          "question": "Comment gérer mes préférences de notification ?"
         },
         "updateEmail": {
           "answer": "Dans les Paramètres du Compte, allez dans 'Informations Personnelles' et cliquez sur 'Modifier' à côté de votre adresse email. Vous devrez vérifier la nouvelle adresse email avant que le changement prenne effet.",
@@ -390,7 +325,7 @@
           "question": "Quelle est votre politique de remboursement ?"
         },
         "subscriptionPlans": {
-          "answer": "Nous offrons des plans Gratuit, Premium et Équipe. Le plan Gratuit inclut les fonctionnalités de base, Premium ajoute des analyses avancées et un support prioritaire, tandis que les plans Équipe incluent des outils de gestion supplémentaires et des limites plus élevées.",
+          "answer": "Nous offrons des plans Gratuit, Professionnel et Entreprise de santé. Le plan Gratuit inclut les fonctionnalités de base, Professionnel ajoute des analyses patients avancées et un support prioritaire, tandis que les plans Entreprise incluent des outils de conformité supplémentaires et des limites patients plus élevées.",
           "question": "Quels plans d'abonnement sont disponibles ?"
         }
       },
@@ -399,12 +334,12 @@
           "answer": "Pour créer un compte, cliquez sur le bouton 'S'inscrire' en haut à droite de notre page d'accueil. Remplissez votre email, créez un mot de passe et vérifiez votre adresse email pour commencer.",
           "question": "Comment créer un compte ?"
         },
-        "howToJoinTeam": {
-          "answer": "Vous pouvez rejoindre une équipe en recevant une invitation d'un gestionnaire d'équipe ou en recherchant des équipes publiques dans votre région. Allez dans 'Équipes' de votre tableau de bord et utilisez la fonction de recherche ou parcourez les équipes disponibles.",
-          "question": "Comment rejoindre une équipe ?"
+        "howToAccessPatients": {
+          "answer": "Vous pouvez accéder aux dossiers patients via votre tableau de bord médical. Utilisez la fonction de recherche pour trouver des patients spécifiques ou parcourez votre liste de patients. Toutes les données patients sont cryptées de manière sécurisée et conformes HIPAA.",
+          "question": "Comment accéder aux dossiers patients ?"
         },
         "profileSetup": {
-          "answer": "Après avoir créé votre compte, allez dans les paramètres de votre profil pour ajouter vos informations personnelles, préférences sportives, niveau de compétence et photo de profil. Un profil complet aide les autres joueurs et équipes à vous trouver.",
+          "answer": "Après avoir créé votre compte, allez dans les paramètres de votre profil pour ajouter vos informations professionnelles, identifiants médicaux, spécialisations et photo de profil. Un profil complet aide les patients et professionnels de santé à vous contacter.",
           "question": "Comment configurer mon profil ?"
         }
       },
@@ -418,22 +353,18 @@
           "question": "Comment supprimer mon compte ?"
         },
         "whoCanSeeProfile": {
-          "answer": "Vous pouvez contrôler la visibilité de votre profil dans les Paramètres de Confidentialité. Vous pouvez choisir de rendre votre profil public, visible uniquement aux membres de l'équipe ou complètement privé.",
+          "answer": "Vous pouvez contrôler la visibilité de votre profil dans les Paramètres de Confidentialité. Vous pouvez choisir de rendre votre profil public, visible uniquement aux membres du réseau médical ou complètement privé. Toutes les données médicales restent confidentielles quel que soit le paramètre de profil.",
           "question": "Qui peut voir les informations de mon profil ?"
         }
       },
-      "teamsManagement": {
-        "createTeam": {
-          "answer": "Allez dans votre tableau de bord et cliquez sur 'Créer une Équipe'. Remplissez les détails de votre équipe incluant le nom, sport, localisation et description de l'équipe. Vous pouvez ensuite inviter des joueurs à rejoindre votre équipe.",
-          "question": "Comment créer une nouvelle équipe ?"
+      "patientsManagement": {
+        "createPatient": {
+          "answer": "Allez dans votre tableau de bord et cliquez sur 'Ajouter un Patient'. Remplissez les détails du patient incluant le nom, historique médical, informations de contact et évaluation initiale. Assurez-vous que toutes les informations médicales requises sont correctement documentées.",
+          "question": "Comment créer un nouveau dossier patient ?"
         },
-        "invitePlayers": {
-          "answer": "En tant que gestionnaire d'équipe, allez sur la page de votre équipe et cliquez sur 'Inviter des Joueurs'. Vous pouvez envoyer des invitations par email ou partager le code d'invitation de votre équipe avec des membres potentiels.",
-          "question": "Comment inviter des joueurs dans mon équipe ?"
-        },
-        "manageRoster": {
-          "answer": "Dans votre panneau de gestion d'équipe, vous pouvez voir tous les membres de l'équipe, assigner des rôles (capitaine, co-capitaine), gérer le statut des joueurs (actif, inactif) et retirer des joueurs si nécessaire.",
-          "question": "Comment gérer la liste de mon équipe ?"
+        "manageRecords": {
+          "answer": "Dans votre panneau de gestion patients, vous pouvez voir tous les dossiers médicaux, mettre à jour les plans de traitement, gérer les rendez-vous et suivre les progrès des patients. Tous les changements sont automatiquement enregistrés à des fins d'audit.",
+          "question": "Comment gérer les dossiers médicaux des patients ?"
         }
       },
       "troubleshooting": {
@@ -454,28 +385,18 @@
     "noResults": "Aucun article trouvé pour votre recherche.",
     "noResultsSuggestion": "Essayez des mots-clés différents ou consultez nos articles populaires ci-dessous.",
     "popularArticles": "Articles Populaires",
-    "searchButton": "Rechercher",
     "searchPlaceholder": "Rechercher de l'aide...",
     "title": "Centre d'Aide"
   },
-  "language": {
-    "arabic": "العربية",
-    "change": "Changer de langue",
-    "current": "Langue actuelle",
-    "english": "Anglais",
-    "french": "Français",
-    "select": "Sélectionner la langue"
-  },
   "loading": "Chargement...",
   "messages": {
-    "login_failed": "Échec de la connexion",
-    "login_success": "Connexion réussie",
-    "login_success_remembered": "Connexion réussie. Vous resterez connecté.",
-    "logout_success": "Déconnexion réussie",
-    "profile_update_failed": "Échec de la mise à jour du profil",
-    "profile_updated": "Profil mis à jour avec succès",
-    "register_failed": "Échec de l'inscription",
-    "register_success": "Inscription réussie"
+    "loginFailed": "Échec de la connexion",
+    "loginSuccess": "Connexion réussie",
+    "loginSuccessRemembered": "Connexion réussie. Vous resterez connecté.",
+    "logoutSuccess": "Déconnexion réussie",
+    "profileUpdateFailed": "Échec de la mise à jour du profil",
+    "registerFailed": "Échec de l'inscription",
+    "registerSuccess": "Inscription réussie"
   },
   "navigation": {
     "forgotPassword": "Mot de passe oublié",
@@ -483,10 +404,6 @@
     "login": "Connexion",
     "register": "S'inscrire",
     "resetPassword": "Réinitialiser le mot de passe",
-    "about": "À propos",
-    "contact": "Contact",
-    "dashboard": "Tableau de bord",
-    "help": "Aide",
     "home": "Accueil",
     "logout": "Se déconnecter",
     "profile": "Profil",
@@ -526,7 +443,7 @@
     "howWeUse": {
       "items": {
         "communicate": "Pour communiquer avec vous et fournir un support client",
-        "connect": "Pour vous aider à vous connecter avec d'autres joueurs et équipes",
+        "connect": "Pour vous aider à vous connecter avec des patients et professionnels de santé",
         "improve": "Pour améliorer, personnaliser et étendre nos services",
         "legal": "Pour nous conformer aux obligations légales et protéger nos droits",
         "notifications": "Pour vous envoyer des notifications concernant votre compte et vos activités",
@@ -562,9 +479,9 @@
           "location": "Informations de localisation (si vous choisissez de les partager)",
           "name": "Nom et informations de contact (adresse e-mail, numéro de téléphone)",
           "photos": "Photos de profil et autres images que vous téléchargez",
-          "profile": "Informations de profil (âge, préférences sportives, niveau de compétence)"
+          "profile": "Informations de profil (âge, identifiants médicaux, spécialisations)"
         },
-        "text": "Nous pouvons collecter des informations personnelles que vous nous fournissez volontairement lorsque vous créez un compte, créez un profil, rejoignez des équipes ou nous contactez. Cela peut inclure :",
+        "text": "Nous pouvons collecter des informations personnelles que vous nous fournissez volontairement lorsque vous créez un compte, créez un profil, vous connectez avec des professionnels de santé ou nous contactez. Cela peut inclure :",
         "title": "Informations Personnelles"
       },
       "title": "Informations que Nous Collectons"
@@ -574,7 +491,7 @@
       "title": "Transferts Internationaux de Données"
     },
     "introduction": {
-      "text": "Chez {{companyName}}, nous nous engageons à protéger votre vie privée et à assurer la sécurité de vos informations personnelles. Cette Politique de Confidentialité explique comment nous collectons, utilisons, divulguons et protégeons vos informations lorsque vous utilisez notre plateforme communautaire sportive.",
+      "text": "Chez {{companyName}}, nous nous engageons à protéger votre vie privée et à assurer la sécurité de vos informations personnelles. Cette Politique de Confidentialité explique comment nous collectons, utilisons, divulguons et protégeons vos informations lorsque vous utilisez notre plateforme de santé.",
       "title": "Introduction"
     },
     "lastUpdated": "Dernière mise à jour :",
@@ -643,7 +560,7 @@
       "title": "Propriété Intellectuelle"
     },
     "introduction": {
-      "text": "Bienvenue sur {{companyName}} ! Ces Conditions d'Utilisation (\"Conditions\") régissent votre utilisation de notre plateforme communautaire sportive et de nos services. En accédant ou en utilisant notre plateforme, vous acceptez d'être lié par ces Conditions.",
+      "text": "Bienvenue sur {{companyName}} ! Ces Conditions d'Utilisation (\"Conditions\") régissent votre utilisation de notre plateforme de santé et de nos services. En accédant ou en utilisant notre plateforme, vous acceptez d'être lié par ces Conditions.",
       "title": "Introduction"
     },
     "lastUpdated": "Dernière mise à jour :",
@@ -673,10 +590,10 @@
     "useOfServices": {
       "permitted": {
         "items": {
-          "connect": "Se connecter avec d'autres joueurs et équipes",
-          "create": "Créer et gérer des équipes sportives",
-          "participate": "Participer à des activités et événements sportifs",
-          "share": "Partager du contenu et des expériences liés au sport"
+          "connect": "Se connecter avec des professionnels de santé et patients",
+          "create": "Créer et gérer des dossiers patients",
+          "participate": "Participer à des activités de santé et consultations",
+          "share": "Partager du contenu lié à la santé et des informations médicales"
         },
         "title": "Utilisations Autorisées"
       },
@@ -691,7 +608,7 @@
         },
         "title": "Utilisations Interdites"
       },
-      "text": "Notre plateforme fournit des outils et services pour vous aider à vous connecter avec d'autres passionnés de sport, créer et rejoindre des équipes, et participer à des activités sportives. Vous ne pouvez utiliser nos services qu'à des fins légales.",
+      "text": "Notre plateforme fournit des outils et services pour vous aider à vous connecter avec des professionnels de santé, gérer les dossiers patients, et participer à des activités de santé. Vous ne pouvez utiliser nos services qu'à des fins légales.",
       "title": "Utilisation des Services"
     },
     "userContent": {
@@ -713,34 +630,14 @@
       "title": "Contenu Utilisateur"
     }
   },
-  "time": {
-    "ago": "il y a {{time}}",
-    "days": "{{count}} jour_plural",
-    "hours": "{{count}} heure_plural",
-    "in": "dans {{time}}",
-    "minutes": "{{count}} minute_plural",
-    "months": "{{count}} mois_plural",
-    "now": "maintenant",
-    "seconds": "{{count}} seconde_plural",
-    "weeks": "{{count}} semaine_plural",
-    "years": "{{count}} année_plural"
-  },
   "user": {
     "guest": "Invité"
   },
   "validation": {
-    "date": "Veuillez entrer une date valide",
     "email": "Veuillez entrer une adresse email valide",
-    "integer": "Veuillez entrer un entier valide",
-    "invalidEmail": "Veuillez entrer une adresse email valide",
-    "max": "{{field}} ne doit pas dépasser {{max}} caractères",
     "min": "{{field}} doit contenir au moins {{min}} caractères",
-    "number": "Veuillez entrer un nombre valide",
     "passwordComplexity": "Le mot de passe doit contenir au moins une lettre majuscule, une lettre minuscule et un chiffre",
     "passwordMatch": "Les mots de passe ne correspondent pas",
-    "phone": "Veuillez entrer un numéro de téléphone valide",
-    "required": "{{field}} est requis",
-    "time": "Veuillez entrer une heure valide",
-    "url": "Veuillez entrer une URL valide"
+    "required": "{{field}} est requis"
   }
 }

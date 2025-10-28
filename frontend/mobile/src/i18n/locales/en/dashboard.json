@@ -11,18 +11,17 @@
     "refresh": "Refresh Data",
     "view": "View"
   },
-  "description": "Here's an overview of your gaming activity and quick actions to get you started.",
-  "findOpponents": "Find Opponents",
-  "gameResult": {
-    "draw": "Draw",
-    "loss": "Loss",
-    "win": "Win"
+  "description": "Here's an overview of your healthcare activity and quick actions to get you started.",
+  "findProfessionals": "Find Professionals",
+  "sessionResult": {
+    "draw": "Pending",
+    "failure": "Failed",
+    "success": "Success"
   },
-  "joinTournament": "Join Tournament",
-  "loss": "Loss",
-  "losses": "Losses",
+  "joinProgram": "Join Program",
+  "failure": "Failed",
+  "failures": "Failed Sessions",
   "noAchievements": "No achievements yet",
-  "noRecentGames": "No recent games",
   "notifications": {
     "markAllRead": "Mark all as read",
     "markRead": "Mark as read",
@@ -39,32 +38,25 @@
     "title": "Overview"
   },
   "quickActions": {
-    "findPlayers": "Find Players",
-    "newGame": "Start New Game",
+    "findProfessionals": "Find Professionals",
     "title": "Quick Actions",
     "viewStats": "View Statistics"
   },
-  "readyToPlay": "Ready to dominate today's matches?",
-  "recentGames": {
-    "title": "Recent Games",
-    "viewAll": "View All"
-  },
-  "startNewGame": "Start New Game",
   "stats": {
     "active": "Active",
     "change": "Change",
     "completed": "Completed",
     "growth": "Growth",
     "lastMonth": "Last month",
-    "losses": "Losses",
+    "failures": "Failed Sessions",
     "pending": "Pending",
     "thisMonth": "This month",
     "thisWeek": "This week",
     "today": "Today",
     "total": "Total",
-    "totalGames": "Total Games",
-    "winRate": "Win Rate",
-    "wins": "Wins"
+    "totalSessions": "Total Sessions",
+    "successRate": "Success Rate",
+    "successes": "Successful Sessions"
   },
   "tables": {
     "empty": "No items found",
@@ -76,12 +68,12 @@
     "rowsPerPage": "Rows per page"
   },
   "title": "Dashboard",
-  "totalGames": "Total Games",
+  "totalSessions": "Total Sessions",
   "user": "User",
   "viewAll": "View All",
   "welcome": "Welcome back, {{name}}!",
   "welcomeBack": "Welcome back",
-  "win": "Win",
-  "winRate": "Win Rate",
-  "wins": "Wins"
+  "success": "Success",
+  "successRate": "Success Rate",
+  "successes": "Successful Sessions"
 }

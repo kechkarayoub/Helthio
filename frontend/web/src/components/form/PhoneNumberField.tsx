@@ -80,15 +80,15 @@ const PhoneNumberField: React.FC<PhoneNumberFieldProps> = ({
           excludeCountries={EXCLUDED_COUNTRIES}
           preferredCountries={['ma'].concat(defaultCountry === 'ma' ? [] : [defaultCountry])}
           inputProps={{
-            placeholder: placeholder || t('common:form.phone_number'),
+            placeholder: placeholder || t('common:form.phoneNumber'),
             disabled: disabled || isLoadingLocation,
-            'aria-label': label || t('common:form.phone_number'),
+            'aria-label': label || t('common:form.phoneNumber'),
             'aria-invalid': !!error,
             'aria-describedby': error ? `${label}-error` : undefined,
             required,
             'data-testid': 'phone-input-field',
           }}
-          searchPlaceholder={t('common:form.phone.search_placeholder')}
+          searchPlaceholder={t('common:form.phone.searchPlaceholder')}
           searchNotFound={t('common:form.phone.searchNotFound')}
           enableSearch
           disableDropdown={disabled || isLoadingLocation}

@@ -88,15 +88,15 @@ const CustomSelect: React.FC<CustomSelectProps> = ({
         value={selectedOption}
         className="custom-select__control"
         onChange={opt => onChange(opt ? (opt as CustomSelectOption).value : null)}
-        placeholder={placeholder || t('profile:placeholders.select_country')}
+        placeholder={placeholder || t('profile:placeholders.selectCountry')}
         isDisabled={disabled}
         isClearable={isClearable}
         isSearchable={isSearchable}
         classNamePrefix="custom-select"
-        aria-label={label || t('profile:placeholders.select_country')}
+        aria-label={label || t('profile:placeholders.selectCountry')}
         aria-invalid={!!error}
         aria-describedby={error ? `${label}-error` : undefined}
-        noOptionsMessage={() => t('profile:select.no_options')}
+        noOptionsMessage={() => t('profile:select.noOptions')}
         components={showCountriesFlags ? {
           SingleValue: CustomSingleValueWithFlag,
           Option: CustomOptionWithFlag,

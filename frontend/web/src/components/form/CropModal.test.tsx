@@ -29,7 +29,7 @@ jest.mock('react-i18next', () => ({
   useTranslation: () => ({
     t: (key: string) => {
       const translations: { [key: string]: string } = {
-        'common:form.crop_photo': 'Crop Photo',
+        'common:form.CropPhoto': 'Crop Photo',
         'common:app.cancel': 'Cancel',
         'common:form.confirm': 'Confirm',
       };

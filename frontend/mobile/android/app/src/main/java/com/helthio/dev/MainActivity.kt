@@ -1,4 +1,4 @@
-package com.helthiomobile
+package com.helthio.dev
 
 import android.os.Bundle
 import com.facebook.react.ReactActivity

@@ -1,87 +1,19 @@
 {
-  "achievements": "Achievements",
-  "actions": {
-    "configure": "Configure",
-    "create": "Create New",
-    "delete": "Delete",
-    "edit": "Edit",
-    "export": "Export",
-    "import": "Import",
-    "manage": "Manage",
-    "refresh": "Refresh Data",
-    "view": "View"
-  },
-  "description": "Here's an overview of your gaming activity and quick actions to get you started.",
-  "find_opponents": "Find Opponents",
-  "game_result": {
-    "draw": "Draw",
-    "loss": "Loss",
-    "win": "Win"
-  },
-  "join_tournament": "Join Tournament",
-  "loss": "Loss",
-  "losses": "Losses",
-  "no_achievements": "No achievements yet",
-  "no_recent_games": "No recent games",
-  "notifications": {
-    "markAllRead": "Mark all as read",
-    "markRead": "Mark as read",
-    "newMessage": "New message",
-    "noNotifications": "No notifications",
-    "reminder": "Reminder",
-    "systemUpdate": "System update",
-    "title": "Notifications"
-  },
-  "overview": {
-    "notifications": "Notifications",
-    "recent": "Recent Activity",
-    "stats": "Statistics",
-    "title": "Overview"
-  },
-  "quick_actions": {
-    "find_players": "Find Players",
-    "new_game": "Start New Game",
+  "description": "Here's an overview of your healthcare activity and quick actions to get you started.",
+  "quickActions": {
+    "findProfessionals": "Find Professionals",
+    "startNewSession": "Start New Session",
     "title": "Quick Actions",
-    "view_stats": "View Statistics"
+    "viewStats": "View Statistics"
   },
-  "ready_to_play": "Ready to dominate today's matches?",
-  "recent_games": {
-    "title": "Recent Games",
-    "view_all": "View All"
+  "recentSessions": {
+    "title": "Recent Sessions",
+    "viewAll": "View All"
   },
-  "start_new_game": "Start New Game",
   "stats": {
-    "active": "Active",
-    "change": "Change",
-    "completed": "Completed",
-    "growth": "Growth",
-    "lastMonth": "Last month",
-    "losses": "Losses",
-    "pending": "Pending",
-    "thisMonth": "This month",
-    "thisWeek": "This week",
-    "today": "Today",
-    "total": "Total",
-    "total_games": "Total Games",
-    "win_rate": "Win Rate",
-    "wins": "Wins"
+    "failures": "Failed Sessions",
+    "totalSessions": "Total Sessions",
+    "successes": "Successful Sessions"
   },
-  "tables": {
-    "empty": "No items found",
-    "error": "Failed to load data",
-    "loading": "Loading data...",
-    "noData": "No data available",
-    "of": "of",
-    "page": "Page",
-    "rowsPerPage": "Rows per page"
-  },
-  "title": "Dashboard",
-  "total_games": "Total Games",
-  "user": "User",
-  "view_all": "View All",
-  "welcome": "Welcome back, {{name}}!",
-  "welcome_back": "Welcome back",
-  "win": "Win",
-  "win_rate": "Win Rate",
-  "wins": "Wins"
+  "welcome": "Welcome back, {{name}}!"
 }

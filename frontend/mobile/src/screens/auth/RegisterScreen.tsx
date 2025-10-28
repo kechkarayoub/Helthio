@@ -24,6 +24,7 @@ import { useTranslation } from 'react-i18next';
 import { AuthStackParamList } from '../../navigation/AppNavigation';
 import CustomTextInput from '../../components/form/CustomTextInput';
 import CustomButton from '../../components/form/CustomButton';
+import CustomCheckbox from '../../components/form/CustomCheckbox';
 import LoadingSpinner from '../../components/LoadingSpinner';
 import SocialLoginButton from '../../components/SocialLoginButton';
 import AppHeader from '../../components/AppHeader';
@@ -35,6 +36,7 @@ import useAuth from '../../hooks/useAuth';
 import { RegisterCredentials, SocialLoginCredentials } from '../../types/auth.types';
 import { SocialAuthResult } from '../../services/SocialAuthService';
 import config from '../../config/config';
+import { usePrivacyPolicyModal, useTermsOfServiceModal, useCookiesPolicyModal } from '../../components/modals/ModalManager';
 
 type RegisterScreenNavigationProp = StackNavigationProp<AuthStackParamList, 'Register'>;
 
@@ -46,10 +48,20 @@ const RegisterScreen: React.FC = () => {
   const { register, socialLogin, isRegistering } = useAuth();
   const [showPassword, setShowPassword] = useState(false);
   const [showConfirmPassword, setShowConfirmPassword] = useState(false);
+  
+  // Use modal management hooks
+  const privacyModal = usePrivacyPolicyModal();
+  const termsModal = useTermsOfServiceModal();
+  const cookiesModal = useCookiesPolicyModal();
+  
   // Guard to avoid double submission (fast double tap or secondary trigger)
   const submittingRef = useRef(false);
 
-  type RegisterFormValues = RegisterCredentials; // mirror web version
+  type RegisterFormValues = RegisterCredentials & {
+    acceptTerms: boolean;
+    acceptPrivacy: boolean;
+    acceptCookies: boolean;
+  };
 
   const registerSchema: yup.ObjectSchema<any> = yup.object({
     firstName: yup
@@ -76,6 +88,15 @@ const RegisterScreen: React.FC = () => {
       .string()
       .oneOf([yup.ref('password')], t('auth:validation.passwordsMatch'))
       .required(t('auth:validation.confirmPasswordRequired')),
+    acceptTerms: yup
+      .boolean()
+      .oneOf([true], t('auth:validation.acceptTermsRequired', { defaultValue: 'You must accept the Terms of Service' })),
+    acceptPrivacy: yup
+      .boolean()
+      .oneOf([true], t('auth:validation.acceptPrivacyRequired', { defaultValue: 'You must accept the Privacy Policy' })),
+    acceptCookies: yup
+      .boolean()
+      .oneOf([true], t('auth:validation.acceptCookiesRequired', { defaultValue: 'You must accept the Cookies Policy' })),
   });
 
   const {
@@ -93,6 +114,9 @@ const RegisterScreen: React.FC = () => {
       email: '',
       password: '',
       confirmPassword: '',
+      acceptTerms: false,
+      acceptPrivacy: false,
+      acceptCookies: false,
     },
   });
 
@@ -443,6 +467,80 @@ const RegisterScreen: React.FC = () => {
                 )}
               />
 
+              {/* Terms and Privacy Acceptance */}
+              <View style={styles.termsSection}>
+                <Controller
+                  control={control}
+                  name="acceptTerms"
+                  render={({ field: { onChange, value } }) => (
+                    <CustomCheckbox
+                      value={value}
+                      onValueChange={onChange}
+                      error={errors.acceptTerms?.message}
+                      label={
+                        <View style={styles.termsLabelContainer}>
+                          <Text style={[styles.termsText, { color: colors.text }]}>
+                            {t('auth:register.acceptTerms', { defaultValue: 'I agree to the' })}{' '}
+                          </Text>
+                          <TouchableOpacity onPress={() => termsModal.open()}>
+                            <Text style={[styles.termsLink, { color: colors.primary }]}>
+                              {t('auth:register.termsOfService', { defaultValue: 'Terms of Service' })}
+                            </Text>
+                          </TouchableOpacity>
+                        </View>
+                      }
+                    />
+                  )}
+                />
+
+                <Controller
+                  control={control}
+                  name="acceptPrivacy"
+                  render={({ field: { onChange, value } }) => (
+                    <CustomCheckbox
+                      value={value}
+                      onValueChange={onChange}
+                      error={errors.acceptPrivacy?.message}
+                      label={
+                        <View style={styles.termsLabelContainer}>
+                          <Text style={[styles.termsText, { color: colors.text }]}>
+                            {t('auth:register.acceptPrivacy', { defaultValue: 'I agree to the' })}{' '}
+                          </Text>
+                          <TouchableOpacity onPress={() => privacyModal.open()}>
+                            <Text style={[styles.termsLink, { color: colors.primary }]}>
+                              {t('auth:register.privacyPolicy', { defaultValue: 'Privacy Policy' })}
+                            </Text>
+                          </TouchableOpacity>
+                        </View>
+                      }
+                    />
+                  )}
+                />
+
+                <Controller
+                  control={control}
+                  name="acceptCookies"
+                  render={({ field: { onChange, value } }) => (
+                    <CustomCheckbox
+                      value={value}
+                      onValueChange={onChange}
+                      error={errors.acceptCookies?.message}
+                      label={
+                        <View style={styles.termsLabelContainer}>
+                          <Text style={[styles.termsText, { color: colors.text }]}>
+                            {t('auth:register.acceptCookies', { defaultValue: 'I agree to the' })}{' '}
+                          </Text>
+                          <TouchableOpacity onPress={() => cookiesModal.open()}>
+                            <Text style={[styles.termsLink, { color: colors.primary }]}>
+                              {t('auth:register.cookiesPolicy', { defaultValue: 'Cookies Policy' })}
+                            </Text>
+                          </TouchableOpacity>
+                        </View>
+                      }
+                    />
+                  )}
+                />
+              </View>
 
               {/* Create Account Button */}
               <CustomButton
@@ -567,6 +665,23 @@ const styles = StyleSheet.create({
   passwordStrengthText: {
     fontSize: 12,
     fontWeight: '500',
+  },
+  termsSection: {
+    marginVertical: 16,
+  },
+  termsLabelContainer: {
+    flexDirection: 'row',
+    flexWrap: 'wrap',
+    alignItems: 'center',
+  },
+  termsText: {
+    fontSize: 14,
+    lineHeight: 20,
+  },
+  termsLink: {
+    fontSize: 14,
+    fontWeight: '600',
+    textDecorationLine: 'underline',
   },
 });
 

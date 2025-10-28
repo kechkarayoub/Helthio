@@ -111,7 +111,7 @@ describe('CustomDatePicker', () => {
     mockUseTranslation.mockReturnValue({
       t: (key: string) => {
         const translations: { [key: string]: string } = {
-          'profile:placeholders.date_placeholder': 'Select date',
+          'profile:placeholders.datePlaceholder': 'Select date',
         };
         return translations[key] || key;
       },

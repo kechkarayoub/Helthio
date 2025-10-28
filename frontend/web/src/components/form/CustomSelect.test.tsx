@@ -29,8 +29,8 @@ jest.mock('react-i18next', () => ({
   useTranslation: () => ({
     t: (key: string) => {
       const translations: { [key: string]: string } = {
-        'profile:placeholders.select_country': 'Select a country',
-        'profile:select.no_options': 'No options available',
+        'profile:placeholders.selectCountry': 'Select a country',
+        'profile:select.noOptions': 'No options available',
       };
       return translations[key] || key;
     },

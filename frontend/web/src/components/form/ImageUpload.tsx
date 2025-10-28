@@ -58,10 +58,10 @@ const ImageUpload: React.FC<ImageUploadProps> = ({
 
   const validateFile = (file: File): string | null => {
     if (!acceptedTypes.includes(file.type)) {
-      return t('common:form.image_invalid_type');
+      return t('common:form.imageInvalidType');
     }
     if (file.size > maxSize * 1024 * 1024) {
-      return t('common:form.image_too_large', { size: maxSize });
+      return t('common:form.imageTooLarge', { size: maxSize });
     }
     return null;
   };
@@ -171,7 +171,7 @@ const ImageUpload: React.FC<ImageUploadProps> = ({
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" />
                 </svg>
-                {t('common:form.change_image')}
+                {t('common:form.changeImage')}
               </button>
               {hasCamera && (
                 <button
@@ -183,7 +183,7 @@ const ImageUpload: React.FC<ImageUploadProps> = ({
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" />
                   </svg>
-                  {t('common:form.take_photo')}
+                  {t('common:form.takePhoto')}
                 </button>
               )}
               <button
@@ -194,7 +194,7 @@ const ImageUpload: React.FC<ImageUploadProps> = ({
                 <svg className="icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
                 </svg>
-                {t('common:form.remove_image')}
+                {t('common:form.removeImage')}
               </button>
             </div>
           </div>
@@ -212,10 +212,10 @@ const ImageUpload: React.FC<ImageUploadProps> = ({
               </svg>
               <div className="image-upload__text">
                 <p className="image-upload__primary-text">
-                  {placeholder || t('common:form.image_upload_text')}
+                  {placeholder || t('common:form.imageUploadText')}
                 </p>
                 <p className="image-upload__secondary-text">
-                  {t('common:form.image_upload_hint', { 
+                  {t('common:form.imageUploadHint', { 
                     types: acceptedTypes.map(type => type.split('/')[1].toUpperCase()).join(', '),
                     size: maxSize 
                   })}
@@ -237,7 +237,7 @@ const ImageUpload: React.FC<ImageUploadProps> = ({
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" />
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 13a3 3 0 11-6 0 3 3 0 016 0z" />
                   </svg>
-                  {t('common:form.take_photo')}
+                  {t('common:form.takePhoto')}
                 </button>
               </div>
             )}
@@ -267,7 +267,7 @@ const ImageUpload: React.FC<ImageUploadProps> = ({
         imageSrc={selectedImageForCrop}
         onConfirm={handleCropConfirm}
         onClose={handleCropCancel}
-        title={t('common:form.crop_image')}
+        title={t('common:form.cropImage')}
       />
     </div>
   );

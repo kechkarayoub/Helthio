@@ -29,11 +29,11 @@ jest.mock('react-i18next', () => ({
   useTranslation: () => ({
     t: (key: string) => {
       const translations: { [key: string]: string } = {
-        'errors:unexpected_error': 'Something went wrong',
-        'errors:error_description': 'We encountered an unexpected error. Please try reloading the page or contact support if the problem persists.',
-        'errors:error_details': 'Error Details',
-        'errors:reload_page': 'Reload Page',
-        'errors:go_back': 'Go Back',
+        'errors:unexpectedError': 'Something went wrong',
+        'errors:errorDescription': 'We encountered an unexpected error. Please try reloading the page or contact support if the problem persists.',
+        'errors:errorDetails': 'Error Details',
+        'errors:reloadPage': 'Reload Page',
+        'errors:goBack': 'Go Back',
       };
       return translations[key] || key;
     },

@@ -91,7 +91,7 @@ const CustomDatePicker: React.FC<CustomDatePickerProps> = ({
         timeIntervals={15}
         minDate={minDate}
         maxDate={maxDate}
-        placeholderText={placeholder || t('profile:placeholders.date_placeholder')}
+        placeholderText={placeholder || t('profile:placeholders.datePlaceholder')}
         disabled={disabled}
         yearDropdownItemNumber={yearDropdownItemNumber}
         scrollableYearDropdown={true}
@@ -99,7 +99,7 @@ const CustomDatePicker: React.FC<CustomDatePickerProps> = ({
         showYearDropdown={showYearDropdown}
         showMonthDropdown={showMonthDropdown}
         className="custom-datepicker__input"
-        aria-label={label || t('profile:placeholders.date_placeholder')}
+        aria-label={label || t('profile:placeholders.datePlaceholder')}
         aria-invalid={!!error}
         aria-describedby={error ? `${label}-error` : undefined}
       />

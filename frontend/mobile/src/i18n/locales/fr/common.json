@@ -1,24 +1,24 @@
 {
   "about": {
-    "community": "Communauté",
-    "communityBuilding": "Construction de la Communauté",
-    "communityBuildingDesc": "Connectez-vous avec d'autres athlètes, partagez des expériences et construisez des relations durables au sein de la communauté sportive.",
-    "communityDesc": "Créer des connexions qui durent au-delà du jeu",
-    "contactText": "Vous avez des questions ou souhaitez en savoir plus ? Nous serions ravis de vous entendre ! Contactez notre équipe pour obtenir de l'aide, des partenariats ou des demandes générales.",
-    "eventOrganization": "Organisation d'Événements",
-    "eventOrganizationDesc": "Organisez des tournois, des matchs et des événements sportifs avec des outils de planification et de gestion faciles.",
+    "accessibility": "Accessibilité",
+    "accessibilityDesc": "Rendre les services de santé accessibles à tous, partout",
+    "care": "Soins",
+    "careDesc": "Placer le bien-être des patients au centre de tout ce que nous faisons",
+    "contactText": "Vous avez des questions sur notre plateforme de santé ou voulez en savoir plus ? Nous aimerions avoir de vos nouvelles ! Contactez notre équipe pour le support, les partenariats ou les demandes générales sur les solutions de santé numérique.",
+    "digitalIntegration": "Intégration Numérique",
+    "digitalIntegrationDesc": "Processus de soins de santé sans papier avec identification par code QR, prescriptions numériques et intégration transparente entre cliniques, laboratoires, centres de radiologie et pharmacies.",
     "excellence": "Excellence",
-    "excellenceDesc": "S'efforcer d'être le meilleur dans tout ce que nous faisons",
+    "excellenceDesc": "Viser les plus hauts standards dans la prestation de soins de santé",
     "getInTouch": "Contactez-nous",
-    "inclusivity": "Inclusivité",
-    "inclusivityDesc": "Accueillir les athlètes de tous niveaux et de toutes origines",
+    "healthcareWorkflow": "Flux de Travail Médical",
+    "healthcareWorkflowDesc": "Rationalisez les rendez-vous médicaux, les ordonnances de laboratoire, les demandes de radiologie et la gestion des prescriptions entre médecins, patients et prestataires de soins.",
     "innovation": "Innovation",
-    "innovationDesc": "Utiliser la technologie pour améliorer l'expérience sportive",
-    "missionText": "Chez Helthio, nous croyons en la réunification des communautés sportives. Notre plateforme connecte les athlètes, les équipes et les passionnés de sport, en fournissant des outils pour organiser, participer et exceller dans diverses activités sportives.",
+    "innovationDesc": "Utiliser la technologie pour améliorer la prestation de soins de santé et l'expérience patient",
+    "missionText": "Chez Helthio, nous croyons en la révolution des soins de santé par l'innovation numérique. Notre plateforme connecte patients, médecins, cliniques, laboratoires et pharmacies, fournissant des outils transparents pour gérer les dossiers médicaux, rationaliser les processus de soins et améliorer les soins aux patients grâce à la technologie.",
     "ourMission": "Notre Mission",
     "ourValues": "Nos Valeurs",
-    "teamManagement": "Gestion d'Équipe",
-    "teamManagementDesc": "Créer et gérer des équipes sportives, suivre les statistiques des joueurs et organiser des activités d'équipe.",
+    "patientManagement": "Gestion des Patients",
+    "patientManagementDesc": "Dossiers de santé numériques complets, planification de rendez-vous et identification transparente des patients grâce aux codes QR et codes patients uniques.",
     "whatWeOffer": "Ce Que Nous Offrons"
   },
   "actions": {
@@ -56,7 +56,7 @@
     "search": "Rechercher",
     "sending": "Envoi en cours...",
     "submit": "Soumettre",
-    "tagline": "Votre Plateforme Communautaire Sportive",
+    "tagline": "Votre Plateforme de Santé Numérique",
     "update": "Mettre à jour",
     "updating": "Mise à jour en cours...",
     "user": "Utilisateur",
@@ -156,7 +156,7 @@
       "title": "Impact de la Désactivation des Cookies"
     },
     "introduction": {
-      "text": "Cette Politique de Cookies explique comment {{companyName}} utilise des cookies et des technologies de suivi similaires lorsque vous visitez notre plateforme communautaire sportive. Nous utilisons des cookies pour améliorer votre expérience, analyser les modèles d'utilisation et fournir un contenu personnalisé.",
+      "text": "Cette Politique de Cookies explique comment {{companyName}} utilise des cookies et des technologies de suivi similaires lorsque vous visitez notre plateforme de santé numérique. Nous utilisons des cookies pour améliorer votre expérience, analyser les modèles d'utilisation et fournir un contenu personnalisé.",
       "title": "Qu'est-ce que les Cookies ?"
     },
     "lastUpdated": "Dernière mise à jour :",
@@ -244,36 +244,37 @@
   "errors": {
     "generic": "Quelque chose s'est mal passé. Veuillez réessayer.",
     "network": "Erreur réseau. Veuillez vérifier votre connexion.",
-    "server": "Erreur serveur. Veuillez réessayer plus tard."
+    "server": "Erreur serveur. Veuillez réessayer plus tard.",
+    "loadingContent": "Échec du chargement du contenu. Veuillez réessayer."
   },
   "features": {
     "advancedFeatures": "Fonctionnalités Avancées",
     "analytics": "Analyses de Performance",
-    "analyticsDesc": "Suivez des statistiques détaillées, analysez les tendances de performance et générez des rapports complets pour les joueurs et les équipes.",
+    "analyticsDesc": "Suivez des statistiques détaillées de santé, analysez les tendances de progrès des patients et générez des rapports médicaux complets pour les patients et les professionnels de la santé.",
     "communication": "Communication en Temps Réel",
-    "communicationDesc": "Restez connecté avec la messagerie instantanée, les annonces d'équipe et les discussions de groupe. Ne manquez jamais les mises à jour importantes.",
+    "communicationDesc": "Restez connecté avec la messagerie sécurisée, les notifications aux patients et les discussions de professionnels de santé. Ne manquez jamais les mises à jour médicales importantes.",
     "coreFeatures": "Fonctionnalités Principales",
     "eventOrganization": "Organisation d'Événements",
-    "eventOrganizationDesc": "Planifiez des tournois, des matchs et des sessions d'entraînement. Envoyez des rappels automatisés et gérez la logistique d'événements sans effort.",
+    "eventOrganizationDesc": "Planifiez des rendez-vous médicaux, des séances de traitement et des consultations de santé. Envoyez des rappels automatisés et gérez la logistique des soins de santé sans effort.",
     "freeTrial": "Essai gratuit de 30 jours",
     "getStarted": "Prêt à Commencer ?",
-    "getStartedDesc": "Rejoignez des milliers de communautés sportives utilisant déjà Helthio pour gérer leurs équipes et événements.",
+    "getStartedDesc": "Rejoignez des milliers d'organisations de santé utilisant déjà Helthio pour gérer leurs patients et services médicaux.",
     "integration": "Intégrations Tierces",
-    "integrationDesc": "Connectez-vous avec des trackers de fitness populaires, des systèmes de paiement et des plateformes de médias sociaux.",
-    "liveTracking": "Suivi de Match en Direct",
-    "liveTrackingDesc": "Mises à jour de score en temps réel, commentaires en direct et statistiques de match instantanées.",
+    "integrationDesc": "Connectez-vous avec des moniteurs de santé populaires, des systèmes de paiement et des plateformes de médias sociaux.",
+    "liveTracking": "Surveillance de Santé en Direct",
+    "liveTrackingDesc": "Mises à jour des métriques de santé en temps réel, surveillance médicale en direct et rapports instantanés sur l'état des patients.",
     "mobileApp": "Application Mobile",
     "mobileAppDesc": "Accédez à toutes les fonctionnalités en déplacement avec nos applications mobiles natives pour appareils iOS et Android.",
     "noSetupFee": "Aucun frais d'installation",
     "security": "Sécurité Avancée",
     "securityDesc": "Sécurité de niveau entreprise avec chiffrement des données, authentification sécurisée et contrôles de confidentialité.",
-    "subtitle": "Tout ce dont vous avez besoin pour gérer, organiser et développer votre communauté sportive",
+    "subtitle": "Tout ce dont vous avez besoin pour gérer, organiser et développer votre communauté de santé",
     "support": "Support client 24/7",
-    "teamManagement": "Gestion d'Équipe",
-    "teamManagementDesc": "Créez et gérez des équipes, suivez les listes de joueurs, surveillez les statistiques de performance et organisez les activités d'équipe avec facilité.",
-    "title": "Fonctionnalités Puissantes pour les Communautés Sportives",
-    "tournaments": "Gestion de Tournois",
-    "tournamentsDesc": "Créez et gérez des tournois avec génération de brackets, suivi des scores et planification automatisée."
+    "teamManagement": "Gestion des Patients",
+    "teamManagementDesc": "Créez et gérez des profils de patients, suivez les dossiers médicaux, surveillez les statistiques de santé et organisez les activités de soins avec facilité.",
+    "title": "Fonctionnalités Puissantes pour les Communautés de Santé",
+    "tournaments": "Gestion des Traitements",
+    "tournamentsDesc": "Créez et gérez des plans de traitement avec suivi des progrès, surveillance des médicaments et planification automatisée."
   },
   "footer": {
     "about": "À Propos",
@@ -359,7 +360,7 @@
       "billingPayments": "Facturation et Paiements",
       "gettingStarted": "Premiers Pas",
       "privacySecurity": "Confidentialité et Sécurité",
-      "teamsManagement": "Gestion des Équipes",
+      "patientsManagement": "Gestion des Patients",
       "troubleshooting": "Dépannage"
     },
     "contactSupport": {
@@ -394,7 +395,7 @@
           "question": "Quelle est votre politique de remboursement ?"
         },
         "subscriptionPlans": {
-          "answer": "Nous proposons des formules Gratuite, Premium et Équipe. La formule Gratuite inclut les fonctionnalités de base, Premium ajoute des analyses avancées et un support prioritaire, tandis que les formules Équipe incluent des outils de gestion supplémentaires et des limites plus élevées.",
+          "answer": "Nous proposons des formules Gratuite, Professionnelle et Entreprise de santé. La formule Gratuite inclut les fonctionnalités de base, Professionnelle ajoute des analyses patients avancées et un support prioritaire, tandis que les formules Entreprise incluent des outils de conformité supplémentaires et des limites patients plus élevées.",
           "question": "Quels sont les forfaits d'abonnement disponibles ?"
         }
       },
@@ -403,12 +404,12 @@
           "answer": "Pour créer un compte, cliquez sur le bouton 'S'inscrire' dans le coin supérieur droit de notre page d'accueil. Remplissez votre email, créez un mot de passe, et vérifiez votre adresse email pour commencer.",
           "question": "Comment puis-je créer un compte ?"
         },
-        "howToJoinTeam": {
-          "answer": "Vous pouvez rejoindre une équipe en recevant une invitation d'un manager d'équipe ou en cherchant des équipes publiques dans votre région. Allez dans 'Équipes' sur votre tableau de bord et utilisez la fonction de recherche ou parcourez les équipes disponibles.",
-          "question": "Comment puis-je rejoindre une équipe ?"
+        "howToJoinGroup": {
+          "answer": "Vous pouvez rejoindre un groupe de soins en recevant une invitation d'un coordinateur médical ou en cherchant des groupes de santé publics dans votre région. Allez dans 'Groupes de Soins' sur votre tableau de bord et utilisez la fonction de recherche ou parcourez les groupes disponibles.",
+          "question": "Comment puis-je rejoindre un groupe de soins ?"
         },
         "profileSetup": {
-          "answer": "Après avoir créé votre compte, allez dans les paramètres de votre profil pour ajouter vos informations personnelles, préférences sportives, niveau de compétence, et photo de profil. Un profil complet aide les autres joueurs et équipes à vous trouver.",
+          "answer": "Après avoir créé votre compte, allez dans les paramètres de votre profil pour ajouter vos informations personnelles, informations d'identification médicales, niveau de compétence, et photo de profil. Un profil complet aide les autres professionnels de santé et patients à vous trouver.",
           "question": "Comment puis-je configurer mon profil ?"
         }
       },
@@ -422,22 +423,22 @@
           "question": "Comment puis-je supprimer mon compte ?"
         },
         "whoCanSeeProfile": {
-          "answer": "Vous pouvez contrôler la visibilité de votre profil dans les Paramètres de confidentialité. Vous pouvez choisir de rendre votre profil public, visible aux membres de l'équipe uniquement, ou complètement privé.",
+          "answer": "Vous pouvez contrôler la visibilité de votre profil dans les Paramètres de confidentialité. Vous pouvez choisir de rendre votre profil public, visible aux membres du groupe de soins uniquement, ou complètement privé.",
           "question": "Qui peut voir les informations de mon profil ?"
         }
       },
-      "teamsManagement": {
-        "createTeam": {
-          "answer": "Allez dans votre tableau de bord et cliquez sur 'Créer une équipe'. Remplissez les détails de votre équipe incluant le nom, sport, localisation, et description de l'équipe. Vous pouvez ensuite inviter des joueurs à rejoindre votre équipe.",
-          "question": "Comment puis-je créer une nouvelle équipe ?"
+      "groupsManagement": {
+        "createGroup": {
+          "answer": "Allez dans votre tableau de bord et cliquez sur 'Créer un Groupe de Soins'. Remplissez les détails de votre groupe incluant le nom, spécialité médicale, localisation, et description du groupe. Vous pouvez ensuite inviter des professionnels de santé à rejoindre votre groupe.",
+          "question": "Comment puis-je créer un nouveau groupe de soins ?"
         },
-        "invitePlayers": {
-          "answer": "En tant que manager d'équipe, allez sur la page de votre équipe et cliquez sur 'Inviter des joueurs'. Vous pouvez envoyer des invitations par email ou partager le code d'invitation de votre équipe avec des membres potentiels.",
-          "question": "Comment puis-je inviter des joueurs dans mon équipe ?"
+        "inviteProfessionals": {
+          "answer": "En tant que coordinateur de groupe, allez sur la page de votre groupe et cliquez sur 'Inviter des Professionnels'. Vous pouvez envoyer des invitations par email ou partager le code d'invitation de votre groupe avec des membres potentiels.",
+          "question": "Comment puis-je inviter des professionnels dans mon groupe ?"
         },
         "manageRoster": {
-          "answer": "Dans votre panneau de gestion d'équipe, vous pouvez voir tous les membres de l'équipe, assigner des rôles (capitaine, co-capitaine), gérer le statut des joueurs (actif, inactif), et retirer des joueurs si nécessaire.",
-          "question": "Comment puis-je gérer la liste de mon équipe ?"
+          "answer": "Dans votre panneau de gestion de groupe, vous pouvez voir tous les membres du groupe, assigner des rôles (coordinateur principal, coordinateur adjoint), gérer le statut des professionnels (actif, inactif), et retirer des membres si nécessaire.",
+          "question": "Comment puis-je gérer la liste de mon groupe ?"
         }
       },
       "troubleshooting": {
@@ -530,7 +531,7 @@
     "howWeUse": {
       "items": {
         "communicate": "Pour communiquer avec vous et fournir un support client",
-        "connect": "Pour vous aider à vous connecter avec d'autres joueurs et équipes",
+        "connect": "Pour vous aider à vous connecter avec des patients et professionnels de santé",
         "improve": "Pour améliorer, personnaliser et étendre nos services",
         "legal": "Pour respecter les obligations légales et protéger nos droits",
         "notifications": "Pour vous envoyer des notifications concernant votre compte et vos activités",
@@ -566,7 +567,7 @@
           "location": "Informations de localisation (si vous choisissez de les partager)",
           "name": "Nom et coordonnées (adresse email, numéro de téléphone)",
           "photos": "Photos de profil et autres images que vous téléchargez",
-          "profile": "Informations de profil (âge, préférences sportives, niveau de compétence)"
+          "profile": "Informations de profil (âge, identifiants médicaux, spécialisations)"
         },
         "text": "Nous pouvons collecter des informations personnelles que vous nous fournissez volontairement lorsque vous vous inscrivez pour un compte, créez un profil, rejoignez des équipes, ou nous contactez. Cela peut inclure :",
         "title": "Informations Personnelles"
@@ -578,7 +579,7 @@
       "title": "Transferts Internationaux de Données"
     },
     "introduction": {
-      "text": "Chez {{companyName}}, nous nous engageons à protéger votre vie privée et à garantir la sécurité de vos informations personnelles. Cette Politique de confidentialité explique comment nous collectons, utilisons, divulguons et protégeons vos informations lorsque vous utilisez notre plateforme communautaire sportive.",
+      "text": "Chez {{companyName}}, nous nous engageons à protéger votre vie privée et à garantir la sécurité de vos informations personnelles. Cette Politique de confidentialité explique comment nous collectons, utilisons, divulguons et protégeons vos informations lorsque vous utilisez notre plateforme de santé numérique.",
       "title": "Introduction"
     },
     "lastUpdated": "Dernière mise à jour :",
@@ -648,7 +649,7 @@
       "title": "Propriété Intellectuelle"
     },
     "introduction": {
-      "text": "Bienvenue sur {{companyName}} ! Ces Conditions de service (\"Conditions\") régissent votre utilisation de notre plateforme communautaire sportive et de nos services. En accédant ou en utilisant notre plateforme, vous acceptez d'être lié par ces Conditions.",
+      "text": "Bienvenue sur {{companyName}} ! Ces Conditions de service (\"Conditions\") régissent votre utilisation de notre plateforme numérique de santé et de nos services. En accédant ou en utilisant notre plateforme, vous acceptez d'être lié par ces Conditions.",
       "title": "Introduction"
     },
     "lastUpdated": "Dernière mise à jour :",
@@ -678,10 +679,10 @@
     "useOfServices": {
       "permitted": {
         "items": {
-          "connect": "Se connecter avec d'autres joueurs et équipes",
-          "create": "Créer et gérer des équipes sportives",
-          "participate": "Participer à des activités et événements sportifs",
-          "share": "Partager du contenu et des expériences liés au sport"
+          "connect": "Se connecter avec d'autres professionnels de santé et patients",
+          "create": "Créer et gérer des profils médicaux de patients",
+          "participate": "Participer à des activités et services de santé",
+          "share": "Partager du contenu et des expériences liés à la santé"
         },
         "title": "Utilisations Autorisées"
       },
@@ -696,7 +697,7 @@
         },
         "title": "Utilisations Interdites"
       },
-      "text": "Notre plateforme fournit des outils et services pour vous aider à vous connecter avec d'autres passionnés de sport, créer et rejoindre des équipes, et participer à des activités sportives. Vous ne pouvez utiliser nos services qu'à des fins légales.",
+      "text": "Notre plateforme fournit des outils et services pour vous aider à vous connecter avec d'autres professionnels de santé, créer et gérer des profils de patients, et participer à des activités de santé. Vous ne pouvez utiliser nos services qu'à des fins légales.",
       "title": "Utilisation des Services"
     },
     "userContent": {
@@ -732,6 +733,16 @@
   },
   "user": {
     "guest": "Invité"
+  },
+  "utilities": {
+    "lastUpdated": "Dernière mise à jour",
+    "email": "E-mail",
+    "phone": "Téléphone",
+    "address": "Adresse"
+  },
+  "aboutUs": {
+    "title": "À Propos de Nous",
+    "founded": "Fondé"
   },
   "validation": {
     "date": "Veuillez saisir une date valide",

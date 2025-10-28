@@ -63,12 +63,12 @@ const HelpCenterModal: React.FC<HelpCenterModalProps> = ({ isOpen, onClose, onCo
       )
     },
     {
-      id: 'leagues',
-      name: t('common:helpCenter.categories.teamsManagement', { defaultValue: 'Teams Management' }),
-      description: t('common:helpCenter.categories.teamsManagement', { defaultValue: 'Creating and managing teams' }),
+      id: 'patients',
+      name: t('common:helpCenter.categories.patientsManagement', { defaultValue: 'Patients Management' }),
+      description: t('common:helpCenter.categories.patientsManagement', { defaultValue: 'Creating and managing patient records' }),
       icon: (
         <svg viewBox="0 0 24 24" className="help-category-icon">
-          <path d="M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22A10,10 0 0,1 2,12A10,10 0 0,1 12,2M12,12.5A1.5,1.5 0 0,0 10.5,11A1.5,1.5 0 0,0 9,12.5A1.5,1.5 0 0,0 10.5,14A1.5,1.5 0 0,0 12,12.5M12,7.5A1.5,1.5 0 0,0 10.5,6A1.5,1.5 0 0,0 9,7.5A1.5,1.5 0 0,0 10.5,9A1.5,1.5 0 0,0 12,7.5M18,12.5A1.5,1.5 0 0,0 16.5,11A1.5,1.5 0 0,0 15,12.5A1.5,1.5 0 0,0 16.5,14A1.5,1.5 0 0,0 18,12.5M6,7.5A1.5,1.5 0 0,0 4.5,6A1.5,1.5 0 0,0 3,7.5A1.5,1.5 0 0,0 4.5,9A1.5,1.5 0 0,0 6,7.5Z" fill="currentColor"/>
+          <path d="M12,2A10,10 0 0,1 22,12A10,10 0 0,1 12,22A10,10 0 0,1 2,12A10,10 0 0,1 12,2M11,7V9H13V15H15V17H9V15H11V11H9V9H11V7Z" fill="currentColor"/>
         </svg>
       )
     },
@@ -105,7 +105,7 @@ const HelpCenterModal: React.FC<HelpCenterModalProps> = ({ isOpen, onClose, onCo
   ];
 
   // FAQ items
-  const faqItems: FAQItem[] = [
+  const faqItems: FAQItem[] = useMemo(() => [
     // Account & Profile FAQs
     {
       id: 'account-1',
@@ -132,29 +132,29 @@ const HelpCenterModal: React.FC<HelpCenterModalProps> = ({ isOpen, onClose, onCo
       })
     },
     
-    // Teams Management FAQs
+    // Patients Management FAQs
     {
-      id: 'leagues-1',
-      category: 'leagues',
-      question: t('common:helpCenter.faqs.teamsManagement.createTeam.question', { defaultValue: 'How do I create a new team?' }),
-      answer: t('common:helpCenter.faqs.teamsManagement.createTeam.answer', { 
-        defaultValue: 'Go to your dashboard and click Create Team. Fill in your team details including name, sport, location, and team description. You can then invite players to join your team.' 
+      id: 'patients-1',
+      category: 'patients',
+      question: t('common:helpCenter.faqs.patientsManagement.createPatient.question', { defaultValue: 'How do I create a new patient record?' }),
+      answer: t('common:helpCenter.faqs.patientsManagement.createPatient.answer', { 
+        defaultValue: 'Go to your dashboard and click Add Patient. Fill in the patient details including name, medical history, contact information, and initial assessment. Ensure all required medical information is properly documented.' 
       })
     },
     {
-      id: 'leagues-2',
-      category: 'leagues',
-      question: t('common:helpCenter.faqs.gettingStarted.howToJoinTeam.question', { defaultValue: 'How do I join a team?' }),
-      answer: t('common:helpCenter.faqs.gettingStarted.howToJoinTeam.answer', { 
-        defaultValue: 'You can join a team by receiving an invitation from a team manager or by searching for public teams in your area. Go to Teams in your dashboard and use the search function or browse available teams.' 
+      id: 'patients-2',
+      category: 'patients',
+      question: t('common:helpCenter.faqs.gettingStarted.howToAccessPatients.question', { defaultValue: 'How do I access patient records?' }),
+      answer: t('common:helpCenter.faqs.gettingStarted.howToAccessPatients.answer', { 
+        defaultValue: 'You can access patient records through your healthcare dashboard. Use the search function to find specific patients or browse your patient list. All patient data is securely encrypted and HIPAA-compliant.' 
       })
     },
     {
-      id: 'leagues-3',
-      category: 'leagues',
-      question: t('common:helpCenter.faqs.teamsManagement.manageRoster.question', { defaultValue: 'How do I manage my team roster?' }),
-      answer: t('common:helpCenter.faqs.teamsManagement.manageRoster.answer', { 
-        defaultValue: 'In your team management panel, you can view all team members, assign roles (captain, co-captain), manage player status (active, inactive), and remove players if necessary.' 
+      id: 'patients-3',
+      category: 'patients',
+      question: t('common:helpCenter.faqs.patientsManagement.manageRecords.question', { defaultValue: 'How do I manage patient medical records?' }),
+      answer: t('common:helpCenter.faqs.patientsManagement.manageRecords.answer', { 
+        defaultValue: 'In your patient management panel, you can view all medical records, update treatment plans, manage appointments, and track patient progress. All changes are automatically logged for audit purposes.' 
       })
     },
     
@@ -224,7 +224,7 @@ const HelpCenterModal: React.FC<HelpCenterModalProps> = ({ isOpen, onClose, onCo
       category: 'mobile',
       question: t('common:helpCenter.faqs.gettingStarted.profileSetup.question', { defaultValue: 'How do I set up my profile?' }),
       answer: t('common:helpCenter.faqs.gettingStarted.profileSetup.answer', { 
-        defaultValue: 'After creating your account, go to your profile settings to add your personal information, sports preferences, skill level, and profile picture. A complete profile helps other players and teams find you.' 
+        defaultValue: 'After creating your account, go to your profile settings to add your professional information, medical credentials, specializations, and profile picture. A complete profile helps patients and healthcare providers connect with you.' 
       })
     },
     
@@ -242,10 +242,10 @@ const HelpCenterModal: React.FC<HelpCenterModalProps> = ({ isOpen, onClose, onCo
       category: 'privacy',
       question: t('common:helpCenter.faqs.privacySecurity.whoCanSeeProfile.question', { defaultValue: 'Who can see my profile information?' }),
       answer: t('common:helpCenter.faqs.privacySecurity.whoCanSeeProfile.answer', { 
-        defaultValue: 'You can control your profile visibility in Privacy Settings. You can choose to make your profile public, visible to team members only, or completely private.' 
+        defaultValue: 'You can control your profile visibility in Privacy Settings. You can choose to make your profile public, visible to healthcare network members only, or completely private. All medical data remains confidential regardless of profile settings.' 
       })
     }
-  ];
+  ], [t]);
 
   // Filter FAQs based on search and category
   const filteredFAQs = useMemo(() => {
@@ -266,7 +266,7 @@ const HelpCenterModal: React.FC<HelpCenterModalProps> = ({ isOpen, onClose, onCo
     }
     
     return filtered;
-  }, [searchQuery, selectedCategory]);
+  }, [searchQuery, selectedCategory, faqItems]);
 
   // Toggle FAQ expansion
   const toggleFAQ = (faqId: string) => {

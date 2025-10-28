@@ -131,7 +131,7 @@ const AuthFooter: React.FC<AuthFooterProps> = ({
           <div className="auth-footer-brand">
             <h3 className="auth-footer-brand-name">Helthio</h3>
             <p className="auth-footer-brand-tagline">
-              {t('common:app.tagline', { defaultValue: 'Your Sports Community Platform' })}
+              {t('common:app.tagline', { defaultValue: 'Your Digital Healthcare Platform' })}
             </p>
           </div>
         </div>

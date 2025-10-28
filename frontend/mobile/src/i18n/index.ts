@@ -25,6 +25,13 @@ import enCountries from './locales/en/countries.json';
 import enErrors from './locales/en/errors.json';
 import enNavigation from './locales/en/navigation.json';
 import enLanguage from './locales/en/language.json';
+import enTerms from './locales/en/terms.json';
+import enAboutUs from './locales/en/aboutUs.json';
+import enContact from './locales/en/contact.json';
+import enCookiesPolicy from './locales/en/cookiesPolicy.json';
+import enFeatures from './locales/en/features.json';
+import enHelpCenter from './locales/en/helpCenter.json';
+import enPrivacyPolicy from './locales/en/privacyPolicy.json';
 
 import frCommon from './locales/fr/common.json';
 import frAuth from './locales/fr/auth.json';
@@ -38,6 +45,13 @@ import frCountries from './locales/fr/countries.json';
 import frErrors from './locales/fr/errors.json';
 import frNavigation from './locales/fr/navigation.json';
 import frLanguage from './locales/fr/language.json';
+import frTerms from './locales/fr/terms.json';
+import frAboutUs from './locales/fr/aboutUs.json';
+import frContact from './locales/fr/contact.json';
+import frCookiesPolicy from './locales/fr/cookiesPolicy.json';
+import frFeatures from './locales/fr/features.json';
+import frHelpCenter from './locales/fr/helpCenter.json';
+import frPrivacyPolicy from './locales/fr/privacyPolicy.json';
 
 import arCommon from './locales/ar/common.json';
 import arAuth from './locales/ar/auth.json';
@@ -51,6 +65,13 @@ import arCountries from './locales/ar/countries.json';
 import arErrors from './locales/ar/errors.json';
 import arNavigation from './locales/ar/navigation.json';
 import arLanguage from './locales/ar/language.json';
+import arTerms from './locales/ar/terms.json';
+import arAboutUs from './locales/ar/aboutUs.json';
+import arContact from './locales/ar/contact.json';
+import arCookiesPolicy from './locales/ar/cookiesPolicy.json';
+import arFeatures from './locales/ar/features.json';
+import arHelpCenter from './locales/ar/helpCenter.json';
+import arPrivacyPolicy from './locales/ar/privacyPolicy.json';
 
 const isDevelopment = __DEV__;
 
@@ -68,6 +89,13 @@ const resources = {
     errors: enErrors,
     navigation: enNavigation,
     language: enLanguage,
+    terms: enTerms,
+    aboutUs: enAboutUs,
+    contact: enContact,
+    cookiesPolicy: enCookiesPolicy,
+    features: enFeatures,
+    helpCenter: enHelpCenter,
+    privacyPolicy: enPrivacyPolicy,
   },
   fr: {
     common: frCommon,
@@ -82,6 +110,13 @@ const resources = {
     errors: frErrors,
     navigation: frNavigation,
     language: frLanguage,
+    terms: frTerms,
+    aboutUs: frAboutUs,
+    contact: frContact,
+    cookiesPolicy: frCookiesPolicy,
+    features: frFeatures,
+    helpCenter: frHelpCenter,
+    privacyPolicy: frPrivacyPolicy,
   },
   ar: {
     common: arCommon,
@@ -96,6 +131,13 @@ const resources = {
     errors: arErrors,
     navigation: arNavigation,
     language: arLanguage,
+    terms: arTerms,
+    aboutUs: arAboutUs,
+    contact: arContact,
+    cookiesPolicy: arCookiesPolicy,
+    features: arFeatures,
+    helpCenter: arHelpCenter,
+    privacyPolicy: arPrivacyPolicy,
   },
 };
 
@@ -154,7 +196,7 @@ i18n
 
     // Namespace and key options
     defaultNS: 'common',
-    ns: ['common', 'auth', 'countries', 'dashboard', 'home', 'messages', 'settings', 'profile', 'errors', 'navigation', 'language', 'websockets'],
+    ns: ['common', 'auth', 'countries', 'dashboard', 'home', 'messages', 'settings', 'profile', 'errors', 'navigation', 'language', 'websockets', 'terms', 'aboutUs', 'contact', 'cookiesPolicy', 'features', 'helpCenter', 'privacyPolicy'],
 
     // Key separator
     keySeparator: '.',

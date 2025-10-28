@@ -30,14 +30,14 @@ jest.mock('react-i18next', () => ({
   useTranslation: () => ({
     t: (key: string, options?: any) => {
       const translations: { [key: string]: string } = {
-        'common:form.image_invalid_type': 'Invalid file type',
-        'common:form.image_too_large': `File too large (max ${options?.size || 2}MB)`,
-        'common:form.change_image': 'Change Image',
-        'common:form.take_photo': 'Take Photo',
-        'common:form.remove_image': 'Remove Image',
-        'common:form.image_upload_text': 'Click to upload or drag and drop',
-        'common:form.image_upload_hint': `${options?.types || 'JPEG, PNG'} up to ${options?.size || 2}MB`,
-        'common:form.crop_image': 'Crop Image',
+        'common:form.imageInvalidType': 'Invalid file type',
+        'common:form.imageTooLarge': `File too large (max ${options?.size || 2}MB)`,
+        'common:form.changeImage': 'Change Image',
+        'common:form.takePhoto': 'Take Photo',
+        'common:form.removeImage': 'Remove Image',
+        'common:form.imageUploadText': 'Click to upload or drag and drop',
+        'common:form.imageUploadHint': `${options?.types || 'JPEG, PNG'} up to ${options?.size || 2}MB`,
+        'common:form.cropImage': 'Crop Image',
         'common:app.or': 'or',
       };
       return translations[key] || key;

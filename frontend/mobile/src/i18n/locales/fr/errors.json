@@ -3,7 +3,6 @@
   "authentication": {
     "accountDisabled": "Le compte a été désactivé",
     "accountLocked": "Le compte a été verrouillé",
-    "invalidCredentials": "E-mail ou mot de passe invalide",
     "loginRequired": "Veuillez vous connecter pour continuer",
     "sessionExpired": "Votre session a expiré. Veuillez vous reconnecter.",
     "title": "Erreur d'authentification",

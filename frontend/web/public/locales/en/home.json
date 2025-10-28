@@ -1,19 +1,4 @@
 {
-  "actions": {
-    "createProject": "Create New Project",
-    "manageUsers": "Manage Users",
-    "systemSettings": "System Settings",
-    "viewReports": "View Reports"
-  },
   "noContentYet": "No content available yet.",
-  "quickActions": "Quick Actions",
-  "quickStats": "Quick Stats",
-  "stats": {
-    "activeProjects": "Active Projects",
-    "completedTasks": "Completed Tasks",
-    "pendingReviews": "Pending Reviews",
-    "totalUsers": "Total Users"
-  },
-  "title": "Home",
   "welcome": "Welcome back"
 }

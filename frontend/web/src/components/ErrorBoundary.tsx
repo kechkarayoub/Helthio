@@ -80,16 +80,16 @@ const ErrorFallback: React.FC<{ error?: Error }> = ({ error }) => {
         </div>
         
         <h1 className="error-boundary__title">
-          {t('errors:unexpected_error')}
+          {t('errors:unexpectedError')}
         </h1>
         
         <p className="error-boundary__message">
-          {t('errors:error_description')}
+          {t('errors:errorDescription')}
         </p>
 
         {process.env.NODE_ENV === 'development' && error && (
           <details className="error-boundary__details">
-            <summary>{t('errors:error_details')}</summary>
+            <summary>{t('errors:errorDetails')}</summary>
             <pre className="error-boundary__stack">
               {error.toString()}
               {error.stack}
@@ -102,14 +102,14 @@ const ErrorFallback: React.FC<{ error?: Error }> = ({ error }) => {
             className="error-boundary__button error-boundary__button--primary"
             onClick={handleReload}
           >
-            {t('errors:reload_page')}
+            {t('errors:reloadPage')}
           </button>
           
           <button
             className="error-boundary__button error-boundary__button--secondary"
             onClick={() => window.history.back()}
           >
-            {t('errors:go_back')}
+            {t('errors:goBack')}
           </button>
         </div>
       </div>

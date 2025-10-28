@@ -214,7 +214,7 @@ describe('ProfilePage', () => {
       expect(headings[0]).toHaveTextContent('profile:title');
       const descriptions = screen.getAllByText('profile:description');
       expect(descriptions[0]).toBeInTheDocument();
-      expect(screen.getByRole('button', { name: /profile:tabs.personal_info/i })).toBeInTheDocument();
+      expect(screen.getByRole('button', { name: /profile:tabs.personalInfo/i })).toBeInTheDocument();
     });
   });
 
@@ -222,14 +222,14 @@ describe('ProfilePage', () => {
     it('should render both tab buttons', () => {
       render(<ProfilePage />);
 
-      expect(screen.getByRole('button', { name: /profile:tabs.personal_info/i })).toBeInTheDocument();
+      expect(screen.getByRole('button', { name: /profile:tabs.personalInfo/i })).toBeInTheDocument();
       expect(screen.getByRole('button', { name: /profile:tabs.password/i })).toBeInTheDocument();
     });
 
     it('should have profile tab active by default', () => {
       render(<ProfilePage />);
 
-      const profileTab = screen.getByRole('button', { name: /profile:tabs.personal_info/i });
+      const profileTab = screen.getByRole('button', { name: /profile:tabs.personalInfo/i });
       expect(profileTab).toHaveClass('tab-button--active');
     });
 
@@ -250,7 +250,7 @@ describe('ProfilePage', () => {
       expect(screen.getByLabelText(/profile:fields.email/i)).toBeInTheDocument();
 
       // Password tab content should not be visible initially
-      expect(screen.queryByLabelText(/profile:fields.current_password/i)).not.toBeInTheDocument();
+      expect(screen.queryByLabelText(/profile:fields.currentPassword/i)).not.toBeInTheDocument();
     });
   });
 
@@ -279,7 +279,7 @@ describe('ProfilePage', () => {
       it('should disable phone number field when validated', () => {
         render(<ProfilePage />);
 
-        expect(screen.getByLabelText(/profile:fields.phone_number/i)).toBeDisabled();
+        expect(screen.getByLabelText(/profile:fields.phoneNumber/i)).toBeDisabled();
       });
 
       it('should render image upload component', () => {
@@ -289,8 +289,8 @@ describe('ProfilePage', () => {
         expect(screen.getByTestId('image-upload-container')).toBeInTheDocument();
         
         // Verify image upload buttons are present
-        expect(screen.getByRole('button', { name: /common:form.change_image/i })).toBeInTheDocument();
-        expect(screen.getByRole('button', { name: /common:form.remove_image/i })).toBeInTheDocument();
+        expect(screen.getByRole('button', { name: /common:form.changeImage/i })).toBeInTheDocument();
+        expect(screen.getByRole('button', { name: /common:form.removeImage/i })).toBeInTheDocument();
       });
     });
 
@@ -302,16 +302,16 @@ describe('ProfilePage', () => {
         await userEvent.clear(screen.getByLabelText(/profile:fields.first_name/i));
         await userEvent.clear(screen.getByLabelText(/profile:fields.last_name/i));
 
-        const saveButton = screen.getByRole('button', { name: /profile:actions.save_changes/i });
+        const saveButton = screen.getByRole('button', { name: /profile:actions.saveChanges/i });
         await userEvent.click(saveButton);
 
         await waitFor(() => {
           // Look for the specific first name validation message
-          expect(screen.getByText('profile:validation.first_name_required')).toBeInTheDocument();
+          expect(screen.getByText('profile:validation.firstNameRequired')).toBeInTheDocument();
         });
         
         await waitFor(() => {
-          expect(screen.getByText('profile:validation.last_name_required')).toBeInTheDocument();
+          expect(screen.getByText('profile:validation.lastNameRequired')).toBeInTheDocument();
         });
       });
 
@@ -329,7 +329,7 @@ describe('ProfilePage', () => {
         await userEvent.clear(firstNameInput);
         await userEvent.type(firstNameInput, 'John123');
 
-        const saveButton = screen.getByRole('button', { name: /profile:actions.save_changes/i });
+        const saveButton = screen.getByRole('button', { name: /profile:actions.saveChanges/i });
         await userEvent.click(saveButton);
 
         // Just verify form submission happens, validation might vary
@@ -359,7 +359,7 @@ describe('ProfilePage', () => {
         });
 
         // Submit the form
-        const saveButton = screen.getByRole('button', { name: /profile:actions.save_changes/i });
+        const saveButton = screen.getByRole('button', { name: /profile:actions.saveChanges/i });
         expect(saveButton).not.toBeDisabled();
         
         await userEvent.click(saveButton);
@@ -371,7 +371,7 @@ describe('ProfilePage', () => {
         }, { timeout: 10000 });
 
         await waitFor(() => {
-          expect(toast.success).toHaveBeenCalledWith('profile:messages.profile_updated');
+          expect(toast.success).toHaveBeenCalledWith('profile:messages.profileUpdated');
         });
       });
 
@@ -387,7 +387,7 @@ describe('ProfilePage', () => {
         await userEvent.clear(firstNameInput);
         await userEvent.type(firstNameInput, 'Jane');
 
-        const saveButton = screen.getByRole('button', { name: /profile:actions.save_changes/i });
+        const saveButton = screen.getByRole('button', { name: /profile:actions.saveChanges/i });
         await userEvent.click(saveButton);
 
         await waitFor(() => {
@@ -402,13 +402,13 @@ describe('ProfilePage', () => {
         expect(screen.getByTestId('image-upload-container')).toBeInTheDocument();
         
         // Verify we can access the image upload buttons
-        expect(screen.getByRole('button', { name: /common:form.change_image/i })).toBeInTheDocument();
+        expect(screen.getByRole('button', { name: /common:form.changeImage/i })).toBeInTheDocument();
       });
 
       it('should disable save button when form is not dirty', () => {
         render(<ProfilePage />);
 
-        const saveButton = screen.getByRole('button', { name: /profile:actions.save_changes/i });
+        const saveButton = screen.getByRole('button', { name: /profile:actions.saveChanges/i });
         expect(saveButton).toBeDisabled();
       });
 
@@ -418,7 +418,7 @@ describe('ProfilePage', () => {
         const firstNameInput = screen.getByLabelText(/profile:fields.first_name/i);
         await userEvent.type(firstNameInput, 'a');
 
-        const saveButton = screen.getByRole('button', { name: /profile:actions.save_changes/i });
+        const saveButton = screen.getByRole('button', { name: /profile:actions.saveChanges/i });
         expect(saveButton).not.toBeDisabled();
       });
     });
@@ -456,9 +456,9 @@ describe('ProfilePage', () => {
         // Switch to password tab
         await userEvent.click(screen.getByRole('button', { name: /profile:tabs.password/i }));
         
-        expect(screen.getByLabelText(/profile:fields.current_password/i)).toBeInTheDocument();
-        expect(screen.getByLabelText(/profile:fields.new_password/i)).toBeInTheDocument();
-        expect(screen.getByLabelText(/profile:fields.confirm_password/i)).toBeInTheDocument();
+        expect(screen.getByLabelText(/profile:fields.currentPassword/i)).toBeInTheDocument();
+        expect(screen.getByLabelText(/profile:fields.newPassword/i)).toBeInTheDocument();
+        expect(screen.getByLabelText(/profile:fields.confirmPassword/i)).toBeInTheDocument();
       });
 
       it('should render show/hide password buttons', async () => {
@@ -477,7 +477,7 @@ describe('ProfilePage', () => {
         // Switch to password tab
         await userEvent.click(screen.getByRole('button', { name: /profile:tabs.password/i }));
 
-        const currentPasswordInput = screen.getByLabelText(/profile:fields.current_password/i);
+        const currentPasswordInput = screen.getByLabelText(/profile:fields.currentPassword/i);
         const showPasswordButtons = screen.getAllByTestId('show-password-button');
         const currentPasswordShowButton = showPasswordButtons[0];
 
@@ -499,21 +499,21 @@ describe('ProfilePage', () => {
         await userEvent.click(screen.getByRole('button', { name: /profile:tabs.password/i }));
         
         // First make the form dirty so the submit button is enabled
-        await userEvent.type(screen.getByLabelText(/profile:fields.current_password/i), 'a');
-        await userEvent.clear(screen.getByLabelText(/profile:fields.current_password/i));
+        await userEvent.type(screen.getByLabelText(/profile:fields.currentPassword/i), 'a');
+        await userEvent.clear(screen.getByLabelText(/profile:fields.currentPassword/i));
 
-        const updateButton = screen.getByRole('button', { name: /profile:actions.update_password/i });
+        const updateButton = screen.getByRole('button', { name: /profile:actions.updatePassword/i });
         expect(updateButton).not.toBeDisabled(); // Form should be dirty now
         
         await userEvent.click(updateButton);
 
         // Wait for form submission and validation errors to appear
         await waitFor(() => {
-          expect(screen.getByText('profile:validation.current_password_required')).toBeInTheDocument();
+          expect(screen.getByText('profile:validation.currentPasswordRequired')).toBeInTheDocument();
         });
         
         await waitFor(() => {
-          expect(screen.getByText('profile:validation.new_password_required')).toBeInTheDocument();
+          expect(screen.getByText('profile:validation.newPasswordRequired')).toBeInTheDocument();
         });
       });
 
@@ -523,14 +523,14 @@ describe('ProfilePage', () => {
         // Switch to password tab
         await userEvent.click(screen.getByRole('button', { name: /profile:tabs.password/i }));
 
-        const newPasswordInput = screen.getByLabelText(/profile:fields.new_password/i);
+        const newPasswordInput = screen.getByLabelText(/profile:fields.newPassword/i);
         await userEvent.type(newPasswordInput, '123');
 
-        const updateButton = screen.getByRole('button', { name: /profile:actions.update_password/i });
+        const updateButton = screen.getByRole('button', { name: /profile:actions.updatePassword/i });
         await userEvent.click(updateButton);
 
         await waitFor(() => {
-          expect(screen.getByText('profile:validation.password_min_length')).toBeInTheDocument();
+          expect(screen.getByText('profile:validation.passwordMinLength')).toBeInTheDocument();
         });
       });
 
@@ -540,17 +540,17 @@ describe('ProfilePage', () => {
         // Switch to password tab
         await userEvent.click(screen.getByRole('button', { name: /profile:tabs.password/i }));
 
-        const newPasswordInput = screen.getByLabelText(/profile:fields.new_password/i);
-        const confirmPasswordInput = screen.getByLabelText(/profile:fields.confirm_password/i);
+        const newPasswordInput = screen.getByLabelText(/profile:fields.newPassword/i);
+        const confirmPasswordInput = screen.getByLabelText(/profile:fields.confirmPassword/i);
 
         await userEvent.type(newPasswordInput, 'newpassword123');
         await userEvent.type(confirmPasswordInput, 'differentpassword');
 
-        const updateButton = screen.getByRole('button', { name: /profile:actions.update_password/i });
+        const updateButton = screen.getByRole('button', { name: /profile:actions.updatePassword/i });
         await userEvent.click(updateButton);
 
         await waitFor(() => {
-          expect(screen.getByText('profile:validation.passwords_do_not_match')).toBeInTheDocument();
+          expect(screen.getByText('profile:validation.passwordsDoNotMatch')).toBeInTheDocument();
         });
       });
     });
@@ -562,11 +562,11 @@ describe('ProfilePage', () => {
         // Switch to password tab
         await userEvent.click(screen.getByRole('button', { name: /profile:tabs.password/i }));
 
-        await userEvent.type(screen.getByLabelText(/profile:fields.current_password/i), 'currentpass');
-        await userEvent.type(screen.getByLabelText(/profile:fields.new_password/i), 'newpassword123');
-        await userEvent.type(screen.getByLabelText(/profile:fields.confirm_password/i), 'newpassword123');
+        await userEvent.type(screen.getByLabelText(/profile:fields.currentPassword/i), 'currentpass');
+        await userEvent.type(screen.getByLabelText(/profile:fields.newPassword/i), 'newpassword123');
+        await userEvent.type(screen.getByLabelText(/profile:fields.confirmPassword/i), 'newpassword123');
 
-        const updateButton = screen.getByRole('button', { name: /profile:actions.update_password/i });
+        const updateButton = screen.getByRole('button', { name: /profile:actions.updatePassword/i });
         await userEvent.click(updateButton);
 
         await waitFor(() => {
@@ -574,7 +574,7 @@ describe('ProfilePage', () => {
         });
 
         await waitFor(() => {
-          expect(toast.success).toHaveBeenCalledWith('profile:messages.password_updated');
+          expect(toast.success).toHaveBeenCalledWith('profile:messages.passwordUpdated');
         });
       });
 
@@ -590,11 +590,11 @@ describe('ProfilePage', () => {
           message: 'Current password is incorrect',
         });
 
-        await userEvent.type(screen.getByLabelText(/profile:fields.current_password/i), 'wrongpass');
-        await userEvent.type(screen.getByLabelText(/profile:fields.new_password/i), 'newpassword123');
-        await userEvent.type(screen.getByLabelText(/profile:fields.confirm_password/i), 'newpassword123');
+        await userEvent.type(screen.getByLabelText(/profile:fields.currentPassword/i), 'wrongpass');
+        await userEvent.type(screen.getByLabelText(/profile:fields.newPassword/i), 'newpassword123');
+        await userEvent.type(screen.getByLabelText(/profile:fields.confirmPassword/i), 'newpassword123');
 
-        const updateButton = screen.getByRole('button', { name: /profile:actions.update_password/i });
+        const updateButton = screen.getByRole('button', { name: /profile:actions.updatePassword/i });
         await userEvent.click(updateButton);
 
         await waitFor(() => {
@@ -613,11 +613,11 @@ describe('ProfilePage', () => {
           message: 'Password update failed',
         });
 
-        await userEvent.type(screen.getByLabelText(/profile:fields.current_password/i), 'currentpass');
-        await userEvent.type(screen.getByLabelText(/profile:fields.new_password/i), 'newpassword123');
-        await userEvent.type(screen.getByLabelText(/profile:fields.confirm_password/i), 'newpassword123');
+        await userEvent.type(screen.getByLabelText(/profile:fields.currentPassword/i), 'currentpass');
+        await userEvent.type(screen.getByLabelText(/profile:fields.newPassword/i), 'newpassword123');
+        await userEvent.type(screen.getByLabelText(/profile:fields.confirmPassword/i), 'newpassword123');
 
-        const updateButton = screen.getByRole('button', { name: /profile:actions.update_password/i });
+        const updateButton = screen.getByRole('button', { name: /profile:actions.updatePassword/i });
         await userEvent.click(updateButton);
 
         await waitFor(() => {
@@ -631,7 +631,7 @@ describe('ProfilePage', () => {
         // Switch to password tab
         await userEvent.click(screen.getByRole('button', { name: /profile:tabs.password/i }));
         
-        const updateButton = screen.getByRole('button', { name: /profile:actions.update_password/i });
+        const updateButton = screen.getByRole('button', { name: /profile:actions.updatePassword/i });
         expect(updateButton).toBeDisabled();
       });
 
@@ -641,9 +641,9 @@ describe('ProfilePage', () => {
         // Switch to password tab
         await userEvent.click(screen.getByRole('button', { name: /profile:tabs.password/i }));
 
-        await userEvent.type(screen.getByLabelText(/profile:fields.current_password/i), 'test');
+        await userEvent.type(screen.getByLabelText(/profile:fields.currentPassword/i), 'test');
 
-        const updateButton = screen.getByRole('button', { name: /profile:actions.update_password/i });
+        const updateButton = screen.getByRole('button', { name: /profile:actions.updatePassword/i });
         expect(updateButton).not.toBeDisabled();
       });
     });
@@ -655,7 +655,7 @@ describe('ProfilePage', () => {
         // Switch to password tab
         await userEvent.click(screen.getByRole('button', { name: /profile:tabs.password/i }));
 
-        await userEvent.type(screen.getByLabelText(/profile:fields.current_password/i), 'test');
+        await userEvent.type(screen.getByLabelText(/profile:fields.currentPassword/i), 'test');
 
         expect(screen.getByRole('button', { name: /Cancel Changes/i })).toBeInTheDocument();
       });
@@ -666,7 +666,7 @@ describe('ProfilePage', () => {
         // Switch to password tab
         await userEvent.click(screen.getByRole('button', { name: /profile:tabs.password/i }));
 
-        const currentPasswordInput = screen.getByLabelText(/profile:fields.current_password/i);
+        const currentPasswordInput = screen.getByLabelText(/profile:fields.currentPassword/i);
         await userEvent.type(currentPasswordInput, 'test123');
 
         const cancelButton = screen.getByRole('button', { name: /Cancel Changes/i });
@@ -703,7 +703,7 @@ describe('ProfilePage', () => {
       });
 
       // Submit the form
-      const saveButton = screen.getByRole('button', { name: /profile:actions.save_changes/i });
+      const saveButton = screen.getByRole('button', { name: /profile:actions.saveChanges/i });
       expect(saveButton).not.toBeDisabled();
       await userEvent.click(saveButton);
 
@@ -716,7 +716,7 @@ describe('ProfilePage', () => {
       resolveUpdateProfile!({ success: true });
 
       await waitFor(() => {
-        expect(screen.getByRole('button', { name: /profile:actions.save_changes/i })).toBeInTheDocument();
+        expect(screen.getByRole('button', { name: /profile:actions.saveChanges/i })).toBeInTheDocument();
       });
     });
 
@@ -732,11 +732,11 @@ describe('ProfilePage', () => {
       // Switch to password tab
       await userEvent.click(screen.getByRole('button', { name: /profile:tabs.password/i }));
 
-      await userEvent.type(screen.getByLabelText(/profile:fields.current_password/i), 'currentpass');
-      await userEvent.type(screen.getByLabelText(/profile:fields.new_password/i), 'newpassword123');
-      await userEvent.type(screen.getByLabelText(/profile:fields.confirm_password/i), 'newpassword123');
+      await userEvent.type(screen.getByLabelText(/profile:fields.currentPassword/i), 'currentpass');
+      await userEvent.type(screen.getByLabelText(/profile:fields.newPassword/i), 'newpassword123');
+      await userEvent.type(screen.getByLabelText(/profile:fields.confirmPassword/i), 'newpassword123');
 
-      const updateButton = screen.getByRole('button', { name: /profile:actions.update_password/i });
+      const updateButton = screen.getByRole('button', { name: /profile:actions.updatePassword/i });
       await userEvent.click(updateButton);
 
       // Should show loading state (verify form submission starts)
@@ -748,7 +748,7 @@ describe('ProfilePage', () => {
       resolveChangePassword!({ success: true });
 
       await waitFor(() => {
-        expect(screen.getByRole('button', { name: /profile:actions.update_password/i })).toBeInTheDocument();
+        expect(screen.getByRole('button', { name: /profile:actions.updatePassword/i })).toBeInTheDocument();
       });
     });
   });
@@ -837,8 +837,8 @@ describe('ProfilePage', () => {
 
       const h1Headings = screen.getAllByRole('heading', { level: 1 });
       expect(h1Headings[0]).toHaveTextContent('profile:title');
-      expect(screen.getByRole('heading', { level: 3, name: /profile:sections.profile_picture/i })).toBeInTheDocument();
-      expect(screen.getByRole('heading', { level: 3, name: /profile:sections.personal_information/i })).toBeInTheDocument();
+      expect(screen.getByRole('heading', { level: 3, name: /profile:sections.profilePicture/i })).toBeInTheDocument();
+      expect(screen.getByRole('heading', { level: 3, name: /profile:sections.personalInformation/i })).toBeInTheDocument();
     });
 
     it('should have proper form labels and associations', () => {
@@ -860,9 +860,9 @@ describe('ProfilePage', () => {
     it('should have proper button text and accessibility', () => {
       render(<ProfilePage />);
 
-      expect(screen.getByRole('button', { name: /profile:tabs.personal_info/i })).toBeInTheDocument();
+      expect(screen.getByRole('button', { name: /profile:tabs.personalInfo/i })).toBeInTheDocument();
       expect(screen.getByRole('button', { name: /profile:tabs.password/i })).toBeInTheDocument();
-      expect(screen.getByRole('button', { name: /profile:actions.save_changes/i })).toBeInTheDocument();
+      expect(screen.getByRole('button', { name: /profile:actions.saveChanges/i })).toBeInTheDocument();
     });
   });
 
@@ -872,7 +872,7 @@ describe('ProfilePage', () => {
 
       expect(screen.getByText('profile:title')).toBeInTheDocument();
       expect(screen.getByText('profile:description')).toBeInTheDocument();
-      expect(screen.getByText('profile:tabs.personal_info')).toBeInTheDocument();
+      expect(screen.getByText('profile:tabs.personalInfo')).toBeInTheDocument();
       expect(screen.getByText('profile:tabs.password')).toBeInTheDocument();
     });
 
@@ -888,7 +888,7 @@ describe('ProfilePage', () => {
     it('should use correct translation keys for buttons', () => {
       render(<ProfilePage />);
 
-      expect(screen.getByRole('button', { name: /profile:actions.save_changes/i })).toBeInTheDocument();
+      expect(screen.getByRole('button', { name: /profile:actions.saveChanges/i })).toBeInTheDocument();
     });
   });
 

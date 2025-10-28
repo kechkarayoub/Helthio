@@ -166,12 +166,12 @@ const ProfilePage: React.FC = () => {
       if (response.success) {
         
         // Show success message
-        toast.success(t('profile:messages.profile_updated'));
+        toast.success(t('profile:messages.profileUpdated'));
         
         // Reset form dirty state
         setIsDirty(false);
       } else {
-        toast.error(response.message || t('profile:messages.profile_update_error'));
+        toast.error(response.message || t('profile:messages.profileUpdateError'));
       }
     } catch (error:any) {
       if(error?.response?.data?.errors){
@@ -183,7 +183,7 @@ const ProfilePage: React.FC = () => {
         }
       }
       console.error('Profile update error:', error);
-      toast.error(t('profile:messages.profile_update_error'));
+      toast.error(t('profile:messages.profileUpdateError'));
     } finally {
       setIsLoading(false);
     }
@@ -195,7 +195,7 @@ const ProfilePage: React.FC = () => {
       const formData = new FormData();
       
       // Add all the profile data to FormData
-      formData.append('action',"update_password");
+      formData.append('action',"updatePassword");
       formData.append('current_language', i18n.language);
       formData.append('current_password', data.current_password);
       formData.append('new_password', data.new_password);
@@ -205,21 +205,21 @@ const ProfilePage: React.FC = () => {
 
       if (response.success) {
         if(response.wrong_password){
-          toast.warning(response.message || t('profile:messages.current_password_incorrect'));
+          toast.warning(response.message || t('profile:messages.currentPasswordIncorrect'));
         }
         else{
           resetPassword();
           
           // Reset form password dirty state
           setIsPasswordDirty(false);
-          toast.success(t('profile:messages.password_updated'));
+          toast.success(t('profile:messages.passwordUpdated'));
         }
       } else {
-        toast.error(response.message || t('profile:messages.password_update_error'));
+        toast.error(response.message || t('profile:messages.passwordUpdateError'));
       }
     } catch (error) {
       console.error('Password update error:', error);
-      toast.error(t('profile:messages.password_update_error'));
+      toast.error(t('profile:messages.passwordUpdateError'));
     } finally {
       setIsLoading(false);
     }
@@ -251,7 +251,7 @@ const ProfilePage: React.FC = () => {
               <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
               </svg>
-              {t('profile:tabs.personal_info')}
+              {t('profile:tabs.personalInfo')}
             </button>
             <button
               className={`tab-button ${activeTab === 'password' ? 'tab-button--active' : ''}`}
@@ -269,16 +269,16 @@ const ProfilePage: React.FC = () => {
             {activeTab === 'profile' && (
               <form onSubmit={handleSubmitProfile(onSubmitProfile)} className="profile-form">
                 <div className="form-section">
-                  <h3 className="form-section__title">{t('profile:sections.profile_picture')}</h3>
+                  <h3 className="form-section__title">{t('profile:sections.profilePicture')}</h3>
                   <ImageUpload
                     value={selectedImage === "" ? selectedImage : selectedImage || user?.user_image_url}
                     onChange={handleImageChange}
-                    label={t('profile:fields.profile_picture')}
+                    label={t('profile:fields.profilePicture')}
                   />
                 </div>
 
                 <div className="form-section">
-                  <h3 className="form-section__title">{t('profile:sections.personal_information')}</h3>
+                  <h3 className="form-section__title">{t('profile:sections.personalInformation')}</h3>
                   
                   {/* Username and Email (disabled if validated) */}
                   <div className="form-grid">
@@ -293,7 +293,7 @@ const ProfilePage: React.FC = () => {
                         className={`form-input ${errorsProfile.username ? 'form-input--error' : ''}`}
                         disabled={true} // Always disabled as per requirements
                         {...registerProfile('username', {
-                          required: t('profile:validation.username_required')
+                          required: t('profile:validation.usernameRequired')
                         })}
                       />
                       {errorsProfile.username && (
@@ -312,10 +312,10 @@ const ProfilePage: React.FC = () => {
                         className={`form-input ${errorsProfile.email ? 'form-input--error' : ''}`}
                         disabled={true} // Always disabled as per requirements
                         {...registerProfile('email', {
-                          required: t('profile:validation.email_required'),
+                          required: t('profile:validation.emailRequired'),
                           pattern: {
                             value: /^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i,
-                            message: t('profile:validation.email_invalid')
+                            message: t('profile:validation.emailInvalid')
                           }
                         })}
                       />
@@ -329,7 +329,7 @@ const ProfilePage: React.FC = () => {
                   <div className="form-grid">
                     <div className="form-group">
                       <label htmlFor="first_name" className="form-label">
-                        {t('profile:fields.first_name')}
+                        {t('profile:fields.firstName')}
                         <span className="required-asterisk">*</span>
                       </label>
                       <input
@@ -337,14 +337,14 @@ const ProfilePage: React.FC = () => {
                         type="text"
                         className={`form-input ${errorsProfile.first_name ? 'form-input--error' : ''}`}
                         {...registerProfile('first_name', {
-                          required: t('profile:validation.first_name_required'),
+                          required: t('profile:validation.firstNameRequired'),
                           minLength: {
                             value: 2,
-                            message: t('profile:validation.first_name_min_length')
+                            message: t('profile:validation.firstNameMinLength')
                           },
                           pattern: {
                             value: /^[A-Za-zÀ-ÖØ-öø-ÿ\s'-]+$/,
-                            message: t('profile:validation.first_name_alpha_only')
+                            message: t('profile:validation.firstNameAlphaOnly')
                           }
                         })}
                         onChange={e => {
@@ -359,7 +359,7 @@ const ProfilePage: React.FC = () => {
 
                     <div className="form-group">
                       <label htmlFor="last_name" className="form-label">
-                        {t('profile:fields.last_name')}
+                        {t('profile:fields.lastName')}
                         <span className="required-asterisk">*</span>
                       </label>
                       <input
@@ -367,14 +367,14 @@ const ProfilePage: React.FC = () => {
                         type="text"
                         className={`form-input ${errorsProfile.last_name ? 'form-input--error' : ''}`}
                         {...registerProfile('last_name', {
-                          required: t('profile:validation.last_name_required'),
+                          required: t('profile:validation.lastNameRequired'),
                           minLength: {
                             value: 2,
-                            message: t('profile:validation.last_name_min_length')
+                            message: t('profile:validation.lastNameMinLength')
                           },
                           pattern: {
                             value: /^[A-Za-zÀ-ÖØ-öø-ÿ\s'-]+$/,
-                            message: t('profile:validation.last_name_alpha_only')
+                            message: t('profile:validation.lastNameAlphaOnly')
                           }
                         })}
                         onChange={e => {
@@ -391,7 +391,7 @@ const ProfilePage: React.FC = () => {
                   {/* Phone Number */}
                   <div className="form-group">
                     <PhoneNumberField
-                      label={t('profile:fields.phone_number')}
+                      label={t('profile:fields.phoneNumber')}
                       value={watchProfile('user_phone_number') || ''}
                       onChange={phone => {
                         setIsDirty(true);
@@ -402,15 +402,15 @@ const ProfilePage: React.FC = () => {
                       useGeolocation={true}
                     />
                     {userPhoneNumber && user?.is_user_phone_number_validated && (
-                      <small className="form-help-text">{t('profile:help.phone_validated')}</small>
+                      <small className="form-help-text">{t('profile:help.phoneValidated')}</small>
                     )}
                     <input
                       type="hidden"
                       {...registerProfile('user_phone_number', {
-                        required: t('profile:validation.phone_required'),
+                        required: t('profile:validation.phoneRequired'),
                         minLength: {
                           value: 9,
-                          message: t('profile:validation.phone_min_length')
+                          message: t('profile:validation.phoneMinLength')
                         }
                       })}
                     />
@@ -426,7 +426,7 @@ const ProfilePage: React.FC = () => {
                       className={`form-input form-textarea ${errorsProfile.user_address ? 'form-input--error' : ''}`}
                       rows={3}
                       {...registerProfile('user_address', {
-                          required: t('profile:validation.address_required'),
+                          required: t('profile:validation.addressRequired'),
                         })}
                       placeholder={t('profile:placeholders.address')}
                       onChange={e => {
@@ -449,7 +449,7 @@ const ProfilePage: React.FC = () => {
                           setValueProfile('user_birthday', date);
                         }}
                         label={t('profile:fields.birthday')}
-                        placeholder={t('profile:placeholders.user_birthday')}
+                        placeholder={t('profile:placeholders.userBirthday')}
                         error={errorsProfile.user_birthday?.message}
                         required
                         type="date" // or "time" or "datetime"
@@ -461,7 +461,7 @@ const ProfilePage: React.FC = () => {
                       <input
                         type="hidden"
                         {...registerProfile('user_birthday', {
-                          required: t('profile:validation.birthday_required')
+                          required: t('profile:validation.birthdayRequired')
                         })}
                       />
                     </div>
@@ -476,10 +476,10 @@ const ProfilePage: React.FC = () => {
                         type="text"
                         className={`form-input ${errorsProfile.user_cin ? 'form-input--error' : ''}`}
                         {...registerProfile('user_cin', {
-                          required: t('profile:validation.cin_required'),
+                          required: t('profile:validation.cinRequired'),
                           pattern: {
                               value: /^[A-Za-z0-9]+$/,
-                              message: t('profile:validation.user_cin_alphanum_only')
+                              message: t('profile:validation.userCinAlphanumOnly')
                           }
                         })}
                         placeholder={t('profile:placeholders.cin')}
@@ -505,7 +505,7 @@ const ProfilePage: React.FC = () => {
                         }}
                         options={countryOptions}
                         label={t('profile:fields.country')}
-                        placeholder={t('profile:placeholders.select_country')}
+                        placeholder={t('profile:placeholders.selectCountry')}
                         error={errorsProfile.user_country?.message}
                         showCountriesFlags={true} // Show flags in the dropdown
                         required
@@ -513,7 +513,7 @@ const ProfilePage: React.FC = () => {
                       <input
                         type="hidden"
                         {...registerProfile('user_country', {
-                          required: t('profile:validation.country_required')
+                          required: t('profile:validation.countryRequired')
                         })}
                       />
                     </div>
@@ -527,14 +527,14 @@ const ProfilePage: React.FC = () => {
                         }}
                         options={genderOptions}
                         label={t('profile:fields.gender')}
-                        placeholder={t('profile:placeholders.select_gender')}
+                        placeholder={t('profile:placeholders.selectGender')}
                         error={errorsProfile.user_gender?.message}
                         required
                       />
                       <input
                         type="hidden"
                         {...registerProfile('user_gender', {
-                          required: t('profile:validation.gender_required')
+                          required: t('profile:validation.genderRequired')
                         })}
                       />
                     </div>
@@ -548,7 +548,7 @@ const ProfilePage: React.FC = () => {
                     className="btn btn--primary"
                     disabled={isLoading || !isDirty}
                   >
-                    {isLoading ? t('common:loading') : t('profile:actions.save_changes')}
+                    {isLoading ? t('common:loading') : t('profile:actions.saveChanges')}
                   </button>
                   {isDirty && (
                     <button
@@ -563,7 +563,7 @@ const ProfilePage: React.FC = () => {
                         setIsDirty(false);
                       }}
                     >
-                      {t('common:cancel_changes', 'Cancel Changes')}
+                      {t('common:cancelChanges', 'Cancel Changes')}
                     </button>
                   )}
                 </div>
@@ -573,10 +573,10 @@ const ProfilePage: React.FC = () => {
             {activeTab === 'password' && (
               <form onSubmit={handleSubmitPassword(onSubmitPassword)} className="password-form">
                 <div className="form-section">
-                  <h3 className="form-section__title">{t('profile:sections.change_password')}</h3>
+                  <h3 className="form-section__title">{t('profile:sections.changePassword')}</h3>
                   <div className="form-group">
                     <label htmlFor="current_password" className="form-label">
-                      {t('profile:fields.current_password')}
+                      {t('profile:fields.currentPassword')}
                     </label>
                     <div className="form-input-group">
                       <input
@@ -584,7 +584,7 @@ const ProfilePage: React.FC = () => {
                         type={showCurrentPassword ? 'text' : 'password'}
                         className={`form-input ${errorsPassword.current_password ? 'form-input--error' : ''}`}
                         {...registerPassword('current_password', {
-                          required: t('profile:validation.current_password_required')
+                          required: t('profile:validation.currentPasswordRequired')
                         })}
                         onChange={e => {
                           setIsPasswordDirty(true);
@@ -602,7 +602,7 @@ const ProfilePage: React.FC = () => {
                   </div>
                   <div className="form-group">
                     <label htmlFor="new_password" className="form-label">
-                      {t('profile:fields.new_password')}
+                      {t('profile:fields.newPassword')}
                     </label>
                     <div className="form-input-group">
                       <input
@@ -610,10 +610,10 @@ const ProfilePage: React.FC = () => {
                         type={showNewPassword ? 'text' : 'password'}
                         className={`form-input ${errorsPassword.new_password ? 'form-input--error' : ''}`}
                         {...registerPassword('new_password', {
-                          required: t('profile:validation.new_password_required'),
+                          required: t('profile:validation.newPasswordRequired'),
                           minLength: {
                             value: 8,
-                            message: t('profile:validation.password_min_length')
+                            message: t('profile:validation.passwordMinLength')
                           }
                         })}
                         onChange={e => {
@@ -632,7 +632,7 @@ const ProfilePage: React.FC = () => {
                   </div>
                   <div className="form-group">
                     <label htmlFor="confirm_password" className="form-label">
-                      {t('profile:fields.confirm_password')}
+                      {t('profile:fields.confirmPassword')}
                     </label>
                     <div className="form-input-group">
                       <input
@@ -640,9 +640,9 @@ const ProfilePage: React.FC = () => {
                         type={showConfirmPassword ? 'text' : 'password'}
                         className={`form-input ${errorsPassword.confirm_password ? 'form-input--error' : ''}`}
                         {...registerPassword('confirm_password', {
-                          required: t('profile:validation.confirm_password_required'),
+                          required: t('profile:validation.confirmPasswordRequired'),
                           validate: (value) =>
-                            value === watchNewPassword || t('profile:validation.passwords_do_not_match')
+                            value === watchNewPassword || t('profile:validation.passwordsDoNotMatch')
                         })}
                         onChange={e => {
                          setIsPasswordDirty(true);
@@ -665,7 +665,7 @@ const ProfilePage: React.FC = () => {
                     className="btn btn--primary"
                     disabled={isLoading || !isPasswordDirty}
                   >
-                    {isLoading ? t('common:loading') : t('profile:actions.update_password')}
+                    {isLoading ? t('common:loading') : t('profile:actions.updatePassword')}
                   </button>
                   {isPasswordDirty && (
                     <button
@@ -679,7 +679,7 @@ const ProfilePage: React.FC = () => {
                         setIsPasswordDirty(false);
                       }}
                     >
-                      {t('common:cancel_changes', 'Cancel Changes')}
+                      {t('common:cancelChanges', 'Cancel Changes')}
                     </button>
                   )}
                 </div>

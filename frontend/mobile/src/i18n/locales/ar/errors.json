@@ -3,7 +3,6 @@
   "authentication": {
     "accountDisabled": "تم تعطيل الحساب",
     "accountLocked": "تم قفل الحساب",
-    "invalidCredentials": "بريد إلكتروني أو كلمة مرور غير صحيحة",
     "loginRequired": "يرجى تسجيل الدخول للمتابعة",
     "sessionExpired": "انتهت صلاحية جلستك. يرجى تسجيل الدخول مرة أخرى.",
     "title": "خطأ في المصادقة",

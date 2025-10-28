@@ -11,7 +11,7 @@ jest.mock('react-i18next', () => ({
         'common:terms.title': 'Terms of Service',
         'common:terms.lastUpdated': 'Last updated:',
         'common:terms.introduction.title': 'Introduction',
-        'common:terms.introduction.text': 'Welcome to Helthio! These Terms of Service ("Terms") govern your use of our sports community platform and services. By accessing or using our platform, you agree to be bound by these Terms.',
+        'common:terms.introduction.text': 'Welcome to Helthio! These Terms of Service ("Terms") govern your use of our healthcare platform and services. By accessing or using our platform, you agree to be bound by these Terms.',
         'common:terms.acceptance.title': 'Acceptance of Terms',
         'common:terms.eligibility.title': 'Eligibility',
         'common:terms.accountRegistration.title': 'Account Registration and Security',
@@ -86,7 +86,7 @@ describe('TermsOfServiceModal', () => {
       ...originalEnv,
       REACT_APP_COMPANY_NAME: 'Helthio',
       REACT_APP_SUPPORT_EMAIL: 'support@helthio.com',
-      REACT_APP_COMPANY_ADDRESS: '123 Sports Street, Game City, GC 12345'
+      REACT_APP_COMPANY_ADDRESS: '123 Healthcare Blvd, Medical City, MC 12345'
     };
   });
 
@@ -259,10 +259,10 @@ describe('TermsOfServiceModal', () => {
     it('should list permitted uses', () => {
       render(<TermsOfServiceModal {...defaultProps} />);
       
-      expect(screen.getByText(/Connect with other players and teams/)).toBeInTheDocument();
-      expect(screen.getByText(/Create and manage sports teams/)).toBeInTheDocument();
-      expect(screen.getByText(/Participate in sports activities and events/)).toBeInTheDocument();
-      expect(screen.getByText(/Share sports-related content and experiences/)).toBeInTheDocument();
+      expect(screen.getByText(/Connect with healthcare providers and patients/)).toBeInTheDocument();
+      expect(screen.getByText(/Create and manage patient records/)).toBeInTheDocument();
+      expect(screen.getByText(/Participate in healthcare activities and consultations/)).toBeInTheDocument();
+      expect(screen.getByText(/Share healthcare-related content and medical information/)).toBeInTheDocument();
     });
 
     it('should list prohibited uses', () => {
@@ -317,7 +317,7 @@ describe('TermsOfServiceModal', () => {
     it('should use company address from environment', () => {
       render(<TermsOfServiceModal {...defaultProps} />);
       
-      expect(screen.getByText('123 Sports Street, Game City, GC 12345')).toBeInTheDocument();
+      expect(screen.getByText('123 Healthcare Blvd, Medical City, MC 12345')).toBeInTheDocument();
     });
 
     it('should use default values when environment variables are missing', () => {

@@ -17,6 +17,7 @@ import './src/i18n';
 // Context providers
 import { ThemeProvider, useTheme } from './src/contexts/ThemeContext';
 import { LanguageProvider } from './src/contexts/LanguageContext';
+import { ModalProvider } from './src/components/modals/ModalManager';
 
 // Components
 import SplashScreen from './src/components/SplashScreen';
@@ -124,7 +125,9 @@ const App: React.FC = () => {
       <AuthProvider>
         <LanguageProvider>
           <ThemeProvider>
-            <AppContent />
+            <ModalProvider>
+              <AppContent />
+            </ModalProvider>
           </ThemeProvider>
         </LanguageProvider>
       </AuthProvider>

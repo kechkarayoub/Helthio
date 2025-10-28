@@ -37,10 +37,10 @@ const FeaturesModal: React.FC<FeaturesModalProps> = ({ isOpen, onClose }) => {
               />
             </div>
             <h3 className="modal-hero-title">
-              {t('common:features.title', { defaultValue: 'Powerful Features for Sports Communities' })}
+              {t('common:features.title', { defaultValue: 'Powerful Features for Healthcare Platforms' })}
             </h3>
             <p className="modal-hero-subtitle">
-              {t('common:features.subtitle', { defaultValue: 'Everything you need to manage, organize, and grow your sports community' })}
+              {t('common:features.subtitle', { defaultValue: 'Everything you need to manage, organize, and deliver healthcare services' })}
             </p>
           </div>
         </div>
@@ -60,11 +60,11 @@ const FeaturesModal: React.FC<FeaturesModalProps> = ({ isOpen, onClose }) => {
               </div>
               <div>
                 <h5 className="modal-feature-title">
-                  {t('common:features.teamManagement', { defaultValue: 'Team Management' })}
+                  {t('common:features.teamManagement', { defaultValue: 'Patient Management' })}
                 </h5>
                 <p className="modal-feature-text">
                   {t('common:features.teamManagementDesc', { 
-                    defaultValue: 'Create and manage teams, track player rosters, monitor performance statistics, and organize team activities with ease.' 
+                    defaultValue: 'Manage patient records, track medical histories, monitor health statistics, and organize healthcare activities with ease.' 
                   })}
                 </p>
               </div>
@@ -79,11 +79,11 @@ const FeaturesModal: React.FC<FeaturesModalProps> = ({ isOpen, onClose }) => {
               </div>
               <div>
                 <h5 className="modal-feature-title">
-                  {t('common:features.eventOrganization', { defaultValue: 'Event Organization' })}
+                  {t('common:features.eventOrganization', { defaultValue: 'Appointment Scheduling' })}
                 </h5>
                 <p className="modal-feature-text">
                   {t('common:features.eventOrganizationDesc', { 
-                    defaultValue: 'Schedule tournaments, matches, and training sessions. Send automated reminders and manage event logistics seamlessly.' 
+                    defaultValue: 'Schedule patient appointments, medical consultations, and follow-up sessions. Send automated reminders and manage healthcare logistics seamlessly.' 
                   })}
                 </p>
               </div>
@@ -102,7 +102,7 @@ const FeaturesModal: React.FC<FeaturesModalProps> = ({ isOpen, onClose }) => {
                 </h5>
                 <p className="modal-feature-text">
                   {t('common:features.communicationDesc', { 
-                    defaultValue: 'Stay connected with instant messaging, team announcements, and group chats. Never miss important updates.' 
+                    defaultValue: 'Stay connected with secure messaging, patient notifications, and healthcare team communication. Never miss important medical updates.' 
                   })}
                 </p>
               </div>
@@ -121,13 +121,13 @@ const FeaturesModal: React.FC<FeaturesModalProps> = ({ isOpen, onClose }) => {
                 </h5>
                 <p className="modal-feature-text">
                   {t('common:features.analyticsDesc', { 
-                    defaultValue: 'Track detailed statistics, analyze performance trends, and generate comprehensive reports for players and teams.' 
+                    defaultValue: 'Track detailed health statistics, analyze patient trends, and generate comprehensive reports for healthcare providers and patients.' 
                   })}
                 </p>
               </div>
             </div>
 
-            {/* Tournament Management */}
+            {/* Treatment Management */}
             <div className="modal-feature-item">
               <div className="modal-feature-icon">
                 <svg viewBox="0 0 24 24" className="modal-feature-svg">
@@ -136,11 +136,11 @@ const FeaturesModal: React.FC<FeaturesModalProps> = ({ isOpen, onClose }) => {
               </div>
               <div>
                 <h5 className="modal-feature-title">
-                  {t('common:features.tournaments', { defaultValue: 'Tournament Management' })}
+                  {t('common:features.tournaments', { defaultValue: 'Treatment Management' })}
                 </h5>
                 <p className="modal-feature-text">
                   {t('common:features.tournamentsDesc', { 
-                    defaultValue: 'Create and manage tournaments with bracket generation, score tracking, and automated scheduling.' 
+                    defaultValue: 'Create and manage treatment plans with progress tracking, medication monitoring, and automated scheduling.' 
                   })}
                 </p>
               </div>
@@ -182,11 +182,11 @@ const FeaturesModal: React.FC<FeaturesModalProps> = ({ isOpen, onClose }) => {
               </div>
               <div className="modal-advanced-feature-content">
                 <h5 className="modal-advanced-feature-title">
-                  {t('common:features.liveTracking', { defaultValue: 'Live Match Tracking' })}
+                  {t('common:features.liveTracking', { defaultValue: 'Real-time Health Monitoring' })}
                 </h5>
                 <p className="modal-advanced-feature-text">
                   {t('common:features.liveTrackingDesc', { 
-                    defaultValue: 'Real-time score updates, live commentary, and instant match statistics.' 
+                    defaultValue: 'Real-time vital signs monitoring, live health updates, and instant medical alert notifications.' 
                   })}
                 </p>
               </div>
@@ -204,7 +204,7 @@ const FeaturesModal: React.FC<FeaturesModalProps> = ({ isOpen, onClose }) => {
                 </h5>
                 <p className="modal-advanced-feature-text">
                   {t('common:features.integrationDesc', { 
-                    defaultValue: 'Connect with popular fitness trackers, payment systems, and social media platforms.' 
+                    defaultValue: 'Connect with popular health devices, medical systems, and healthcare platforms for seamless data integration.' 
                   })}
                 </p>
               </div>
@@ -238,7 +238,7 @@ const FeaturesModal: React.FC<FeaturesModalProps> = ({ isOpen, onClose }) => {
             </h4>
             <p className="modal-cta-text">
               {t('common:features.getStartedDesc', { 
-                defaultValue: 'Join thousands of sports communities already using Helthio to manage their teams and events.' 
+                defaultValue: 'Join thousands of healthcare facilities already using Helthio to manage their patients and medical services.' 
               })}
             </p>
           </div>

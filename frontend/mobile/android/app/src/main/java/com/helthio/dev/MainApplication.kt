@@ -1,4 +1,4 @@
-package com.helthiomobile
+package com.helthio.dev
 
 import android.app.Application
 import com.facebook.react.PackageList

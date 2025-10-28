@@ -28,8 +28,8 @@ jest.mock('react-i18next', () => ({
   useTranslation: () => ({
     t: (key: string, defaultValue?: string) => {
       const translations: { [key: string]: string } = {
-        'common:form.phone_number': 'Phone Number',
-        'common:form.phone.search_placeholder': 'Search countries',
+        'common:form.phoneNumber': 'Phone Number',
+        'common:form.phone.searchPlaceholder': 'Search countries',
         'common:form.phone.searchNotFound': 'No countries found',
       };
       return translations[key] || defaultValue || key;

@@ -16,8 +16,8 @@ jest.mock('react-i18next', () => ({
         'help.categories.all.description': 'Browse all help topics',
         'help.categories.account': 'Account Settings',
         'help.categories.account.description': 'Account settings, profile management',
-        'help.categories.teams': 'Teams Management',
-        'help.categories.teams.description': 'Creating and managing teams',
+        'help.categories.patients': 'Patients Management',
+        'help.categories.patients.description': 'Creating and managing patient records',
         'help.categories.troubleshooting': 'Troubleshooting',
         'help.categories.troubleshooting.description': 'App problems, bugs, connectivity',
         'help.categories.billing': 'Billing & Payments',
@@ -36,12 +36,12 @@ jest.mock('react-i18next', () => ({
         'help.faq.account.email.answer': 'Go to Account Settings > Profile to update your email.',
         'help.faq.account.delete': 'How do I delete my account?',
         'help.faq.account.delete.answer': 'Contact support to request account deletion.',
-        'help.faq.teams.create': 'How do I create a new team?',
-        'help.faq.teams.create.answer': 'Click the "Create Team" button in the Teams section.',
-        'help.faq.teams.join': 'How do I join a team?',
-        'help.faq.teams.join.answer': 'Use an invitation link or request to join from the team page.',
-        'help.faq.teams.roster': 'How do I manage my team roster?',
-        'help.faq.teams.roster.answer': 'Go to Team Management > Roster to add or remove players.',
+        'help.faq.patients.create': 'How do I create a new patient record?',
+        'help.faq.patients.create.answer': 'Click the "Add Patient" button in the Patients section.',
+        'help.faq.patients.access': 'How do I access patient records?',
+        'help.faq.patients.access.answer': 'Use the search function or browse your patient list from the healthcare dashboard.',
+        'help.faq.patients.records': 'How do I manage patient medical records?',
+        'help.faq.patients.records.answer': 'Go to Patient Management > Records to update treatment plans and track progress.',
         'help.faq.troubleshooting.slow': 'The app is running slowly',
         'help.faq.troubleshooting.slow.answer': 'Try clearing your browser cache or check your internet connection.',
         'help.faq.troubleshooting.notifications': "I'm not receiving notifications",
@@ -49,7 +49,7 @@ jest.mock('react-i18next', () => ({
         'help.faq.troubleshooting.login': "I can't log into my account",
         'help.faq.troubleshooting.login.answer': 'Try resetting your password or contact support.',
         'help.faq.billing.plans': 'What subscription plans are available?',
-        'help.faq.billing.plans.answer': 'We offer Basic, Pro, and Enterprise plans. See our pricing page for details.',
+        'help.faq.billing.plans.answer': 'We offer Basic, Professional, and Enterprise healthcare plans. See our pricing page for details.',
         'help.faq.billing.refund': 'What is your refund policy?',
         'help.faq.billing.refund.answer': 'We offer a 30-day money-back guarantee for all subscriptions.',
         'help.faq.billing.payment': 'How do I update my payment method?',
@@ -198,7 +198,7 @@ describe('HelpCenterModal', () => {
       render(<HelpCenterModal {...defaultProps} />);
       
       expect(screen.getByText('Account Settings')).toBeInTheDocument();
-      expect(screen.getByText('Teams Management')).toBeInTheDocument();
+      expect(screen.getByText('Patients Management')).toBeInTheDocument();
       expect(screen.getByText('Troubleshooting')).toBeInTheDocument();
       expect(screen.getByText('Billing & Payments')).toBeInTheDocument();
       expect(screen.getByText('Getting Started')).toBeInTheDocument();

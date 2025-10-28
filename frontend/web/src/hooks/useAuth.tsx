@@ -189,12 +189,12 @@ const useAuth = () => {
       // await webSocketService.connect();
       
       const message = variables.rememberMe 
-        ? t('messages.login_success_remembered')
-        : t('messages.login_success');
+        ? t('messages.loginSuccessRemembered')
+        : t('messages.loginSuccess');
       toast.success(message);
     },
     onError: (error: any) => {
-      const message = error?.response?.data?.message || t('messages.login_failed');
+      const message = error?.response?.data?.message || t('messages.loginFailed');
       toast.error(message);
     },
   });
@@ -230,10 +230,10 @@ const useAuth = () => {
       // Connect WebSocket
       // await webSocketService.connect();
 
-      toast.success(t('messages.register_success'));
+      toast.success(t('messages.registerSuccess'));
     },
     onError: (error: any) => {
-      const message = error?.message || t('messages.register_failed');
+      const message = error?.message || t('messages.registerFailed');
       toast.error(message);
     },
   });
@@ -263,15 +263,15 @@ const useAuth = () => {
         // // Connect WebSocket
         // await webSocketService.connect();
 
-        toast.success(t(data.is_new_user ? 'messages.register_success' : 'messages.login_success'));
+        toast.success(t(data.is_new_user ? 'messages.registerSuccess' : 'messages.loginSuccess'));
       }
       else{
-        toast.error(t(data.message || 'messages.register_failed'));
+        toast.error(t(data.message || 'messages.registerFailed'));
         console.error('Social registration failed: No user data returned from server');
       }
     },
     onError: (error: any) => {
-      const message = error?.message || t('messages.register_failed');
+      const message = error?.message || t('messages.registerFailed');
       toast.error(message);
     },
   });
@@ -307,7 +307,7 @@ const useAuth = () => {
       // Disconnect WebSocket
       await webSocketService.disconnect();
       
-      toast.success(t('messages.logout_success'));
+      toast.success(t('messages.logoutSuccess'));
     }
   }, [queryClient, t]);
 
@@ -358,7 +358,7 @@ const useAuth = () => {
       }, 0);
     },
     onError: (error: any) => {
-      const message = error?.response?.data?.message || t('messages.profile_update_failed');
+      const message = error?.response?.data?.message || t('messages.profileUpdateFailed');
       toast.error(message);
     },
   });
@@ -390,7 +390,7 @@ const useAuth = () => {
       }
     },
     onError: (error: any) => {
-      const message = error?.response?.data?.message || t('messages.password_change_failed');
+      const message = error?.response?.data?.message || t('messages.passwordChangeFailed');
       toast.error(message);
     },
   });
@@ -402,10 +402,10 @@ const useAuth = () => {
       throw new Error('Forgot password functionality not yet implemented');
     },
     onSuccess: () => {
-      toast.success(t('messages.password_reset_sent'));
+      toast.success(t('messages.passwordResetSent'));
     },
     onError: (error: any) => {
-      const message = error?.message || t('messages.password_reset_failed');
+      const message = error?.message || t('messages.passwordResetFailed');
       toast.error(message);
     },
   });
@@ -433,7 +433,7 @@ const useAuth = () => {
       // // Connect WebSocket
       // await webSocketService.connect();
       
-      toast.success(t('messages.login_success'));
+      toast.success(t('messages.loginSuccess'));
     },
     onError: (error: any) => {
       const message = error?.response?.data?.message || t('messages.social_login_failed');

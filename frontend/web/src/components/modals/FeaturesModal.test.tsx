@@ -32,30 +32,30 @@ jest.mock('react-i18next', () => ({
     t: (key: string, options?: any) => {
       const translations: { [key: string]: string } = {
         'common:footer.features': 'Features',
-        'common:features.title': 'Powerful Features for Sports Communities',
-        'common:features.subtitle': 'Everything you need to manage, organize, and grow your sports community',
+        'common:features.title': 'Powerful Features for Healthcare Platforms',
+        'common:features.subtitle': 'Everything you need to manage, organize, and deliver healthcare services',
         'common:features.coreFeatures': 'Core Features',
-        'common:features.teamManagement': 'Team Management',
-        'common:features.teamManagementDesc': 'Create and manage teams, track player rosters, monitor performance statistics, and organize team activities with ease.',
-        'common:features.eventOrganization': 'Event Organization',
-        'common:features.eventOrganizationDesc': 'Schedule tournaments, matches, and training sessions. Send automated reminders and manage event logistics seamlessly.',
+        'common:features.teamManagement': 'Patient Management',
+        'common:features.teamManagementDesc': 'Manage patient records, track medical histories, monitor health statistics, and organize healthcare activities with ease.',
+        'common:features.eventOrganization': 'Appointment Scheduling',
+        'common:features.eventOrganizationDesc': 'Schedule patient appointments, medical consultations, and follow-up sessions. Send automated reminders and manage healthcare logistics seamlessly.',
         'common:features.communication': 'Real-time Communication',
-        'common:features.communicationDesc': 'Stay connected with instant messaging, team announcements, and group chats. Never miss important updates.',
+        'common:features.communicationDesc': 'Stay connected with secure messaging, patient notifications, and healthcare team communication. Never miss important medical updates.',
         'common:features.analytics': 'Performance Analytics',
-        'common:features.analyticsDesc': 'Track detailed statistics, analyze performance trends, and generate comprehensive reports for players and teams.',
-        'common:features.tournaments': 'Tournament Management',
-        'common:features.tournamentsDesc': 'Create and manage tournaments with bracket generation, score tracking, and automated scheduling.',
+        'common:features.analyticsDesc': 'Track detailed health statistics, analyze patient trends, and generate comprehensive reports for healthcare providers and patients.',
+        'common:features.tournaments': 'Treatment Management',
+        'common:features.tournamentsDesc': 'Create and manage treatment plans with progress tracking, medication monitoring, and automated scheduling.',
         'common:features.mobileApp': 'Mobile Application',
         'common:features.mobileAppDesc': 'Access all features on the go with our native mobile apps for iOS and Android devices.',
         'common:features.advancedFeatures': 'Advanced Features',
-        'common:features.liveTracking': 'Live Match Tracking',
-        'common:features.liveTrackingDesc': 'Real-time score updates, live commentary, and instant match statistics.',
+        'common:features.liveTracking': 'Real-time Health Monitoring',
+        'common:features.liveTrackingDesc': 'Real-time vital signs monitoring, live health updates, and instant medical alert notifications.',
         'common:features.integration': 'Third-party Integrations',
-        'common:features.integrationDesc': 'Connect with popular fitness trackers, payment systems, and social media platforms.',
+        'common:features.integrationDesc': 'Connect with popular health devices, medical systems, and healthcare platforms for seamless data integration.',
         'common:features.security': 'Advanced Security',
         'common:features.securityDesc': 'Enterprise-grade security with data encryption, secure authentication, and privacy controls.',
         'common:features.getStarted': 'Ready to Get Started?',
-        'common:features.getStartedDesc': 'Join thousands of sports communities already using Helthio to manage their teams and events.'
+        'common:features.getStartedDesc': 'Join thousands of healthcare facilities already using Helthio to manage their patients and medical services.'
       };
       return options?.defaultValue || translations[key] || key;
     }
@@ -139,8 +139,8 @@ describe('FeaturesModal', () => {
     it('should render hero title and subtitle', () => {
       render(<FeaturesModal {...defaultProps} />);
       
-      expect(screen.getByRole('heading', { level: 3 })).toHaveTextContent('Powerful Features for Sports Communities');
-      expect(screen.getByText('Everything you need to manage, organize, and grow your sports community')).toBeInTheDocument();
+      expect(screen.getByRole('heading', { level: 3 })).toHaveTextContent('Powerful Features for Healthcare Platforms');
+      expect(screen.getByText('Everything you need to manage, organize, and deliver healthcare services')).toBeInTheDocument();
     });
 
     it('should have proper hero section structure', () => {
@@ -162,36 +162,36 @@ describe('FeaturesModal', () => {
     it('should render team management feature', () => {
       render(<FeaturesModal {...defaultProps} />);
       
-      expect(screen.getByText('Team Management')).toBeInTheDocument();
-      expect(screen.getByText('Create and manage teams, track player rosters, monitor performance statistics, and organize team activities with ease.')).toBeInTheDocument();
+      expect(screen.getByText('Patient Management')).toBeInTheDocument();
+      expect(screen.getByText('Manage patient records, track medical histories, monitor health statistics, and organize healthcare activities with ease.')).toBeInTheDocument();
     });
 
     it('should render event organization feature', () => {
       render(<FeaturesModal {...defaultProps} />);
       
-      expect(screen.getByText('Event Organization')).toBeInTheDocument();
-      expect(screen.getByText('Schedule tournaments, matches, and training sessions. Send automated reminders and manage event logistics seamlessly.')).toBeInTheDocument();
+      expect(screen.getByText('Appointment Scheduling')).toBeInTheDocument();
+      expect(screen.getByText('Schedule patient appointments, medical consultations, and follow-up sessions. Send automated reminders and manage healthcare logistics seamlessly.')).toBeInTheDocument();
     });
 
     it('should render real-time communication feature', () => {
       render(<FeaturesModal {...defaultProps} />);
       
       expect(screen.getByText('Real-time Communication')).toBeInTheDocument();
-      expect(screen.getByText('Stay connected with instant messaging, team announcements, and group chats. Never miss important updates.')).toBeInTheDocument();
+      expect(screen.getByText('Stay connected with secure messaging, patient notifications, and healthcare team communication. Never miss important medical updates.')).toBeInTheDocument();
     });
 
     it('should render performance analytics feature', () => {
       render(<FeaturesModal {...defaultProps} />);
       
       expect(screen.getByText('Performance Analytics')).toBeInTheDocument();
-      expect(screen.getByText('Track detailed statistics, analyze performance trends, and generate comprehensive reports for players and teams.')).toBeInTheDocument();
+      expect(screen.getByText('Track detailed health statistics, analyze patient trends, and generate comprehensive reports for healthcare providers and patients.')).toBeInTheDocument();
     });
 
-    it('should render tournament management feature', () => {
+    it('should render treatment management feature', () => {
       render(<FeaturesModal {...defaultProps} />);
       
-      expect(screen.getByText('Tournament Management')).toBeInTheDocument();
-      expect(screen.getByText('Create and manage tournaments with bracket generation, score tracking, and automated scheduling.')).toBeInTheDocument();
+      expect(screen.getByText('Treatment Management')).toBeInTheDocument();
+      expect(screen.getByText('Create and manage treatment plans with progress tracking, medication monitoring, and automated scheduling.')).toBeInTheDocument();
     });
 
     it('should render mobile application feature', () => {
@@ -207,8 +207,8 @@ describe('FeaturesModal', () => {
       expect(screen.getByTestId('features-grid')).toBeInTheDocument();
       
       // Check that SVG icons are rendered properly by looking for text content
-      expect(screen.getByText('Team Management')).toBeInTheDocument();
-      expect(screen.getByText('Event Organization')).toBeInTheDocument();
+      expect(screen.getByText('Patient Management')).toBeInTheDocument();
+      expect(screen.getByText('Appointment Scheduling')).toBeInTheDocument();
       expect(screen.getByText('Real-time Communication')).toBeInTheDocument();
     });
 
@@ -226,18 +226,18 @@ describe('FeaturesModal', () => {
       expect(screen.getByText('Advanced Features')).toBeInTheDocument();
     });
 
-    it('should render live match tracking feature', () => {
+    it('should render live health monitoring feature', () => {
       render(<FeaturesModal {...defaultProps} />);
       
-      expect(screen.getByText('Live Match Tracking')).toBeInTheDocument();
-      expect(screen.getByText('Real-time score updates, live commentary, and instant match statistics.')).toBeInTheDocument();
+      expect(screen.getByText('Real-time Health Monitoring')).toBeInTheDocument();
+      expect(screen.getByText('Real-time vital signs monitoring, live health updates, and instant medical alert notifications.')).toBeInTheDocument();
     });
 
     it('should render third-party integrations feature', () => {
       render(<FeaturesModal {...defaultProps} />);
       
       expect(screen.getByText('Third-party Integrations')).toBeInTheDocument();
-      expect(screen.getByText('Connect with popular fitness trackers, payment systems, and social media platforms.')).toBeInTheDocument();
+      expect(screen.getByText('Connect with popular health devices, medical systems, and healthcare platforms for seamless data integration.')).toBeInTheDocument();
     });
 
     it('should render advanced security feature', () => {
@@ -253,7 +253,7 @@ describe('FeaturesModal', () => {
       expect(screen.getByTestId('features-advanced-grid')).toBeInTheDocument();
       
       // Check that advanced features are rendered by looking for text content
-      expect(screen.getByText('Live Match Tracking')).toBeInTheDocument();
+      expect(screen.getByText('Real-time Health Monitoring')).toBeInTheDocument();
       expect(screen.getByText('Third-party Integrations')).toBeInTheDocument();
       expect(screen.getByText('Advanced Security')).toBeInTheDocument();
     });
@@ -270,7 +270,7 @@ describe('FeaturesModal', () => {
       render(<FeaturesModal {...defaultProps} />);
       
       expect(screen.getByText('Ready to Get Started?')).toBeInTheDocument();
-      expect(screen.getByText('Join thousands of sports communities already using Helthio to manage their teams and events.')).toBeInTheDocument();
+      expect(screen.getByText('Join thousands of healthcare facilities already using Helthio to manage their patients and medical services.')).toBeInTheDocument();
     });
 
     it('should have proper CTA structure', () => {
@@ -349,7 +349,7 @@ describe('FeaturesModal', () => {
       
       // Check hero title
       const heroTitle = screen.getByRole('heading', { level: 3 });
-      expect(heroTitle).toHaveTextContent('Powerful Features for Sports Communities');
+      expect(heroTitle).toHaveTextContent('Powerful Features for Healthcare Platforms');
       
       // Check section titles
       const sectionTitles = screen.getAllByRole('heading', { level: 4 });
@@ -382,7 +382,7 @@ describe('FeaturesModal', () => {
       
       // Check if translated content is displayed
       expect(screen.getByText('Features')).toBeInTheDocument();
-      expect(screen.getByText('Powerful Features for Sports Communities')).toBeInTheDocument();
+      expect(screen.getByText('Powerful Features for Healthcare Platforms')).toBeInTheDocument();
       expect(screen.getByText('Core Features')).toBeInTheDocument();
       expect(screen.getByText('Advanced Features')).toBeInTheDocument();
     });
@@ -397,7 +397,7 @@ describe('FeaturesModal', () => {
       render(<FeaturesModal {...defaultProps} />);
       
       // Should display default values when translations are missing
-      expect(screen.getByText('Powerful Features for Sports Communities')).toBeInTheDocument();
+      expect(screen.getByText('Powerful Features for Healthcare Platforms')).toBeInTheDocument();
       
       useTranslationSpy.mockRestore();
     });

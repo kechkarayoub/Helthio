@@ -3,9 +3,9 @@
  * 
  * This test suite covers:
  * - Modal rendering with BaseModal integration
- * - Company information and branding display
- * - Mission and values sections rendering
- * - Feature highlights and descriptions
+ * - Company information and branding display for healthcare platform
+ * - Mission and values sections rendering (healthcare-focused)
+ * - Feature highlights and descriptions (patient management, healthcare workflow, digital integration)
  * - Environment variable usage (support email)
  * - Contact information display
  * - Modal interactions and closing
@@ -32,27 +32,27 @@ jest.mock('react-i18next', () => ({
       const translations: { [key: string]: string } = {
         'common:footer.about': 'About Us',
         'common:app.welcome': 'Welcome to Helthio',
-        'common:app.tagline': 'Your Sports Community Platform',
+        'common:app.tagline': 'Your Digital Healthcare Platform',
         'common:about.ourMission': 'Our Mission',
-        'common:about.missionText': 'At Helthio, we believe in bringing sports communities together. Our platform connects athletes, teams, and sports enthusiasts, providing tools to organize, participate, and excel in various sporting activities.',
+        'common:about.missionText': 'At Helthio, we believe in revolutionizing healthcare through digital innovation. Our platform connects patients, doctors, clinics, laboratories, and pharmacies, providing seamless tools to manage medical records, streamline healthcare processes, and improve patient care through technology.',
         'common:about.whatWeOffer': 'What We Offer',
-        'common:about.teamManagement': 'Team Management',
-        'common:about.teamManagementDesc': 'Create and manage sports teams, track player statistics, and organize team activities.',
-        'common:about.eventOrganization': 'Event Organization',
-        'common:about.eventOrganizationDesc': 'Organize tournaments, matches, and sporting events with easy scheduling and management tools.',
-        'common:about.communityBuilding': 'Community Building',
-        'common:about.communityBuildingDesc': 'Connect with fellow athletes, share experiences, and build lasting relationships within the sports community.',
+        'common:about.patientManagement': 'Patient Management',
+        'common:about.patientManagementDesc': 'Comprehensive digital health records, appointment scheduling, and seamless patient identification through QR codes and unique patient codes.',
+        'common:about.healthcareWorkflow': 'Healthcare Workflow',
+        'common:about.healthcareWorkflowDesc': 'Streamline medical appointments, lab orders, radiology requests, and prescription management between doctors, patients, and healthcare providers.',
+        'common:about.digitalIntegration': 'Digital Integration',
+        'common:about.digitalIntegrationDesc': 'Paperless healthcare processes with QR code identification, digital prescriptions, and seamless integration between clinics, laboratories, radiology centers, and pharmacies.',
         'common:about.ourValues': 'Our Values',
         'common:about.excellence': 'Excellence',
-        'common:about.excellenceDesc': 'Striving for the best in everything we do',
-        'common:about.community': 'Community',
-        'common:about.communityDesc': 'Building connections that last beyond the game',
+        'common:about.excellenceDesc': 'Striving for the highest standards in healthcare delivery',
+        'common:about.care': 'Care',
+        'common:about.careDesc': 'Putting patient well-being at the center of everything we do',
         'common:about.innovation': 'Innovation',
-        'common:about.innovationDesc': 'Using technology to enhance the sports experience',
-        'common:about.inclusivity': 'Inclusivity',
-        'common:about.inclusivityDesc': 'Welcoming athletes of all levels and backgrounds',
+        'common:about.innovationDesc': 'Using technology to enhance healthcare delivery and patient experience',
+        'common:about.accessibility': 'Accessibility',
+        'common:about.accessibilityDesc': 'Making healthcare services accessible to everyone, everywhere',
         'common:about.getInTouch': 'Get in Touch',
-        'common:about.contactText': 'Have questions or want to learn more? We\'d love to hear from you! Contact our team for support, partnerships, or general inquiries.',
+        'common:about.contactText': 'Have questions about our healthcare platform or want to learn more? We\'d love to hear from you! Contact our team for support, partnerships, or general inquiries about digital healthcare solutions.',
       };
       return options?.defaultValue || translations[key] || key;
     },
@@ -154,14 +154,14 @@ describe('AboutUsModal', () => {
       render(<AboutUsModal {...defaultProps} />);
       
       expect(screen.getByText('Welcome to Helthio')).toBeInTheDocument();
-      expect(screen.getByText('Your Sports Community Platform')).toBeInTheDocument();
+      expect(screen.getByText('Your Digital Healthcare Platform')).toBeInTheDocument();
     });
 
     it('should have proper hero section structure', () => {
       render(<AboutUsModal {...defaultProps} />);
       
       const heroTitle = screen.getByText('Welcome to Helthio');
-      const heroSubtitle = screen.getByText('Your Sports Community Platform');
+      const heroSubtitle = screen.getByText('Your Digital Healthcare Platform');
       
       expect(heroTitle).toHaveClass('modal-hero-title');
       expect(heroSubtitle).toHaveClass('modal-hero-subtitle');
@@ -178,7 +178,7 @@ describe('AboutUsModal', () => {
     it('should render mission text', () => {
       render(<AboutUsModal {...defaultProps} />);
       
-      const missionText = screen.getByText(/At Helthio, we believe in bringing sports communities together/);
+      const missionText = screen.getByText(/At Helthio, we believe in revolutionizing healthcare through digital innovation/);
       expect(missionText).toBeInTheDocument();
       expect(missionText).toHaveClass('modal-text');
     });
@@ -191,25 +191,25 @@ describe('AboutUsModal', () => {
       expect(screen.getByText('What We Offer')).toBeInTheDocument();
     });
 
-    it('should render team management feature', () => {
+    it('should render patient management feature', () => {
       render(<AboutUsModal {...defaultProps} />);
       
-      expect(screen.getByText('Team Management')).toBeInTheDocument();
-      expect(screen.getByText(/Create and manage sports teams, track player statistics/)).toBeInTheDocument();
+      expect(screen.getByText('Patient Management')).toBeInTheDocument();
+      expect(screen.getByText(/Comprehensive digital health records, appointment scheduling/)).toBeInTheDocument();
     });
 
-    it('should render event organization feature', () => {
+    it('should render healthcare workflow feature', () => {
       render(<AboutUsModal {...defaultProps} />);
       
-      expect(screen.getByText('Event Organization')).toBeInTheDocument();
-      expect(screen.getByText(/Organize tournaments, matches, and sporting events/)).toBeInTheDocument();
+      expect(screen.getByText('Healthcare Workflow')).toBeInTheDocument();
+      expect(screen.getByText(/Streamline medical appointments, lab orders, radiology requests/)).toBeInTheDocument();
     });
 
-    it('should render community building feature', () => {
+    it('should render digital integration feature', () => {
       render(<AboutUsModal {...defaultProps} />);
       
-      expect(screen.getByText('Community Building')).toBeInTheDocument();
-      expect(screen.getByText(/Connect with fellow athletes, share experiences/)).toBeInTheDocument();
+      expect(screen.getByText('Digital Integration')).toBeInTheDocument();
+      expect(screen.getByText(/Paperless healthcare processes with QR code identification/)).toBeInTheDocument();
     });
 
     it('should render feature icons with proper SVG structure', () => {
@@ -235,28 +235,28 @@ describe('AboutUsModal', () => {
       render(<AboutUsModal {...defaultProps} />);
       
       expect(screen.getByText('Excellence')).toBeInTheDocument();
-      expect(screen.getByText('Striving for the best in everything we do')).toBeInTheDocument();
+      expect(screen.getByText('Striving for the highest standards in healthcare delivery')).toBeInTheDocument();
     });
 
-    it('should render community value', () => {
+    it('should render care value', () => {
       render(<AboutUsModal {...defaultProps} />);
       
-      expect(screen.getByText('Community')).toBeInTheDocument();
-      expect(screen.getByText('Building connections that last beyond the game')).toBeInTheDocument();
+      expect(screen.getByText('Care')).toBeInTheDocument();
+      expect(screen.getByText('Putting patient well-being at the center of everything we do')).toBeInTheDocument();
     });
 
     it('should render innovation value', () => {
       render(<AboutUsModal {...defaultProps} />);
       
       expect(screen.getByText('Innovation')).toBeInTheDocument();
-      expect(screen.getByText('Using technology to enhance the sports experience')).toBeInTheDocument();
+      expect(screen.getByText('Using technology to enhance healthcare delivery and patient experience')).toBeInTheDocument();
     });
 
-    it('should render inclusivity value', () => {
+    it('should render accessibility value', () => {
       render(<AboutUsModal {...defaultProps} />);
       
-      expect(screen.getByText('Inclusivity')).toBeInTheDocument();
-      expect(screen.getByText('Welcoming athletes of all levels and backgrounds')).toBeInTheDocument();
+      expect(screen.getByText('Accessibility')).toBeInTheDocument();
+      expect(screen.getByText('Making healthcare services accessible to everyone, everywhere')).toBeInTheDocument();
     });
   });
 
@@ -270,7 +270,7 @@ describe('AboutUsModal', () => {
     it('should render contact text', () => {
       render(<AboutUsModal {...defaultProps} />);
       
-      const contactText = screen.getByText(/Have questions or want to learn more/);
+      const contactText = screen.getByText(/Have questions about our healthcare platform or want to learn more/);
       expect(contactText).toBeInTheDocument();
     });
 
@@ -382,9 +382,9 @@ describe('AboutUsModal', () => {
       
       // Check individual value items
       expect(screen.getByTestId('about-us-value-excellence')).toBeInTheDocument();
-      expect(screen.getByTestId('about-us-value-community')).toBeInTheDocument();
+      expect(screen.getByTestId('about-us-value-care')).toBeInTheDocument();
       expect(screen.getByTestId('about-us-value-innovation')).toBeInTheDocument();
-      expect(screen.getByTestId('about-us-value-inclusivity')).toBeInTheDocument();
+      expect(screen.getByTestId('about-us-value-accessibility')).toBeInTheDocument();
     });
 
     it('should have final section marker for contact', () => {

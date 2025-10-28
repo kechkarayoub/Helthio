@@ -17,7 +17,7 @@ const DashboardPage: React.FC = () => {
   const stats = [
     {
       id: 1,
-      title: t('dashboard:stats.total_games'),
+      title: t('dashboard:stats.totalSessions'),
       value: '24',
       icon: (
         <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -28,7 +28,7 @@ const DashboardPage: React.FC = () => {
     },
     {
       id: 2,
-      title: t('dashboard:stats.wins'),
+      title: t('dashboard:stats.successes'),
       value: '18',
       icon: (
         <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -39,7 +39,7 @@ const DashboardPage: React.FC = () => {
     },
     {
       id: 3,
-      title: t('dashboard:stats.losses'),
+      title: t('dashboard:stats.failures'),
       value: '6',
       icon: (
         <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -50,7 +50,7 @@ const DashboardPage: React.FC = () => {
     },
     {
       id: 4,
-      title: t('dashboard:stats.win_rate'),
+      title: t('dashboard:stats.totalSessions'),
       value: '75%',
       icon: (
         <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -61,29 +61,6 @@ const DashboardPage: React.FC = () => {
     },
   ];
 
-  const recentGames = [
-    {
-      id: 1,
-      opponent: 'John Doe',
-      result: 'win',
-      date: '2024-01-15',
-      score: '3-1',
-    },
-    {
-      id: 2,
-      opponent: 'Jane Smith',
-      result: 'loss',
-      date: '2024-01-14',
-      score: '1-2',
-    },
-    {
-      id: 3,
-      opponent: 'Mike Johnson',
-      result: 'win',
-      date: '2024-01-13',
-      score: '2-0',
-    },
-  ];
 
   const getUserDisplayName = () => {
     if (user?.first_name && user?.last_name) {
@@ -122,31 +99,17 @@ const DashboardPage: React.FC = () => {
 
         {/* Content Grid */}
         <div className="content-grid">
-          {/* Recent Games */}
+          {/* Recent Sessions */}
           <div className="content-card">
             <div className="content-card__header">
               <h2 className="content-card__title">
-                {t('dashboard:recent_games.title')}
+                {t('dashboard:recentSessions.title')}
               </h2>
               <button className="btn btn--outline btn--sm">
-                {t('dashboard:recent_games.view_all')}
+                {t('dashboard:recentSessions.viewAll')}
               </button>
             </div>
-            <div className="recent-games">
-              {recentGames.map((game) => (
-                <div key={game.id} className="game-item">
-                  <div className="game-item__info">
-                    <span className="game-item__opponent">{game.opponent}</span>
-                    <span className="game-item__date">{game.date}</span>
-                  </div>
-                  <div className="game-item__result">
-                    <span className="game-item__score">{game.score}</span>
-                    <span className={`game-item__status game-item__status--${game.result}`}>
-                      {t(`dashboard:game_result.${game.result}`)}
-                    </span>
-                  </div>
-                </div>
-              ))}
+            <div className="recent-sessions">
             </div>
           </div>
 
@@ -154,7 +117,7 @@ const DashboardPage: React.FC = () => {
           <div className="content-card">
             <div className="content-card__header">
               <h2 className="content-card__title">
-                {t('dashboard:quick_actions.title')}
+                {t('dashboard:quickActions.title')}
               </h2>
             </div>
             <div className="quick-actions">
@@ -162,19 +125,19 @@ const DashboardPage: React.FC = () => {
                 <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v16m8-8H4" />
                 </svg>
-                {t('dashboard:quick_actions.new_game')}
+                {t('dashboard:quickActions.startNewSession')}
               </button>
               <button className="action-btn action-btn--secondary">
                 <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
                 </svg>
-                {t('dashboard:quick_actions.find_players')}
+                {t('dashboard:quickActions.findProfessionals')}
               </button>
               <button className="action-btn action-btn--secondary">
                 <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
                 </svg>
-                {t('dashboard:quick_actions.view_stats')}
+                {t('dashboard:quickActions.viewStats')}
               </button>
             </div>
           </div>

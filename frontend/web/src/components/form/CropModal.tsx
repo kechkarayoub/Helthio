@@ -152,7 +152,7 @@ const CropModal: React.FC<CropModalProps> = ({
       <div className="crop-modal" onClick={(e) => e.stopPropagation()} data-testid="crop-modal-content">
         <div className="crop-modal__header">
           <h3 className="crop-modal__title">
-            {title || t('common:form.crop_photo')}
+            {title || t('common:form.CropPhoto')}
           </h3>
           <button
             className="crop-modal__close"

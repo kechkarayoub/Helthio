@@ -1,24 +1,24 @@
 {
   "about": {
-    "community": "Community",
-    "communityBuilding": "Community Building",
-    "communityBuildingDesc": "Connect with fellow athletes, share experiences, and build lasting relationships within the sports community.",
-    "communityDesc": "Building connections that last beyond the game",
-    "contactText": "Have questions or want to learn more? We'd love to hear from you! Contact our team for support, partnerships, or general inquiries.",
-    "eventOrganization": "Event Organization",
-    "eventOrganizationDesc": "Organize tournaments, matches, and sporting events with easy scheduling and management tools.",
+    "accessibility": "Accessibility",
+    "accessibilityDesc": "Making healthcare services accessible to everyone, everywhere",
+    "care": "Care",
+    "careDesc": "Putting patient well-being at the center of everything we do",
+    "contactText": "Have questions about our healthcare platform or want to learn more? We'd love to hear from you! Contact our team for support, partnerships, or general inquiries about digital healthcare solutions.",
+    "digitalIntegration": "Digital Integration",
+    "digitalIntegrationDesc": "Paperless healthcare processes with QR code identification, digital prescriptions, and seamless integration between clinics, laboratories, radiology centers, and pharmacies.",
     "excellence": "Excellence",
-    "excellenceDesc": "Striving for the best in everything we do",
+    "excellenceDesc": "Striving for the highest standards in healthcare delivery",
     "getInTouch": "Get in Touch",
-    "inclusivity": "Inclusivity",
-    "inclusivityDesc": "Welcoming athletes of all levels and backgrounds",
+    "healthcareWorkflow": "Healthcare Workflow",
+    "healthcareWorkflowDesc": "Streamline medical appointments, lab orders, radiology requests, and prescription management between doctors, patients, and healthcare providers.",
     "innovation": "Innovation",
-    "innovationDesc": "Using technology to enhance the sports experience",
-    "missionText": "At Helthio, we believe in bringing sports communities together. Our platform connects athletes, teams, and sports enthusiasts, providing tools to organize, participate, and excel in various sporting activities.",
+    "innovationDesc": "Using technology to enhance healthcare delivery and patient experience",
+    "missionText": "At Helthio, we believe in revolutionizing healthcare through digital innovation. Our platform connects patients, doctors, clinics, laboratories, and pharmacies, providing seamless tools to manage medical records, streamline healthcare processes, and improve patient care through technology.",
     "ourMission": "Our Mission",
     "ourValues": "Our Values",
-    "teamManagement": "Team Management",
-    "teamManagementDesc": "Create and manage sports teams, track player statistics, and organize team activities.",
+    "patientManagement": "Patient Management",
+    "patientManagementDesc": "Comprehensive digital health records, appointment scheduling, and seamless patient identification through QR codes and unique patient codes.",
     "whatWeOffer": "What We Offer"
   },
   "actions": {
@@ -56,7 +56,7 @@
     "search": "Search",
     "sending": "Sending...",
     "submit": "Submit",
-    "tagline": "Your Sports Community Platform",
+    "tagline": "Your Digital Healthcare Platform",
     "update": "Update",
     "updating": "Updating...",
     "user": "User",
@@ -73,6 +73,7 @@
     "reconnecting": "Reconnecting..."
   },
   "contact": {
+    "title": "Contact Us",
     "form": {
       "email": "Email Address",
       "emailPlaceholder": "Enter your email address",
@@ -107,10 +108,11 @@
       "supportTime": "Monday - Friday, 9AM - 6PM EST",
       "title": "Contact Information"
     },
-    "subtitle": "Have questions or need support? We're here to help! Send us a message and we'll get back to you as soon as possible.",
-    "title": "Get in Touch"
+    "subtitle": "Have questions or need support? We're here to help! Send us a message and we'll get back to you as soon as possible."
   },
   "cookies": {
+    "title": "Cookies Policy",
+    "examples": "Examples",
     "browserInstructions": {
       "chrome": "Chrome Cookie Settings",
       "edge": "Edge Cookie Settings",
@@ -156,7 +158,7 @@
       "title": "Impact of Disabling Cookies"
     },
     "introduction": {
-      "text": "This Cookies Policy explains how {{companyName}} uses cookies and similar tracking technologies when you visit our sports community platform. We use cookies to enhance your experience, analyze usage patterns, and provide personalized content.",
+      "text": "This Cookies Policy explains how {{companyName}} uses cookies and similar tracking technologies when you visit our healthcare platform. We use cookies to enhance your experience, analyze usage patterns, and provide personalized healthcare content and services.",
       "title": "What Are Cookies?"
     },
     "lastUpdated": "Last updated:",
@@ -188,7 +190,6 @@
       "text": "We may use third-party services that set cookies on our website. These services help us provide better functionality and analyze website performance.",
       "title": "Third-Party Cookies"
     },
-    "title": "Cookies Policy",
     "typesOfCookies": {
       "essential": {
         "items": {
@@ -244,36 +245,39 @@
   "errors": {
     "generic": "Something went wrong. Please try again.",
     "network": "Network error. Please check your connection.",
-    "server": "Server error. Please try again later."
+    "server": "Server error. Please try again later.",
+    "loadingContent": "Failed to load content. Please try again."
   },
   "features": {
+    "title": "Platform Features",
+    "benefits": "Benefits",
+    "expectedBy": "Expected by",
     "advancedFeatures": "Advanced Features",
     "analytics": "Performance Analytics",
-    "analyticsDesc": "Track detailed statistics, analyze performance trends, and generate comprehensive reports for players and teams.",
+    "analyticsDesc": "Track detailed health statistics, analyze patient progress trends, and generate comprehensive medical reports for patients and healthcare providers.",
     "communication": "Real-time Communication",
-    "communicationDesc": "Stay connected with instant messaging, team announcements, and group chats. Never miss important updates.",
+    "communicationDesc": "Stay connected with secure messaging, patient notifications, and healthcare provider chats. Never miss important medical updates.",
     "coreFeatures": "Core Features",
     "eventOrganization": "Event Organization",
-    "eventOrganizationDesc": "Schedule tournaments, matches, and training sessions. Send automated reminders and manage event logistics seamlessly.",
+    "eventOrganizationDesc": "Schedule medical appointments, treatment sessions, and health consultations. Send automated reminders and manage healthcare logistics seamlessly.",
     "freeTrial": "Free 30-day trial",
     "getStarted": "Ready to Get Started?",
-    "getStartedDesc": "Join thousands of sports communities already using Helthio to manage their teams and events.",
+    "getStartedDesc": "Join thousands of healthcare organizations already using Helthio to manage their patients and medical services.",
     "integration": "Third-party Integrations",
-    "integrationDesc": "Connect with popular fitness trackers, payment systems, and social media platforms.",
-    "liveTracking": "Live Match Tracking",
-    "liveTrackingDesc": "Real-time score updates, live commentary, and instant match statistics.",
+    "integrationDesc": "Connect with popular health monitors, payment systems, and social media platforms.",
+    "liveTracking": "Live Health Monitoring",
+    "liveTrackingDesc": "Real-time health metric updates, live medical monitoring, and instant patient status reports.",
     "mobileApp": "Mobile Application",
     "mobileAppDesc": "Access all features on the go with our native mobile apps for iOS and Android devices.",
     "noSetupFee": "No setup fees",
     "security": "Advanced Security",
     "securityDesc": "Enterprise-grade security with data encryption, secure authentication, and privacy controls.",
-    "subtitle": "Everything you need to manage, organize, and grow your sports community",
+    "subtitle": "Everything you need to manage, organize, and grow your healthcare community",
     "support": "24/7 customer support",
-    "teamManagement": "Team Management",
-    "teamManagementDesc": "Create and manage teams, track player rosters, monitor performance statistics, and organize team activities with ease.",
-    "title": "Powerful Features for Sports Communities",
-    "tournaments": "Tournament Management",
-    "tournamentsDesc": "Create and manage tournaments with bracket generation, score tracking, and automated scheduling."
+    "teamManagement": "Patient Management",
+    "teamManagementDesc": "Create and manage patient profiles, track medical records, monitor health statistics, and organize healthcare activities with ease.",
+    "tournaments": "Treatment Management",
+    "tournamentsDesc": "Create and manage treatment plans with progress tracking, medication monitoring, and automated scheduling."
   },
   "footer": {
     "about": "About Us",
@@ -352,14 +356,20 @@
       "placeholder": "Enter your username"
     }
   },
+  "help": {
+    "title": "Help Center",
+    "solution": "Solution",
+    "hours": "Hours"
+  },
   "helpCenter": {
+    "title": "Help Center",
     "allCategories": "All Categories",
     "categories": {
       "accountSettings": "Account Settings",
       "billingPayments": "Billing & Payments",
       "gettingStarted": "Getting Started",
       "privacySecurity": "Privacy & Security",
-      "teamsManagement": "Teams Management",
+      "patientsManagement": "Patients Management",
       "troubleshooting": "Troubleshooting"
     },
     "contactSupport": {
@@ -394,7 +404,7 @@
           "question": "What is your refund policy?"
         },
         "subscriptionPlans": {
-          "answer": "We offer Free, Premium, and Team plans. The Free plan includes basic features, Premium adds advanced analytics and priority support, while Team plans include additional management tools and higher limits.",
+          "answer": "We offer Free, Professional, and Enterprise healthcare plans. The Free plan includes basic features, Professional adds advanced patient analytics and priority support, while Enterprise plans include additional compliance tools and higher patient limits.",
           "question": "What subscription plans are available?"
         }
       },
@@ -403,12 +413,12 @@
           "answer": "To create an account, click on the 'Sign Up' button in the top right corner of our homepage. Fill in your email, create a password, and verify your email address to get started.",
           "question": "How do I create an account?"
         },
-        "howToJoinTeam": {
-          "answer": "You can join a team by receiving an invitation from a team manager or by searching for public teams in your area. Go to 'Teams' in your dashboard and use the search function or browse available teams.",
-          "question": "How do I join a team?"
+        "howToAccessPatients": {
+          "answer": "You can access patient records through your healthcare dashboard. Use the search function to find specific patients or browse your patient list. All patient data is securely encrypted and HIPAA-compliant.",
+          "question": "How do I access patient records?"
         },
         "profileSetup": {
-          "answer": "After creating your account, go to your profile settings to add your personal information, sports preferences, skill level, and profile picture. A complete profile helps other players and teams find you.",
+          "answer": "After creating your account, go to your profile settings to add your professional information, medical credentials, specializations, and profile picture. A complete profile helps patients and healthcare providers connect with you.",
           "question": "How do I set up my profile?"
         }
       },
@@ -422,22 +432,22 @@
           "question": "How do I delete my account?"
         },
         "whoCanSeeProfile": {
-          "answer": "You can control your profile visibility in Privacy Settings. You can choose to make your profile public, visible to team members only, or completely private.",
+          "answer": "You can control your profile visibility in Privacy Settings. You can choose to make your profile public, visible to healthcare network members only, or completely private. All medical data remains confidential regardless of profile settings.",
           "question": "Who can see my profile information?"
         }
       },
-      "teamsManagement": {
-        "createTeam": {
-          "answer": "Go to your dashboard and click 'Create Team'. Fill in your team details including name, sport, location, and team description. You can then invite players to join your team.",
-          "question": "How do I create a new team?"
+      "patientsManagement": {
+        "createPatient": {
+          "answer": "Go to your dashboard and click 'Add Patient'. Fill in the patient details including name, medical history, contact information, and initial assessment. Ensure all required medical information is properly documented.",
+          "question": "How do I create a new patient record?"
         },
-        "invitePlayers": {
-          "answer": "As a team manager, go to your team page and click 'Invite Players'. You can send invitations by email or share your team's invite code with potential members.",
-          "question": "How do I invite players to my team?"
+        "accessPatients": {
+          "answer": "As a healthcare provider, go to your patient dashboard and use the search function to find specific patients or browse your patient list. All access is logged for security and compliance purposes.",
+          "question": "How do I access patient records?"
         },
-        "manageRoster": {
-          "answer": "In your team management panel, you can view all team members, assign roles (captain, co-captain), manage player status (active, inactive), and remove players if necessary.",
-          "question": "How do I manage my team roster?"
+        "manageRecords": {
+          "answer": "In your patient management panel, you can view all medical records, update treatment plans, manage appointments, and track patient progress. All changes are automatically logged for audit purposes.",
+          "question": "How do I manage patient medical records?"
         }
       },
       "troubleshooting": {
@@ -459,8 +469,7 @@
     "noResultsSuggestion": "Try different keywords or check out our popular articles below.",
     "popularArticles": "Popular Articles",
     "searchButton": "Search",
-    "searchPlaceholder": "Search for help...",
-    "title": "Help Center"
+    "searchPlaceholder": "Search for help..."
   },
   "language": {
     "arabic": "العربية",
@@ -471,6 +480,10 @@
     "select": "Select language"
   },
   "loading": "Loading...",
+  "lastUpdated": "Last updated",
+  "email": "Email",
+  "phone": "Phone",
+  "address": "Address",
   "messages": {
     "loginFailed": "Login failed",
     "loginSuccess": "Successfully logged in",
@@ -530,7 +543,7 @@
     "howWeUse": {
       "items": {
         "communicate": "To communicate with you and provide customer support",
-        "connect": "To help you connect with other players and teams",
+        "connect": "To help you connect with patients and healthcare providers",
         "improve": "To improve, personalize, and expand our services",
         "legal": "To comply with legal obligations and protect our rights",
         "notifications": "To send you notifications about your account and activities",
@@ -566,9 +579,9 @@
           "location": "Location information (if you choose to share it)",
           "name": "Name and contact information (email address, phone number)",
           "photos": "Profile photos and other images you upload",
-          "profile": "Profile information (age, sports preferences, skill level)"
+          "profile": "Profile information (age, medical credentials, specializations)"
         },
-        "text": "We may collect personal information that you voluntarily provide to us when you register for an account, create a profile, join teams, or contact us. This may include:",
+        "text": "We may collect personal information that you voluntarily provide to us when you register for an account, create a profile, connect with healthcare providers, or contact us. This may include:",
         "title": "Personal Information"
       },
       "title": "Information We Collect"
@@ -578,7 +591,7 @@
       "title": "International Data Transfers"
     },
     "introduction": {
-      "text": "At {{companyName}}, we are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our sports community platform.",
+      "text": "At {{companyName}}, we are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our healthcare platform.",
       "title": "Introduction"
     },
     "lastUpdated": "Last updated:",
@@ -648,7 +661,7 @@
       "title": "Intellectual Property"
     },
     "introduction": {
-      "text": "Welcome to {{companyName}}! These Terms of Service (\"Terms\") govern your use of our sports community platform and services. By accessing or using our platform, you agree to be bound by these Terms.",
+      "text": "Welcome to {{companyName}}! These Terms of Service (\"Terms\") govern your use of our digital healthcare platform and services. By accessing or using our platform, you agree to be bound by these Terms.",
       "title": "Introduction"
     },
     "lastUpdated": "Last updated:",
@@ -678,10 +691,10 @@
     "useOfServices": {
       "permitted": {
         "items": {
-          "connect": "Connect with other players and teams",
-          "create": "Create and manage sports teams",
-          "participate": "Participate in sports activities and events",
-          "share": "Share sports-related content and experiences"
+          "connect": "Connect with other healthcare professionals and patients",
+          "create": "Create and manage medical patient profiles",
+          "participate": "Participate in healthcare activities and services",
+          "share": "Share healthcare-related content and experiences"
         },
         "title": "Permitted Uses"
       },
@@ -696,7 +709,7 @@
         },
         "title": "Prohibited Uses"
       },
-      "text": "Our platform provides tools and services to help you connect with other sports enthusiasts, create and join teams, and participate in sports activities. You may use our services for lawful purposes only.",
+      "text": "Our platform provides tools and services to help you connect with other healthcare professionals, create and manage patient profiles, and participate in healthcare activities. You may use our services for lawful purposes only.",
       "title": "Use of Services"
     },
     "userContent": {
@@ -732,6 +745,10 @@
   },
   "user": {
     "guest": "Guest"
+  },
+  "aboutUs": {
+    "title": "About Us",
+    "founded": "Founded in {{year}}"
   },
   "validation": {
     "date": "Please enter a valid date",

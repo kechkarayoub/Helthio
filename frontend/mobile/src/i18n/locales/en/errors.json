@@ -3,7 +3,6 @@
   "authentication": {
     "accountDisabled": "Account has been disabled",
     "accountLocked": "Account has been locked",
-    "invalidCredentials": "Invalid email or password",
     "loginRequired": "Please sign in to continue",
     "sessionExpired": "Your session has expired. Please sign in again.",
     "title": "Authentication Error",

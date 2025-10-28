@@ -47,7 +47,7 @@ const TermsOfServiceModal: React.FC<TermsOfServiceModalProps> = ({ isOpen, onClo
           </h4>
           <p className="modal-text">
             {t('common:terms.introduction.text', { 
-              defaultValue: `Welcome to ${companyName}! These Terms of Service ("Terms") govern your use of our sports community platform and services. By accessing or using our platform, you agree to be bound by these Terms.`,
+              defaultValue: `Welcome to ${companyName}! These Terms of Service ("Terms") govern your use of our healthcare platform and services. By accessing or using our platform, you agree to be bound by these Terms.`,
               companyName
             })}
           </p>
@@ -108,7 +108,7 @@ const TermsOfServiceModal: React.FC<TermsOfServiceModalProps> = ({ isOpen, onClo
           </h4>
           <p className="modal-text">
             {t('common:terms.useOfServices.text', { 
-              defaultValue: 'Our platform provides tools and services to help you connect with other sports enthusiasts, create and join teams, and participate in sports activities. You may use our services for lawful purposes only.'
+              defaultValue: 'Our platform provides tools and services to help you connect with healthcare professionals, manage patient records, and participate in healthcare activities. You may use our services for lawful purposes only.'
             })}
           </p>
           
@@ -116,10 +116,10 @@ const TermsOfServiceModal: React.FC<TermsOfServiceModalProps> = ({ isOpen, onClo
             {t('common:terms.useOfServices.permitted.title', { defaultValue: 'Permitted Uses' })}
           </h5>
           <ul className="modal-list">
-            <li>{t('common:terms.useOfServices.permitted.items.connect', { defaultValue: 'Connect with other players and teams' })}</li>
-            <li>{t('common:terms.useOfServices.permitted.items.create', { defaultValue: 'Create and manage sports teams' })}</li>
-            <li>{t('common:terms.useOfServices.permitted.items.participate', { defaultValue: 'Participate in sports activities and events' })}</li>
-            <li>{t('common:terms.useOfServices.permitted.items.share', { defaultValue: 'Share sports-related content and experiences' })}</li>
+            <li>{t('common:terms.useOfServices.permitted.items.connect', { defaultValue: 'Connect with healthcare providers and patients' })}</li>
+            <li>{t('common:terms.useOfServices.permitted.items.create', { defaultValue: 'Create and manage patient records' })}</li>
+            <li>{t('common:terms.useOfServices.permitted.items.participate', { defaultValue: 'Participate in healthcare activities and consultations' })}</li>
+            <li>{t('common:terms.useOfServices.permitted.items.share', { defaultValue: 'Share healthcare-related content and medical information' })}</li>
           </ul>
 
           <h5 className="modal-subsection-title">

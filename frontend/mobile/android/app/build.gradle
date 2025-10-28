@@ -80,16 +80,16 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace "com.helthiomobile"
+    namespace "com.helthio.dev"
     defaultConfig {
-        applicationId "com.helthiomobile"
+        applicationId "com.helthio.dev"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
         versionName "1.0"
         // Help react-native-config locate the proper BuildConfig class
         // See: https://github.com/luggit/react-native-config#advanced-android-setup
-        resValue "string", "build_config_package", "com.helthiomobile"
+        resValue "string", "build_config_package", "com.helthio.dev"
     }
     signingConfigs {
         debug {

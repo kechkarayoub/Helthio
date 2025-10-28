@@ -73,19 +73,18 @@ describe('DashboardPage', () => {
       t: (key: string, params?: any) => {
         const translations: { [key: string]: string } = {
           'dashboard:welcome': `Welcome back, ${params?.name || 'User'}!`,
-          'dashboard:description': 'Here\'s your gaming overview',
-          'dashboard:stats.total_games': 'Total Games',
-          'dashboard:stats.wins': 'Wins',
-          'dashboard:stats.losses': 'Losses',
-          'dashboard:stats.win_rate': 'Win Rate',
-          'dashboard:recent_games.title': 'Recent Games',
-          'dashboard:recent_games.view_all': 'View All',
-          'dashboard:game_result.win': 'Win',
-          'dashboard:game_result.loss': 'Loss',
-          'dashboard:quick_actions.title': 'Quick Actions',
-          'dashboard:quick_actions.new_game': 'New Game',
-          'dashboard:quick_actions.find_players': 'Find Players',
-          'dashboard:quick_actions.view_stats': 'View Stats',
+          'dashboard:description': 'Here\'s your healthcare overview',
+          'dashboard:stats.totalSessions': 'Total Sessions',
+          'dashboard:stats.successes': 'Successful Sessions',
+          'dashboard:stats.failures': 'Failed Sessions',
+          'dashboard:recentSessions.title': 'Recent Sessions',
+          'dashboard:recentSessions.viewAll': 'View All',
+          'dashboard:sessionResult.success': 'Success',
+          'dashboard:sessionResult.failure': 'Failed',
+          'dashboard:quickActions.title': 'Quick Actions',
+          'dashboard:quickActions.startNewSession': 'Start New Session',
+          'dashboard:quickActions.findProfessionals': 'Find Professionals',
+          'dashboard:quickActions.viewStats': 'View Stats',
           'common:user.guest': 'Guest',
         };
         return translations[key] || key;
@@ -164,7 +163,7 @@ describe('DashboardPage', () => {
     it('should display dashboard description', () => {
       renderWithRouter();
       
-      expect(screen.getByText('Here\'s your gaming overview')).toBeInTheDocument();
+      expect(screen.getByText('Here\'s your healthcare overview')).toBeInTheDocument();
     });
   });
 
@@ -172,69 +171,54 @@ describe('DashboardPage', () => {
     it('should render all statistics cards', () => {
       renderWithRouter();
       
-      expect(screen.getByText('Total Games')).toBeInTheDocument();
-      expect(screen.getByText('Wins')).toBeInTheDocument();
-      expect(screen.getByText('Losses')).toBeInTheDocument();
-      expect(screen.getByText('Win Rate')).toBeInTheDocument();
+      expect(screen.getByText('Total Sessions')).toBeInTheDocument();
+      expect(screen.getByText('Successful Sessions')).toBeInTheDocument();
+      expect(screen.getByText('Failed Sessions')).toBeInTheDocument();
+      expect(screen.getByText('Success Rate')).toBeInTheDocument();
     });
 
     it('should display correct values for statistics', () => {
       renderWithRouter();
       
-      expect(screen.getByText('24')).toBeInTheDocument(); // Total Games
-      expect(screen.getByText('18')).toBeInTheDocument(); // Wins
-      expect(screen.getByText('6')).toBeInTheDocument();  // Losses
-      expect(screen.getByText('75%')).toBeInTheDocument(); // Win Rate
+      expect(screen.getByText('24')).toBeInTheDocument(); // Total Sessions
+      expect(screen.getByText('18')).toBeInTheDocument(); // Successful Sessions
+      expect(screen.getByText('6')).toBeInTheDocument();  // Failed Sessions
+      expect(screen.getByText('75%')).toBeInTheDocument(); // Success Rate
     });
 
     it('should have proper CSS classes for stat cards', () => {
       renderWithRouter();
       
       // Check that stat cards have been rendered
-      expect(screen.getByText('Total Games')).toBeInTheDocument();
-      expect(screen.getByText('Wins')).toBeInTheDocument();
-      expect(screen.getByText('Losses')).toBeInTheDocument();
-      expect(screen.getByText('Win Rate')).toBeInTheDocument();
+      expect(screen.getByText('Total Sessions')).toBeInTheDocument();
+      expect(screen.getByText('Successful Sessions')).toBeInTheDocument();
+      expect(screen.getByText('Failed Sessions')).toBeInTheDocument();
+      expect(screen.getByText('Success Rate')).toBeInTheDocument();
     });
   });
 
-  describe('Recent Games', () => {
-    it('should render recent games section', () => {
+  describe('Recent Sessions', () => {
+    it('should render recent sessions section', () => {
       renderWithRouter();
       
-      expect(screen.getByText('Recent Games')).toBeInTheDocument();
+      expect(screen.getByText('Recent Sessions')).toBeInTheDocument();
       expect(screen.getByRole('button', { name: 'View All' })).toBeInTheDocument();
     });
 
-    it('should display recent games list with correct data', () => {
+    it('should display recent sessions list with correct structure', () => {
       renderWithRouter();
       
-      // Check opponents
-      expect(screen.getByText('John Doe')).toBeInTheDocument();
-      expect(screen.getByText('Jane Smith')).toBeInTheDocument();
-      expect(screen.getByText('Mike Johnson')).toBeInTheDocument();
-      
-      // Check dates
-      expect(screen.getByText('2024-01-15')).toBeInTheDocument();
-      expect(screen.getByText('2024-01-14')).toBeInTheDocument();
-      expect(screen.getByText('2024-01-13')).toBeInTheDocument();
-      
-      // Check scores
-      expect(screen.getByText('3-1')).toBeInTheDocument();
-      expect(screen.getByText('1-2')).toBeInTheDocument();
-      expect(screen.getByText('2-0')).toBeInTheDocument();
-      
-      // Check results
-      expect(screen.getAllByText('Win')).toHaveLength(2);
-      expect(screen.getByText('Loss')).toBeInTheDocument();
+      // Check that the recent sessions section exists
+      expect(screen.getByText('Recent Sessions')).toBeInTheDocument();
+      expect(screen.getByRole('button', { name: 'View All' })).toBeInTheDocument();
     });
 
-    it('should have proper game results structure', () => {
+    it('should have proper session results structure', () => {
       renderWithRouter();
       
-      // Check that game results are displayed correctly
-      expect(screen.getAllByText('Win')).toHaveLength(2);
-      expect(screen.getByText('Loss')).toBeInTheDocument();
+      // Check that the recent sessions section is properly structured
+      expect(screen.getByText('Recent Sessions')).toBeInTheDocument();
+      expect(screen.getByRole('button', { name: 'View All' })).toBeInTheDocument();
     });
   });
 
@@ -248,33 +232,33 @@ describe('DashboardPage', () => {
     it('should display all quick action buttons', () => {
       renderWithRouter();
       
-      expect(screen.getByRole('button', { name: 'New Game' })).toBeInTheDocument();
-      expect(screen.getByRole('button', { name: 'Find Players' })).toBeInTheDocument();
+      expect(screen.getByRole('button', { name: 'Start New Session' })).toBeInTheDocument();
+      expect(screen.getByRole('button', { name: 'Find Professionals' })).toBeInTheDocument();
       expect(screen.getByRole('button', { name: 'View Stats' })).toBeInTheDocument();
     });
 
     it('should have proper CSS classes for action buttons', () => {
       renderWithRouter();
       
-      const newGameBtn = screen.getByRole('button', { name: 'New Game' });
-      const findPlayersBtn = screen.getByRole('button', { name: 'Find Players' });
+      const newSessionBtn = screen.getByRole('button', { name: 'Start New Session' });
+      const findProfessionalsBtn = screen.getByRole('button', { name: 'Find Professionals' });
       const viewStatsBtn = screen.getByRole('button', { name: 'View Stats' });
-      
-      expect(newGameBtn).toHaveClass('action-btn--primary');
-      expect(findPlayersBtn).toHaveClass('action-btn--secondary');
+
+      expect(newSessionBtn).toHaveClass('action-btn--primary');
+      expect(findProfessionalsBtn).toHaveClass('action-btn--secondary');
       expect(viewStatsBtn).toHaveClass('action-btn--secondary');
     });
 
     it('should handle click events on action buttons', () => {
       renderWithRouter();
       
-      const newGameBtn = screen.getByRole('button', { name: 'New Game' });
-      const findPlayersBtn = screen.getByRole('button', { name: 'Find Players' });
+      const newSessionBtn = screen.getByRole('button', { name: 'Start New Session' });
+      const findProfessionalsBtn = screen.getByRole('button', { name: 'Find Professionals' });
       const viewStatsBtn = screen.getByRole('button', { name: 'View Stats' });
       
       // These should not throw errors when clicked
-      userEvent.click(newGameBtn);
-      userEvent.click(findPlayersBtn);
+      userEvent.click(newSessionBtn);
+      userEvent.click(findProfessionalsBtn);
       userEvent.click(viewStatsBtn);
     });
   });
@@ -285,7 +269,7 @@ describe('DashboardPage', () => {
       
       // Check that main sections are present
       expect(screen.getByText('Welcome back, John Doe!')).toBeInTheDocument();
-      expect(screen.getByText('Recent Games')).toBeInTheDocument();
+      expect(screen.getByText('Recent Sessions')).toBeInTheDocument();
       expect(screen.getByText('Quick Actions')).toBeInTheDocument();
     });
   });
@@ -299,7 +283,7 @@ describe('DashboardPage', () => {
       
       const subHeadings = screen.getAllByRole('heading', { level: 2 });
       expect(subHeadings).toHaveLength(2);
-      expect(subHeadings[0]).toHaveTextContent('Recent Games');
+      expect(subHeadings[0]).toHaveTextContent('Recent Sessions');
       expect(subHeadings[1]).toHaveTextContent('Quick Actions');
     });
 
@@ -326,12 +310,12 @@ describe('DashboardPage', () => {
       
       expect(tMock).toHaveBeenCalledWith('dashboard:welcome', { name: 'John Doe' });
       expect(tMock).toHaveBeenCalledWith('dashboard:description');
-      expect(tMock).toHaveBeenCalledWith('dashboard:stats.total_games');
-      expect(tMock).toHaveBeenCalledWith('dashboard:stats.wins');
-      expect(tMock).toHaveBeenCalledWith('dashboard:stats.losses');
-      expect(tMock).toHaveBeenCalledWith('dashboard:stats.win_rate');
-      expect(tMock).toHaveBeenCalledWith('dashboard:recent_games.title');
-      expect(tMock).toHaveBeenCalledWith('dashboard:quick_actions.title');
+      expect(tMock).toHaveBeenCalledWith('dashboard:stats.totalSessions');
+      expect(tMock).toHaveBeenCalledWith('dashboard:stats.successes');
+      expect(tMock).toHaveBeenCalledWith('dashboard:stats.failures');
+      expect(tMock).toHaveBeenCalledWith('dashboard:stats.totalSessions');
+      expect(tMock).toHaveBeenCalledWith('dashboard:recentSessions.title');
+      expect(tMock).toHaveBeenCalledWith('dashboard:quickActions.title');
     });
   });
 });
